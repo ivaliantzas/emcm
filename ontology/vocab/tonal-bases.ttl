@@ -1,0 +1,140 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/emcm/vocab/tonal-bases/do> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tonal-bases/> ;
+    skos:notation "C" ;
+    skos:prefLabel "Ντο"@el,
+        "C"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tonal-bases/> .
+
+<https://w3id.org/emcm/vocab/tonal-bases/do-diesi> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Ντο♯"@el,
+        "Ρε ύφεση"@el,
+        "Ρε♭"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tonal-bases/> ;
+    skos:notation "C#/Db" ;
+    skos:prefLabel "Ντο δίεση / Ρε ύφεση"@el,
+        "C sharp / D flat"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tonal-bases/> .
+
+<https://w3id.org/emcm/vocab/tonal-bases/fa> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tonal-bases/> ;
+    skos:notation "F" ;
+    skos:prefLabel "Φα"@el,
+        "F"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tonal-bases/> .
+
+<https://w3id.org/emcm/vocab/tonal-bases/fa-diesi> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Σολ ύφεση"@el,
+        "Σολ♭"@el,
+        "Φα♯"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tonal-bases/> ;
+    skos:notation "F#/Gb" ;
+    skos:prefLabel "Φα δίεση / Σολ ύφεση"@el,
+        "F sharp / G flat"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tonal-bases/> .
+
+<https://w3id.org/emcm/vocab/tonal-bases/la> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tonal-bases/> ;
+    skos:notation "A" ;
+    skos:prefLabel "Λα"@el,
+        "A"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tonal-bases/> .
+
+<https://w3id.org/emcm/vocab/tonal-bases/la-yfesi> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Λα♭"@el,
+        "Σολ δίεση"@el,
+        "Σολ♯"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tonal-bases/> ;
+    skos:notation "Ab/G#" ;
+    skos:prefLabel "Λα ύφεση / Σολ δίεση"@el,
+        "A flat / G sharp"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tonal-bases/> .
+
+<https://w3id.org/emcm/vocab/tonal-bases/mi> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tonal-bases/> ;
+    skos:notation "E" ;
+    skos:prefLabel "Μι"@el,
+        "E"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tonal-bases/> .
+
+<https://w3id.org/emcm/vocab/tonal-bases/mi-yfesi> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Μι♭"@el,
+        "Ρε δίεση"@el,
+        "Ρε♯"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tonal-bases/> ;
+    skos:notation "Eb/D#" ;
+    skos:prefLabel "Μι ύφεση / Ρε δίεση"@el,
+        "E flat / D sharp"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tonal-bases/> .
+
+<https://w3id.org/emcm/vocab/tonal-bases/re> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tonal-bases/> ;
+    skos:notation "D" ;
+    skos:prefLabel "Ρε"@el,
+        "D"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tonal-bases/> .
+
+<https://w3id.org/emcm/vocab/tonal-bases/si> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tonal-bases/> ;
+    skos:notation "B" ;
+    skos:prefLabel "Σι"@el,
+        "B"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tonal-bases/> .
+
+<https://w3id.org/emcm/vocab/tonal-bases/si-yfesi> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Λα δίεση"@el,
+        "Λα♯"@el,
+        "Σι♭"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tonal-bases/> ;
+    skos:notation "Bb/A#" ;
+    skos:prefLabel "Σι ύφεση / Λα δίεση"@el,
+        "B flat / A sharp"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tonal-bases/> .
+
+<https://w3id.org/emcm/vocab/tonal-bases/sol> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tonal-bases/> ;
+    skos:notation "G" ;
+    skos:prefLabel "Σολ"@el,
+        "G"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tonal-bases/> .
+
+<https://w3id.org/emcm/vocab/tonal-bases/> a skos:ConceptScheme ;
+    dcterms:description "Η τονική βάση (θεμέλιος φθόγγος) ως χωριστή διάσταση από τον τροπικό χαρακτηρισμό, σε συνέχεια της διάκρισης Mode/Tonal_Base της πρώτης εκδοχής του EMCM. Συνδυάζεται με οποιαδήποτε έννοια των σχημάτων dromoi/, echoi/, makam/ ή modes/ («Ρε ελάσσων» = διατονικό/αρμονικό μινόρε και βάση Ρε, «ουσάκ από σολ» = ουσάκ και βάση Σολ)."@el,
+        "The tonal base (final or tonic) as a dimension separate from modal characterisation, continuing the Mode and Tonal Base distinction of the first version of EMCM. It combines with any concept of the dromoi, echoi, makam or modes schemes."@en ;
+    dcterms:issued "2026-11-02"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-08"^^xsd:date ;
+    dcterms:title "Τονικές βάσεις"@el,
+        "Tonal bases"@en ;
+    owl:versionInfo "0.2.0-draft (2026-12-08)" ;
+    skos:hasTopConcept <https://w3id.org/emcm/vocab/tonal-bases/do>,
+        <https://w3id.org/emcm/vocab/tonal-bases/do-diesi>,
+        <https://w3id.org/emcm/vocab/tonal-bases/fa>,
+        <https://w3id.org/emcm/vocab/tonal-bases/fa-diesi>,
+        <https://w3id.org/emcm/vocab/tonal-bases/la>,
+        <https://w3id.org/emcm/vocab/tonal-bases/la-yfesi>,
+        <https://w3id.org/emcm/vocab/tonal-bases/mi>,
+        <https://w3id.org/emcm/vocab/tonal-bases/mi-yfesi>,
+        <https://w3id.org/emcm/vocab/tonal-bases/re>,
+        <https://w3id.org/emcm/vocab/tonal-bases/si>,
+        <https://w3id.org/emcm/vocab/tonal-bases/si-yfesi>,
+        <https://w3id.org/emcm/vocab/tonal-bases/sol> ;
+    skos:scopeNote "Δώδεκα χρωματικές βάσεις σε συγκερασμένη αναφορά. Οι εναρμόνιες γραφές δηλώνονται ως εναλλακτικές ετικέτες. Η απόλυτη τονική αναφορά μη συγκερασμένων πρακτικών σημειώνεται στην παρατήρηση E13."@el .
+

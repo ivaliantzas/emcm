@@ -1,0 +1,16 @@
+PREFIX emcm: <https://w3id.org/emcm/>
+PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX lrm: <http://iflastandards.info/ns/lrm/lrmoo/>
+PREFIX oa: <http://www.w3.org/ns/oa#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+# CQ5. Which performances does an episode section contain (per occasion),
+#      and which tradition do they follow?
+SELECT ?occasion ?section (COUNT(DISTINCT ?perf) AS ?performances)
+       (COUNT(DISTINCT ?tradition) AS ?traditions) WHERE {
+  ?perf a emcm:EM1_Music_Performance ;
+        emcm:EMP1_had_occasion ?occasion ;
+        emcm:EMP3_has_episode_section ?section .
+  OPTIONAL { ?perf emcm:EMP2_follows_tradition ?tradition }
+} GROUP BY ?occasion ?section

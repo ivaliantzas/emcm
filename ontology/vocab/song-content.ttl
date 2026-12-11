@@ -1,0 +1,466 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/emcm/vocab/song-content/didaktiko-topiko-epeisodio> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/song-content/didaktiko> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Διδακτικό τοπικό επεισόδιο"@el .
+
+<https://w3id.org/emcm/vocab/song-content/disticha-erotika> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/song-content/disticha> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Δίστιχα ερωτικά"@el .
+
+<https://w3id.org/emcm/vocab/song-content/disticha-gamilia> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/song-content/disticha> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Δίστιχα γαμήλια"@el .
+
+<https://w3id.org/emcm/vocab/song-content/disticha-moirologia> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/song-content/disticha> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Δίστιχα μοιρολόγια"@el .
+
+<https://w3id.org/emcm/vocab/song-content/disticha-satirika> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/song-content/disticha> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Δίστιχα σατιρικά"@el .
+
+<https://w3id.org/emcm/vocab/song-content/disticha-tou-stratou-patriotika> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/song-content/disticha> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Δίστιχα του στρατού πατριωτικά"@el .
+
+<https://w3id.org/emcm/vocab/song-content/disticha-xenitias> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/song-content/disticha> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Δίστιχα ξενιτιάς"@el .
+
+<https://w3id.org/emcm/vocab/song-content/erotiko-dialogiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/song-content/erotiko> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Ερωτικό διαλογικό"@el .
+
+<https://w3id.org/emcm/vocab/song-content/istoriko-epeisodio> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/song-content/istoriko> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Ιστορικό επεισόδιο"@el .
+
+<https://w3id.org/emcm/vocab/song-content/istoriko-topiko-epeisodio> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/song-content/istoriko-topiko> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Ιστορικό τοπικό επεισόδιο"@el .
+
+<https://w3id.org/emcm/vocab/song-content/patriotiko-tou-stratou> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/song-content/patriotiko> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Πατριωτικό του στρατού"@el .
+
+<https://w3id.org/emcm/vocab/song-content/tachtarisma-didaktiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/song-content/tachtarisma> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Ταχτάρισμα διδακτικό"@el .
+
+<https://w3id.org/emcm/vocab/song-content/topiko-kleftiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/song-content/topiko> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Τοπικό \"κλέφτικο\""@el .
+
+<https://w3id.org/emcm/vocab/song-content/akritiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Ακριτικό"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/asikiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Ασίκικο"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/athyrostomo> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Αθυρόστομο"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/epyllio> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Επύλλιο"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/erotiko-epeisodio> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Ερωτικό επεισόδιο"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/filosofiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Φιλοσοφικό"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/filosofiko-didaktiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Φιλοσοφικό διδακτικό"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/fylakis> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Φυλακής"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Της φυλακής"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/gamilio> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Γαμήλιο"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/gamilio-didaktiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Γαμήλιο διδακτικό"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/istoriko-neotero> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Ιστορικό νεότερο"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/kalanto> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Κάλαντο"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/kleftiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Κλέφτικο"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/klimakoto> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Κλιμακωτό"@el ;
+    skos:related <https://w3id.org/emcm/vocab/performance-types/klimakoto> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/latrevtiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Λατρευτικό"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/latrevtiko-evchetiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Λατρευτικό ευχετικό"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/listriko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Ληστρικό"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/logio> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Λόγιο"@el ;
+    skos:related <https://w3id.org/emcm/vocab/genres/logio>,
+        <https://w3id.org/emcm/vocab/tune-types/logio> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/moiroloi> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Μοιρολόι"@el ;
+    skos:related <https://w3id.org/emcm/vocab/performance-types/moiroloi>,
+        <https://w3id.org/emcm/vocab/tune-types/moiroloi> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/moiroloi-didaktiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Μοιρολόι διδακτικό"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/nanourisma> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Νανούρισμα"@el ;
+    skos:related <https://w3id.org/emcm/vocab/occasions/nanourisma>,
+        <https://w3id.org/emcm/vocab/performance-types/nanourisma>,
+        <https://w3id.org/emcm/vocab/tune-types/nanourisma> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/navtiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Ναυτικό"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/paichnidi> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Παιχνίδι"@el ;
+    skos:related <https://w3id.org/emcm/vocab/occasions/paichnidi>,
+        <https://w3id.org/emcm/vocab/performance-types/paichnidi> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/paidiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Παιδικό"@el ;
+    skos:related <https://w3id.org/emcm/vocab/occasions/paidiko> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/paralogi> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Παραλογή"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/parodia> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Παρωδία"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/peripaichtiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Περιπαιχτικό"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/satiriko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Σατιρικό"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/thalassino> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Θαλασσινό"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/tis-douleias> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Της δουλειάς"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/ton-chamenon-patridon> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Των χαμένων πατρίδων"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/ton-voskon> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Των βοσκών"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/topiko-epeisodio> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Τοπικό επεισόδιο"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/topiko-erotiko-epeisodio> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Τοπικό ερωτικό επεισόδιο"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/tou-charou> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Του Χάρου"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/tou-glentiou> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Του γλεντιού"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/tou-kaimou> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Του καημού"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/tou-krasiou> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Του κρασιού"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/tou-polemou> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Του πολέμου"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/tou-stratou> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Του στρατού"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/tou-trapeziou> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Του τραπεζιού"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/xenitias> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Ξενιτιάς"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/xenitias-didaktiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Ξενιτιάς διδακτικό"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/didaktiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Διδακτικό"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/erotiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Ερωτικό"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/istoriko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Ιστορικό"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/istoriko-topiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Ιστορικό τοπικό"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/patriotiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Πατριωτικό"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/tachtarisma> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Ταχτάρισμα"@el ;
+    skos:related <https://w3id.org/emcm/vocab/occasions/tachtarisma>,
+        <https://w3id.org/emcm/vocab/performance-types/tachtarisma>,
+        <https://w3id.org/emcm/vocab/tune-types/tachtarisma> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/topiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Τοπικό"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/disticha> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/song-content/> ;
+    skos:prefLabel "Δίστιχα"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/song-content/> .
+
+<https://w3id.org/emcm/vocab/song-content/> a skos:ConceptScheme ;
+    dcterms:description "Ταξινόμηση τραγουδιού κατά το περιεχόμενο."@el,
+        "Classification of a song by its content."@en ;
+    dcterms:issued "2026-08-31"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-08"^^xsd:date ;
+    dcterms:title "Ταξινόμηση κατά το περιεχόμενο"@el,
+        "Classification by content"@en ;
+    owl:versionInfo "1.2.0-draft (2026-12-08)" ;
+    skos:hasTopConcept <https://w3id.org/emcm/vocab/song-content/akritiko>,
+        <https://w3id.org/emcm/vocab/song-content/asikiko>,
+        <https://w3id.org/emcm/vocab/song-content/athyrostomo>,
+        <https://w3id.org/emcm/vocab/song-content/didaktiko>,
+        <https://w3id.org/emcm/vocab/song-content/disticha>,
+        <https://w3id.org/emcm/vocab/song-content/epyllio>,
+        <https://w3id.org/emcm/vocab/song-content/erotiko>,
+        <https://w3id.org/emcm/vocab/song-content/erotiko-epeisodio>,
+        <https://w3id.org/emcm/vocab/song-content/filosofiko>,
+        <https://w3id.org/emcm/vocab/song-content/filosofiko-didaktiko>,
+        <https://w3id.org/emcm/vocab/song-content/fylakis>,
+        <https://w3id.org/emcm/vocab/song-content/gamilio>,
+        <https://w3id.org/emcm/vocab/song-content/gamilio-didaktiko>,
+        <https://w3id.org/emcm/vocab/song-content/istoriko>,
+        <https://w3id.org/emcm/vocab/song-content/istoriko-neotero>,
+        <https://w3id.org/emcm/vocab/song-content/istoriko-topiko>,
+        <https://w3id.org/emcm/vocab/song-content/kalanto>,
+        <https://w3id.org/emcm/vocab/song-content/kleftiko>,
+        <https://w3id.org/emcm/vocab/song-content/klimakoto>,
+        <https://w3id.org/emcm/vocab/song-content/latrevtiko>,
+        <https://w3id.org/emcm/vocab/song-content/latrevtiko-evchetiko>,
+        <https://w3id.org/emcm/vocab/song-content/listriko>,
+        <https://w3id.org/emcm/vocab/song-content/logio>,
+        <https://w3id.org/emcm/vocab/song-content/moiroloi>,
+        <https://w3id.org/emcm/vocab/song-content/moiroloi-didaktiko>,
+        <https://w3id.org/emcm/vocab/song-content/nanourisma>,
+        <https://w3id.org/emcm/vocab/song-content/navtiko>,
+        <https://w3id.org/emcm/vocab/song-content/paichnidi>,
+        <https://w3id.org/emcm/vocab/song-content/paidiko>,
+        <https://w3id.org/emcm/vocab/song-content/paralogi>,
+        <https://w3id.org/emcm/vocab/song-content/parodia>,
+        <https://w3id.org/emcm/vocab/song-content/patriotiko>,
+        <https://w3id.org/emcm/vocab/song-content/peripaichtiko>,
+        <https://w3id.org/emcm/vocab/song-content/satiriko>,
+        <https://w3id.org/emcm/vocab/song-content/tachtarisma>,
+        <https://w3id.org/emcm/vocab/song-content/thalassino>,
+        <https://w3id.org/emcm/vocab/song-content/tis-douleias>,
+        <https://w3id.org/emcm/vocab/song-content/ton-chamenon-patridon>,
+        <https://w3id.org/emcm/vocab/song-content/ton-voskon>,
+        <https://w3id.org/emcm/vocab/song-content/topiko>,
+        <https://w3id.org/emcm/vocab/song-content/topiko-epeisodio>,
+        <https://w3id.org/emcm/vocab/song-content/topiko-erotiko-epeisodio>,
+        <https://w3id.org/emcm/vocab/song-content/tou-charou>,
+        <https://w3id.org/emcm/vocab/song-content/tou-glentiou>,
+        <https://w3id.org/emcm/vocab/song-content/tou-kaimou>,
+        <https://w3id.org/emcm/vocab/song-content/tou-krasiou>,
+        <https://w3id.org/emcm/vocab/song-content/tou-polemou>,
+        <https://w3id.org/emcm/vocab/song-content/tou-stratou>,
+        <https://w3id.org/emcm/vocab/song-content/tou-trapeziou>,
+        <https://w3id.org/emcm/vocab/song-content/xenitias>,
+        <https://w3id.org/emcm/vocab/song-content/xenitias-didaktiko> .
+

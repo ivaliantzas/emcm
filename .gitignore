@@ -1,0 +1,10 @@
+# local data and generated results
+evaluation/data_private/
+evaluation/cq_results.json
+evaluation/shacl_report.json
+evaluation/oops/
+evaluation/reasoner/
+evaluation/results/
+__pycache__/
+*.bak*
+.DS_Store

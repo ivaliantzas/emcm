@@ -1,0 +1,46 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/emcm/vocab/episode-sections/allo> a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "Τμήμα που δεν εντάσσεται στις παραπάνω ενότητες – εισαγωγή, μεταβάσεις, τίτλοι."@el,
+        "A segment that belongs to none of the sections above: introduction, transitions, credits."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/episode-sections/> ;
+    skos:prefLabel "Άλλο"@el,
+        "Other"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/episode-sections/> .
+
+<https://w3id.org/emcm/vocab/episode-sections/glenti> a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "Το μουσικοχορευτικό μέρος της εκπομπής, με συνεχή επιτέλεση."@el,
+        "The music and dance part of the programme, with continuous performance."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/episode-sections/> ;
+    skos:prefLabel "Γλέντι"@el,
+        "Feast"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/episode-sections/> .
+
+<https://w3id.org/emcm/vocab/episode-sections/synenteyxeis> a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "Το μέρος της εκπομπής με συνομιλίες, αφηγήσεις και σχολιασμό."@el,
+        "The part of the programme with conversations, narratives and commentary."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/episode-sections/> ;
+    skos:prefLabel "Συνεντεύξεις"@el,
+        "Interviews"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/episode-sections/> .
+
+<https://w3id.org/emcm/vocab/episode-sections/> a skos:ConceptScheme ;
+    dcterms:description "Οι δομικές ενότητες ενός τηλεοπτικού ή ραδιοφωνικού επεισοδίου, για χρήση με emcm:EMP3_has_episode_section. Περιγράφουν τη θέση ενός χρονοσημασμένου τμήματος μέσα στη ροή της εκπομπής, όχι το είδος του περιεχομένου."@el,
+        "The structural sections of a television or radio episode, for use with EMP3 has episode section. They describe where a time-coded segment stands in the flow of the programme, not the kind of its content."@en ;
+    dcterms:issued "2026-09-12"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-08"^^xsd:date ;
+    dcterms:title "Ενότητες επεισοδίου"@el,
+        "Episode sections"@en ;
+    owl:versionInfo "1.1.0-draft (2026-12-08)" ;
+    skos:hasTopConcept <https://w3id.org/emcm/vocab/episode-sections/allo>,
+        <https://w3id.org/emcm/vocab/episode-sections/glenti>,
+        <https://w3id.org/emcm/vocab/episode-sections/synenteyxeis> .
+

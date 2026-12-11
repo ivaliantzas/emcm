@@ -1,0 +1,37 @@
+{
+  "title": "EMCM – EthnoMusic Conceptual Model",
+  "description": "<p>Ethnomusicological archives document events rather than objects: a song performed at a wedding, a tune played at a village feast, an interview between a researcher and an informant. General-purpose music ontologies describe works, releases and artists, and cannot express this event-centric and culturally specific knowledge. EMCM, the EthnoMusic Conceptual Model, is an ontology engineered in OWL 2 on CIDOC CRM (ISO 21127:2023) and LRMoo. It defines 30 classes and 14 properties for performance, recording, the ethnographic interview, kinship and apprenticeship, consent and access, and is accompanied by 25 bilingual SKOS concept schemes. This deposit contains the ontology, the concept schemes, an example dataset, and the evaluation material: competency questions in SPARQL, SHACL shapes and the tools used to run them.</p><p>Ontology and concept schemes: CC BY 4.0. Code: MIT. See LICENSE.</p>",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Valiantzas, Ioannis",
+      "orcid": "0000-0002-0854-9191",
+      "affiliation": "Department of Music Studies, National and Kapodistrian University of Athens"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "version": "1.0.0-beta.4",
+  "keywords": [
+    "CIDOC CRM",
+    "LRMoo",
+    "ethnomusicology",
+    "ontology engineering",
+    "SKOS",
+    "audiovisual archives",
+    "intangible cultural heritage"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://w3id.org/emcm/",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://w3id.org/hfi/",
+      "relation": "references",
+      "resource_type": "dataset"
+    }
+  ]
+}

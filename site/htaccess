@@ -1,0 +1,63 @@
+# EMCM – content negotiation (Apache)
+Options -MultiViews -Indexes
+AddType text/turtle .ttl
+AddType application/rdf+xml .rdf
+AddType application/ld+json .jsonld
+AddDefaultCharset UTF-8
+
+# open access for browser-based tools (CORS)
+<IfModule mod_headers.c>
+  <FilesMatch "\.(ttl|rdf|jsonld)$">
+    Header set Access-Control-Allow-Origin "*"
+  </FilesMatch>
+</IfModule>
+
+RewriteEngine On
+RewriteBase /emcm/
+
+# 1. namespace root https://w3id.org/emcm/
+RewriteCond %{HTTP_ACCEPT} text/turtle [OR]
+RewriteCond %{HTTP_ACCEPT} application/x-turtle
+RewriteRule ^$ emcm.ttl [R=303,L]
+RewriteCond %{HTTP_ACCEPT} application/rdf\+xml
+RewriteRule ^$ emcm.rdf [R=303,L]
+RewriteCond %{HTTP_ACCEPT} application/ld\+json [OR]
+RewriteCond %{HTTP_ACCEPT} application/json
+RewriteRule ^$ emcm.jsonld [R=303,L]
+RewriteRule ^$ index.html [R=303,L]
+
+# 1b. version IRI  /<version>/  (Turtle unless RDF/XML or JSON-LD is asked for)
+RewriteCond %{HTTP_ACCEPT} application/rdf\+xml
+RewriteRule ^([0-9]+\.[0-9]+\.[0-9]+[A-Za-z0-9.-]*)/$ $1/emcm.rdf [R=303,L]
+RewriteCond %{HTTP_ACCEPT} application/ld\+json [OR]
+RewriteCond %{HTTP_ACCEPT} application/json
+RewriteRule ^([0-9]+\.[0-9]+\.[0-9]+[A-Za-z0-9.-]*)/$ $1/emcm.jsonld [R=303,L]
+RewriteRule ^([0-9]+\.[0-9]+\.[0-9]+[A-Za-z0-9.-]*)/$ $1/emcm.ttl [R=303,L]
+
+# 0. serve existing files/dirs as-is
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# 2. vocabulary scheme roots and concept URIs  /vocab/<scheme>/[<concept>]
+RewriteCond %{HTTP_ACCEPT} text/turtle [OR]
+RewriteCond %{HTTP_ACCEPT} application/x-turtle
+RewriteRule ^vocab/([a-z-]+)/?([A-Za-z0-9._-]*)$ vocab/$1.ttl [R=303,L]
+RewriteCond %{HTTP_ACCEPT} application/rdf\+xml
+RewriteRule ^vocab/([a-z-]+)/?([A-Za-z0-9._-]*)$ vocab/$1.rdf [R=303,L]
+RewriteCond %{HTTP_ACCEPT} application/ld\+json [OR]
+RewriteCond %{HTTP_ACCEPT} application/json
+RewriteRule ^vocab/([a-z-]+)/?([A-Za-z0-9._-]*)$ vocab/$1.jsonld [R=303,L]
+RewriteRule ^vocab/([a-z-]+)/?$ vocab/$1.html [R=303,L]
+RewriteRule ^vocab/([a-z-]+)/([A-Za-z0-9._-]+)$ vocab/$1.html#$2 [R=303,NE,L]
+
+# 3. ontology term URIs  /EM1_Music_Performance, /EMP1_...
+RewriteCond %{HTTP_ACCEPT} text/turtle [OR]
+RewriteCond %{HTTP_ACCEPT} application/x-turtle
+RewriteRule ^[A-Za-z0-9._-]+$ emcm.ttl [R=303,L]
+RewriteCond %{HTTP_ACCEPT} application/rdf\+xml
+RewriteRule ^[A-Za-z0-9._-]+$ emcm.rdf [R=303,L]
+RewriteCond %{HTTP_ACCEPT} application/ld\+json [OR]
+RewriteCond %{HTTP_ACCEPT} application/json
+RewriteRule ^[A-Za-z0-9._-]+$ emcm.jsonld [R=303,L]
+RewriteRule ^([A-Za-z0-9._-]+)$ index.html#$1 [R=303,NE,L]

@@ -1,0 +1,2516 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix hfi: <https://w3id.org/hfi/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/hfi/collection/alles-paradoseis> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:giayli-tampour,
+        hfi:kachon,
+        hfi:mpentir,
+        hfi:mpouzouk,
+        hfi:panduri,
+        hfi:tabur,
+        hfi:tarhu,
+        hfi:tsoumpous ;
+    skos:prefLabel "Όργανα άλλων μουσικών παραδόσεων"@el,
+        "Instruments of other musical traditions"@en ;
+    skos:scopeNote "Όργανα εκτός ελληνικής και δυτικοευρωπαϊκής παράδοσης που τεκμηριώνονται σε επιτελέσεις των συλλογών (π.χ. οθωμανικά, καυκασιανά, λατινοαμερικανικά). Εισδοχή μόνο με τεκμηριωμένη χρήση."@el .
+
+<https://w3id.org/hfi/collection/chalkina> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:korneta,
+        hfi:toumpa,
+        hfi:trompeta,
+        hfi:tromponi ;
+    skos:prefLabel "Χάλκινα"@el,
+        "Brass band instruments"@en ;
+    skos:scopeNote "Τα χάλκινα πνευστά των κομπανιών της Μακεδονίας."@el .
+
+<https://w3id.org/hfi/collection/evropaika-organa> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:armonio,
+        hfi:banjo,
+        hfi:fagoto,
+        hfi:flauto,
+        hfi:fysarmonika,
+        hfi:gioukalili,
+        hfi:gkran-kasa,
+        hfi:ilektriki-kithara,
+        hfi:kontrabaso,
+        hfi:mandola,
+        hfi:mpagian,
+        hfi:mpantoneon,
+        hfi:piano,
+        hfi:saxofono,
+        hfi:tamporello,
+        hfi:tampourlo,
+        hfi:viola,
+        hfi:violontselo ;
+    skos:prefLabel "Ευρωπαϊκά όργανα σε λαϊκή χρήση"@el,
+        "European instruments in Greek folk use"@en .
+
+<https://w3id.org/hfi/collection/fam-01> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:bourou,
+        hfi:voukino ;
+    skos:prefLabel "αερόφωνα φυσικά (ηχητικά αντικείμενα)"@el,
+        "αερόφωνα φυσικά (ηχητικά αντικείμενα)"@en .
+
+<https://w3id.org/hfi/collection/fam-02> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:angeion,
+        hfi:askomantoura,
+        hfi:gaida,
+        hfi:tsampouna ;
+    skos:prefLabel "ασκαύλοι"@el,
+        "ασκαύλοι"@en .
+
+<https://w3id.org/hfi/collection/fam-03> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:tampourlo ;
+    skos:prefLabel "ευρωπαϊκά κρουστά"@el,
+        "ευρωπαϊκά κρουστά"@en .
+
+<https://w3id.org/hfi/collection/fam-04> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:banjo,
+        hfi:gioukalili,
+        hfi:kithara,
+        hfi:laoutokithara ;
+    skos:prefLabel "ευρωπαϊκά νυκτά (κιθάρα, μπάντζο)"@el,
+        "ευρωπαϊκά νυκτά (κιθάρα, μπάντζο)"@en .
+
+<https://w3id.org/hfi/collection/fam-05> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:piano ;
+    skos:prefLabel "ευρωπαϊκά πληκτροφόρα"@el,
+        "ευρωπαϊκά πληκτροφόρα"@en .
+
+<https://w3id.org/hfi/collection/fam-06> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:fagoto,
+        hfi:flauto ;
+    skos:prefLabel "ευρωπαϊκά πνευστά"@el,
+        "ευρωπαϊκά πνευστά"@en .
+
+<https://w3id.org/hfi/collection/fam-07> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:kontrabaso,
+        hfi:viola,
+        hfi:violi,
+        hfi:violontselo ;
+    skos:prefLabel "ευρωπαϊκά τοξωτά (οικογένεια βιολιού)"@el,
+        "ευρωπαϊκά τοξωτά (οικογένεια βιολιού)"@en .
+
+<https://w3id.org/hfi/collection/fam-08> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:armonio,
+        hfi:ilektriki-kithara ;
+    skos:prefLabel "ηλεκτρόφωνα"@el,
+        "ηλεκτρόφωνα"@en .
+
+<https://w3id.org/hfi/collection/fam-09> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:koudounia,
+        hfi:koutalia,
+        hfi:masia,
+        hfi:rokana,
+        hfi:simantro,
+        hfi:trigono,
+        hfi:tzamala,
+        hfi:zilia ;
+    skos:prefLabel "ιδιόφωνα"@el,
+        "ιδιόφωνα"@en .
+
+<https://w3id.org/hfi/collection/fam-10> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:kachon ;
+    skos:prefLabel "ιδιόφωνα (κρουστά κιβώτια)"@el,
+        "ιδιόφωνα (κρουστά κιβώτια)"@en .
+
+<https://w3id.org/hfi/collection/fam-11> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:panduri ;
+    skos:prefLabel "λαουτοειδή (μακρύλαιμα)"@el,
+        "λαουτοειδή (μακρύλαιμα)"@en .
+
+<https://w3id.org/hfi/collection/fam-12> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:laouto,
+        hfi:mandola,
+        hfi:mandolino,
+        hfi:outi,
+        hfi:politiko-laouto,
+        hfi:tsoumpous ;
+    skos:prefLabel "λαουτοειδή (οικογένεια λαούτου)"@el,
+        "λαουτοειδή (οικογένεια λαούτου)"@en .
+
+<https://w3id.org/hfi/collection/fam-13> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:dodekanisiaki-lyra,
+        hfi:kemanes,
+        hfi:kritiki-lyra,
+        hfi:lyra,
+        hfi:makedoniki-lyra,
+        hfi:politiki-lyra,
+        hfi:pontiaki-lyra,
+        hfi:thrakiki-lyra,
+        hfi:viololyra ;
+    skos:prefLabel "λύρες (αχλαδόσχημες τοξωτές)"@el,
+        "λύρες (αχλαδόσχημες τοξωτές)"@en .
+
+<https://w3id.org/hfi/collection/fam-14> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:tamporello ;
+    skos:prefLabel "μεμβρανόφωνα με πλαίσιο"@el,
+        "μεμβρανόφωνα με πλαίσιο"@en .
+
+<https://w3id.org/hfi/collection/fam-15> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:laterna ;
+    skos:prefLabel "μηχανικά όργανα"@el,
+        "μηχανικά όργανα"@en .
+
+<https://w3id.org/hfi/collection/fam-16> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:sournavli ;
+    skos:prefLabel "μονόγλωσσα αερόφωνα"@el,
+        "μονόγλωσσα αερόφωνα"@en .
+
+<https://w3id.org/hfi/collection/fam-17> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:daires,
+        hfi:defi,
+        hfi:mpentir,
+        hfi:tampoutsa ;
+    skos:prefLabel "ντέφια (τύμπανα πλαισίου)"@el,
+        "ντέφια (τύμπανα πλαισίου)"@en .
+
+<https://w3id.org/hfi/collection/fam-18> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:saxofono ;
+    skos:prefLabel "ξύλινα πνευστά (ευρωπαϊκά)"@el,
+        "ξύλινα πνευστά (ευρωπαϊκά)"@en .
+
+<https://w3id.org/hfi/collection/fam-19> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:tarhu ;
+    skos:prefLabel "οικογένεια λύρας/κεμεντζέ (δοξαρωτά)"@el,
+        "οικογένεια λύρας/κεμεντζέ (δοξαρωτά)"@en .
+
+<https://w3id.org/hfi/collection/fam-20> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:baglamas,
+        hfi:boulgari,
+        hfi:bouzouki,
+        hfi:giogkari,
+        hfi:mpouzouk,
+        hfi:sazi,
+        hfi:tabur,
+        hfi:tambouras,
+        hfi:tsivouri,
+        hfi:tzouras ;
+    skos:prefLabel "οικογένεια ταμπουρά/μπουζουκιού"@el,
+        "οικογένεια ταμπουρά/μπουζουκιού"@en .
+
+<https://w3id.org/hfi/collection/fam-21> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:giayli-tampour ;
+    skos:prefLabel "οικογένεια ταμπουρά/μπουζουκιού (τοξωτό)"@el,
+        "οικογένεια ταμπουρά/μπουζουκιού (τοξωτό)"@en .
+
+<https://w3id.org/hfi/collection/fam-22> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:kanonaki,
+        hfi:santouri,
+        hfi:tsimbalo ;
+    skos:prefLabel "πολύχορδα (σαντούρι, κανονάκι)"@el,
+        "πολύχορδα (σαντούρι, κανονάκι)"@en .
+
+<https://w3id.org/hfi/collection/fam-23> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:daouli,
+        hfi:gkran-kasa,
+        hfi:toumpaki ;
+    skos:prefLabel "τύμπανα δίπλευρα"@el,
+        "τύμπανα δίπλευρα"@en .
+
+<https://w3id.org/hfi/collection/fam-24> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:toumpeleki ;
+    skos:prefLabel "τύμπανα μονόπλευρα"@el,
+        "τύμπανα μονόπλευρα"@en .
+
+<https://w3id.org/hfi/collection/fam-25> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:diplo-souravli,
+        hfi:souravli,
+        hfi:thiamboli ;
+    skos:prefLabel "φλογέρες με αεραγωγό (σουραύλια)"@el,
+        "φλογέρες με αεραγωγό (σουραύλια)"@en .
+
+<https://w3id.org/hfi/collection/fam-26> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:chiliavlin,
+        hfi:flogera,
+        hfi:kaval,
+        hfi:nei,
+        hfi:pistelka,
+        hfi:pithkiavli,
+        hfi:tzamara ;
+    skos:prefLabel "φλογέρες χωρίς αεραγωγό (ανοιχτές)"@el,
+        "φλογέρες χωρίς αεραγωγό (ανοιχτές)"@en .
+
+<https://w3id.org/hfi/collection/fam-27> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:korneta,
+        hfi:toumpa,
+        hfi:trompeta,
+        hfi:tromponi ;
+    skos:prefLabel "χάλκινα πνευστά"@el,
+        "χάλκινα πνευστά"@en .
+
+<https://w3id.org/hfi/collection/fam-28> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:ilektriko-baso ;
+    skos:prefLabel "χορδόφωνα με λαιμό (ηλεκτρικά)"@el,
+        "χορδόφωνα με λαιμό (ηλεκτρικά)"@en .
+
+<https://w3id.org/hfi/collection/fam-29> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:klarino,
+        hfi:mantoura ;
+    skos:prefLabel "όργανα με απλό γλωσσίδι"@el,
+        "όργανα με απλό γλωσσίδι"@en .
+
+<https://w3id.org/hfi/collection/fam-30> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:zournas ;
+    skos:prefLabel "όργανα με διπλό γλωσσίδι"@el,
+        "όργανα με διπλό γλωσσίδι"@en .
+
+<https://w3id.org/hfi/collection/fam-31> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:akornteon,
+        hfi:fysarmonika,
+        hfi:mpagian,
+        hfi:mpantoneon ;
+    skos:prefLabel "όργανα με ελεύθερο γλωσσίδι"@el,
+        "όργανα με ελεύθερο γλωσσίδι"@en .
+
+<https://w3id.org/hfi/collection/ichitika-antikeimena> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:bourou,
+        hfi:rokana,
+        hfi:simantro,
+        hfi:voukino ;
+    skos:prefLabel "Ηχητικά αντικείμενα"@el,
+        "Sound objects"@en ;
+    skos:scopeNote "Ηχογόνα που δεν είναι μουσικά όργανα με τη στενή έννοια."@el .
+
+<https://w3id.org/hfi/collection/reg-01> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:defi,
+        hfi:flogera,
+        hfi:kanonaki,
+        hfi:klarino,
+        hfi:laouto,
+        hfi:outi,
+        hfi:tsimbalo,
+        hfi:tzamara,
+        hfi:violi ;
+    skos:prefLabel "Ήπειρος"@el,
+        "Ήπειρος"@en .
+
+<https://w3id.org/hfi/collection/reg-02> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:laterna,
+        hfi:mandola,
+        hfi:mandolino ;
+    skos:prefLabel "Αθήνα"@el,
+        "Αθήνα"@en .
+
+<https://w3id.org/hfi/collection/reg-03> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:laouto,
+        hfi:mantoura,
+        hfi:santouri,
+        hfi:souravli,
+        hfi:toumpeleki,
+        hfi:tsampouna,
+        hfi:violi ;
+    skos:prefLabel "Αιγαίο"@el,
+        "Αιγαίο"@en .
+
+<https://w3id.org/hfi/collection/reg-04> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:mpagian ;
+    skos:prefLabel "Ανατολική Ευρώπη"@el,
+        "Ανατολική Ευρώπη"@en .
+
+<https://w3id.org/hfi/collection/reg-05> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:politiki-lyra ;
+    skos:prefLabel "Ανατολική Θράκη"@el,
+        "Ανατολική Θράκη"@en .
+
+<https://w3id.org/hfi/collection/reg-06> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:makedoniki-lyra ;
+    skos:prefLabel "Ανατολική Μακεδονία"@el,
+        "Ανατολική Μακεδονία"@en .
+
+<https://w3id.org/hfi/collection/reg-07> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:tarhu ;
+    skos:prefLabel "Ανατολική Μεσόγειος"@el,
+        "Ανατολική Μεσόγειος"@en .
+
+<https://w3id.org/hfi/collection/reg-08> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:mpantoneon ;
+    skos:prefLabel "Αργεντινή"@el,
+        "Αργεντινή"@en .
+
+<https://w3id.org/hfi/collection/reg-09> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:lyra,
+        hfi:zournas ;
+    skos:prefLabel "Αττική"@el,
+        "Αττική"@en .
+
+<https://w3id.org/hfi/collection/reg-10> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:souravli ;
+    skos:prefLabel "Βόρεια Ελλάδα"@el,
+        "Βόρεια Ελλάδα"@en .
+
+<https://w3id.org/hfi/collection/reg-11> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:banjo,
+        hfi:gaida,
+        hfi:kithara,
+        hfi:korneta,
+        hfi:mandolino,
+        hfi:toumpaki,
+        hfi:trompeta,
+        hfi:tromponi ;
+    skos:prefLabel "Βόρειο Αιγαίο"@el,
+        "Βόρειο Αιγαίο"@en .
+
+<https://w3id.org/hfi/collection/reg-12> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:panduri ;
+    skos:prefLabel "Γεωργία"@el,
+        "Γεωργία"@en .
+
+<https://w3id.org/hfi/collection/reg-13> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:laoutokithara ;
+    skos:prefLabel "Δυτική Ελλάδα"@el,
+        "Δυτική Ελλάδα"@en .
+
+<https://w3id.org/hfi/collection/reg-14> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:tzamara ;
+    skos:prefLabel "Δυτική Ρούμελη"@el,
+        "Δυτική Ρούμελη"@en .
+
+<https://w3id.org/hfi/collection/reg-15> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:trompeta ;
+    skos:prefLabel "Δυτική/Κεντρική Μακεδονία"@el,
+        "Δυτική/Κεντρική Μακεδονία"@en .
+
+<https://w3id.org/hfi/collection/reg-16> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:dodekanisiaki-lyra,
+        hfi:kanonaki,
+        hfi:laouto,
+        hfi:lyra,
+        hfi:outi,
+        hfi:souravli,
+        hfi:sournavli,
+        hfi:toumpaki ;
+    skos:prefLabel "Δωδεκάνησα"@el,
+        "Δωδεκάνησα"@en .
+
+<https://w3id.org/hfi/collection/reg-17> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:kithara,
+        hfi:laouto,
+        hfi:mandola,
+        hfi:mandolino,
+        hfi:tamporello,
+        hfi:violi,
+        hfi:zournas ;
+    skos:prefLabel "Επτάνησα"@el,
+        "Επτάνησα"@en .
+
+<https://w3id.org/hfi/collection/reg-18> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:defi,
+        hfi:flogera,
+        hfi:klarino,
+        hfi:laouto,
+        hfi:santouri,
+        hfi:violi,
+        hfi:zilia ;
+    skos:prefLabel "Θεσσαλία"@el,
+        "Θεσσαλία"@en .
+
+<https://w3id.org/hfi/collection/reg-19> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:akornteon,
+        hfi:armonio,
+        hfi:banjo,
+        hfi:daires,
+        hfi:daouli,
+        hfi:diplo-souravli,
+        hfi:flogera,
+        hfi:gaida,
+        hfi:kanonaki,
+        hfi:kaval,
+        hfi:koutalia,
+        hfi:laterna,
+        hfi:lyra,
+        hfi:masia,
+        hfi:outi,
+        hfi:pistelka,
+        hfi:sazi,
+        hfi:thrakiki-lyra,
+        hfi:toumpeleki,
+        hfi:tsimbalo,
+        hfi:tzamala,
+        hfi:violi,
+        hfi:zournas ;
+    skos:prefLabel "Θράκη"@el,
+        "Θράκη"@en .
+
+<https://w3id.org/hfi/collection/reg-20> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:tampoutsa ;
+    skos:prefLabel "Ικαρία"@el,
+        "Ικαρία"@en .
+
+<https://w3id.org/hfi/collection/reg-21> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:kemanes ;
+    skos:prefLabel "Καππαδοκία"@el,
+        "Καππαδοκία"@en .
+
+<https://w3id.org/hfi/collection/reg-22> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:askomantoura,
+        hfi:boulgari,
+        hfi:kritiki-lyra,
+        hfi:laouto,
+        hfi:lyra,
+        hfi:mandolino,
+        hfi:mantoura,
+        hfi:tamporello,
+        hfi:thiamboli,
+        hfi:toumpaki,
+        hfi:tsampouna,
+        hfi:viololyra ;
+    skos:prefLabel "Κρήτη"@el,
+        "Κρήτη"@en .
+
+<https://w3id.org/hfi/collection/reg-23> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:akornteon,
+        hfi:kithara,
+        hfi:mandolino,
+        hfi:sournavli ;
+    skos:prefLabel "Κυκλάδες"@el,
+        "Κυκλάδες"@en .
+
+<https://w3id.org/hfi/collection/reg-24> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:giayli-tampour,
+        hfi:kanonaki,
+        hfi:laterna,
+        hfi:lyra,
+        hfi:nei,
+        hfi:politiki-lyra,
+        hfi:politiko-laouto,
+        hfi:tabur ;
+    skos:prefLabel "Κωνσταντινούπολη"@el,
+        "Κωνσταντινούπολη"@en .
+
+<https://w3id.org/hfi/collection/reg-25> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:pithkiavli,
+        hfi:tampoutsa ;
+    skos:prefLabel "Κύπρος"@el,
+        "Κύπρος"@en .
+
+<https://w3id.org/hfi/collection/reg-26> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:daires,
+        hfi:daouli,
+        hfi:gaida,
+        hfi:kemanes,
+        hfi:klarino,
+        hfi:korneta,
+        hfi:koudounia,
+        hfi:lyra,
+        hfi:pontiaki-lyra,
+        hfi:saxofono,
+        hfi:toumpa,
+        hfi:toumpeleki,
+        hfi:tromponi,
+        hfi:tsimbalo,
+        hfi:zilia,
+        hfi:zournas ;
+    skos:prefLabel "Μακεδονία"@el,
+        "Μακεδονία"@en .
+
+<https://w3id.org/hfi/collection/reg-27> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:daires,
+        hfi:kanonaki,
+        hfi:koutalia,
+        hfi:mpouzouk,
+        hfi:nei,
+        hfi:outi,
+        hfi:politiko-laouto,
+        hfi:santouri,
+        hfi:sazi,
+        hfi:tabur,
+        hfi:toumpeleki,
+        hfi:tsoumpous ;
+    skos:prefLabel "Μικρά Ασία"@el,
+        "Μικρά Ασία"@en .
+
+<https://w3id.org/hfi/collection/reg-28> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:mpagian ;
+    skos:prefLabel "Ουκρανία"@el,
+        "Ουκρανία"@en .
+
+<https://w3id.org/hfi/collection/reg-29> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:mpantoneon ;
+    skos:prefLabel "Ουρουγουάη"@el,
+        "Ουρουγουάη"@en .
+
+<https://w3id.org/hfi/collection/reg-30> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:laterna ;
+    skos:prefLabel "Πειραιάς"@el,
+        "Πειραιάς"@en .
+
+<https://w3id.org/hfi/collection/reg-31> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:daouli,
+        hfi:defi,
+        hfi:flogera,
+        hfi:giogkari,
+        hfi:klarino,
+        hfi:santouri,
+        hfi:tambouras,
+        hfi:violi,
+        hfi:zournas ;
+    skos:prefLabel "Πελοπόννησος"@el,
+        "Πελοπόννησος"@en .
+
+<https://w3id.org/hfi/collection/reg-32> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:angeion,
+        hfi:chiliavlin,
+        hfi:daires,
+        hfi:daouli,
+        hfi:kemanes,
+        hfi:lyra,
+        hfi:panduri,
+        hfi:pontiaki-lyra,
+        hfi:sazi,
+        hfi:zournas ;
+    skos:prefLabel "Πόντος"@el,
+        "Πόντος"@en .
+
+<https://w3id.org/hfi/collection/reg-33> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:daouli,
+        hfi:giogkari,
+        hfi:tambouras,
+        hfi:zournas ;
+    skos:prefLabel "Ρούμελη"@el,
+        "Ρούμελη"@en .
+
+<https://w3id.org/hfi/collection/reg-34> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:mpagian ;
+    skos:prefLabel "Ρωσία"@el,
+        "Ρωσία"@en .
+
+<https://w3id.org/hfi/collection/reg-35> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:laterna ;
+    skos:prefLabel "Σμύρνη"@el,
+        "Σμύρνη"@en .
+
+<https://w3id.org/hfi/collection/reg-36> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:flogera,
+        hfi:klarino ;
+    skos:prefLabel "Στερεά"@el,
+        "Στερεά"@en .
+
+<https://w3id.org/hfi/collection/reg-37> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:laoutokithara ;
+    skos:prefLabel "Στερεά Ελλάδα"@el,
+        "Στερεά Ελλάδα"@en .
+
+<https://w3id.org/hfi/collection/reg-38> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:laterna,
+        hfi:tsivouri ;
+    skos:prefLabel "Σύρος"@el,
+        "Σύρος"@en .
+
+<https://w3id.org/hfi/collection/reg-39> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:giayli-tampour,
+        hfi:mpouzouk,
+        hfi:tarhu ;
+    skos:prefLabel "Τουρκία"@el,
+        "Τουρκία"@en .
+
+<https://w3id.org/hfi/collection/reg-40> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:baglamas,
+        hfi:bouzouki,
+        hfi:flauto,
+        hfi:fysarmonika,
+        hfi:kanonaki,
+        hfi:kithara,
+        hfi:kontrabaso,
+        hfi:nei,
+        hfi:outi,
+        hfi:piano,
+        hfi:politiki-lyra,
+        hfi:saxofono,
+        hfi:tampourlo,
+        hfi:toumpeleki,
+        hfi:tsivouri,
+        hfi:tsoumpous,
+        hfi:tzouras,
+        hfi:viola,
+        hfi:violontselo ;
+    skos:prefLabel "αστικά κέντρα"@el,
+        "αστικά κέντρα"@en .
+
+<https://w3id.org/hfi/collection/reg-41> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:akornteon,
+        hfi:fagoto,
+        hfi:ilektriki-kithara,
+        hfi:kontrabaso,
+        hfi:piano ;
+    skos:prefLabel "λαϊκές ορχήστρες"@el,
+        "λαϊκές ορχήστρες"@en .
+
+<https://w3id.org/hfi/collection/reg-42> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:simantro ;
+    skos:prefLabel "μοναστήρια"@el,
+        "μοναστήρια"@en .
+
+<https://w3id.org/hfi/collection/reg-43> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:bourou ;
+    skos:prefLabel "νησιά"@el,
+        "νησιά"@en .
+
+<https://w3id.org/hfi/collection/reg-44> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:akornteon,
+        hfi:baglamas,
+        hfi:bouzouki,
+        hfi:daouli,
+        hfi:defi,
+        hfi:flogera,
+        hfi:ilektriko-baso,
+        hfi:klarino,
+        hfi:koudounia,
+        hfi:koutalia,
+        hfi:laouto,
+        hfi:laoutokithara,
+        hfi:rokana,
+        hfi:santouri,
+        hfi:simantro,
+        hfi:tambouras,
+        hfi:trigono,
+        hfi:violi,
+        hfi:zilia ;
+    skos:prefLabel "πανελλήνια"@el,
+        "πανελλήνια"@en .
+
+<https://w3id.org/hfi/collection/reg-45> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:bourou ;
+    skos:prefLabel "παράκτιες περιοχές"@el,
+        "παράκτιες περιοχές"@en .
+
+<https://w3id.org/hfi/collection/reg-46> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:kachon ;
+    skos:prefLabel "σύγχρονα σχήματα"@el,
+        "σύγχρονα σχήματα"@en .
+
+<https://w3id.org/hfi/collection/reg-47> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:tarhu ;
+    skos:prefLabel "σύγχρονο όργανο"@el,
+        "σύγχρονο όργανο"@en .
+
+<https://w3id.org/hfi/collection/reg-48> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:flauto,
+        hfi:tampourlo ;
+    skos:prefLabel "φιλαρμονικές"@el,
+        "φιλαρμονικές"@en .
+
+<https://w3id.org/hfi/collection/reg-49> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:voukino ;
+    skos:prefLabel "ύπαιθρος"@el,
+        "ύπαιθρος"@en .
+
+<https://w3id.org/hfi/collection/krousta> a skos:Collection ;
+    skos:inScheme hfi: ;
+    skos:member hfi:daires,
+        hfi:daouli,
+        hfi:defi,
+        hfi:gkran-kasa,
+        hfi:koudounia,
+        hfi:koutalia,
+        hfi:masia,
+        hfi:mpentir,
+        hfi:rokana,
+        hfi:simantro,
+        hfi:tamporello,
+        hfi:tampourlo,
+        hfi:tampoutsa,
+        hfi:toumpaki,
+        hfi:toumpeleki,
+        hfi:trigono,
+        hfi:tzamala,
+        hfi:zilia ;
+    skos:prefLabel "Κρουστά"@el,
+        "Percussion"@en ;
+    skos:scopeNote "Συλλογική έννοια για τα κρουστά (μεμβρανόφωνα και ιδιόφωνα)."@el .
+
+hfi:hs-111-11 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:idiophona ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/5> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:tzamala ;
+    skos:notation "111.11" ;
+    skos:prefLabel "Κρόταλα ράβδων (συγκρουόμενα ξύλα)"@el,
+        "Concussion sticks or stick clappers"@en .
+
+hfi:hs-111-14 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:idiophona ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/8> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:koutalia ;
+    skos:notation "111.14" ;
+    skos:prefLabel "Συγκρουόμενα σκεύη"@el,
+        "Concussion vessels or vessel clappers"@en .
+
+hfi:hs-111-211 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:idiophona ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/14> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:trigono ;
+    skos:notation "111.211" ;
+    skos:prefLabel "Κρουόμενες ράβδοι"@el,
+        "(Individual) percussion sticks"@en .
+
+hfi:hs-111-221 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:idiophona ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/17> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:simantro ;
+    skos:notation "111.221" ;
+    skos:prefLabel "Κρουόμενες πλάκες"@el,
+        "(Individual) percussion plaques"@en .
+
+hfi:hs-111-242 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:idiophona ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/32> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:koudounia ;
+    skos:notation "111.242" ;
+    skos:prefLabel "Κουδούνια με γλωσσίδι"@el,
+        "(Individual) clapper bells"@en .
+
+hfi:hs-112-24 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:idiophona ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/54> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:rokana ;
+    skos:notation "112.24" ;
+    skos:prefLabel "Ξυόμενοι τροχοί (ροκάνες)"@el,
+        "Scraped wheels or cog rattles"@en .
+
+hfi:hs-211-212-12 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:memvranophona ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/2180> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:daouli ;
+    skos:notation "211.212.12" ;
+    skos:prefLabel "Μεμονωμένα κυλινδρικά τύμπανα με δύο μεμβράνες, κρουόμενα και στις δύο"@el,
+        "Individual double-skin cylindrical drums, both heads played"@en .
+
+hfi:hs-211-26 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:memvranophona ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/112> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:toumpeleki ;
+    skos:notation "211.26" ;
+    skos:prefLabel "Ποτηρόσχημα τύμπανα"@el,
+        "Goblet-shaped drums"@en .
+
+hfi:hs-314-122-4-8 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:hs-314-122-4 ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/6458> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:piano ;
+    skos:notation "314.122-4-8" ;
+    skos:prefLabel "Επίπεδα πολύχορδα κρουόμενα, με πληκτρολόγιο"@el,
+        "True board zithers with resonator box sounded by hammers or beaters, with keyboard"@en .
+
+hfi:hs-314-122-6 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:chordophona ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/6460> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:kanonaki ;
+    skos:notation "314.122-6" ;
+    skos:prefLabel "Επίπεδα πολύχορδα με ηχείο-κιβώτιο, νυσσόμενα με πλήκτρο"@el,
+        "True board zithers with resonator box sounded by plectrum"@en .
+
+hfi:hs-314-122-9 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:chordophona ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/6462> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:laterna ;
+    skos:notation "314.122-9" ;
+    skos:prefLabel "Επίπεδα πολύχορδα με μηχανική κίνηση"@el,
+        "Mechanically driven true board zithers with resonator box"@en .
+
+hfi:hs-412-132-62-8 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:hs-412-132 ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/6769> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:akornteon ;
+    skos:notation "412.132-62-8" ;
+    skos:prefLabel "Σύνολα ελεύθερων γλωσσιδίων με φυσερό και πληκτρολόγιο"@el,
+        "Sets of free reeds with flexible air reservoir, with keyboard"@en .
+
+hfi:hs-421-121-12 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:aerophona ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/268> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:flauto ;
+    skos:notation "421.121.12" ;
+    skos:prefLabel "Ανοιχτοί πλαγίαυλοι με δακτυλότρυπες"@el,
+        "Open side-blown flutes with fingerholes"@en .
+
+hfi:hs-421-221-12 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:aerophona ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/293> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:souravli ;
+    skos:notation "421.221.12" ;
+    skos:prefLabel "Ανοιχτές φλογέρες με εσωτερικό αεραγωγό, με δακτυλότρυπες"@el,
+        "Open flutes with internal duct with fingerholes"@en .
+
+hfi:hs-422-212 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:aerophona ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:saxofono ;
+    skos:notation "422.212" ;
+    skos:prefLabel "422.212"@el,
+        "422.212"@en .
+
+hfi:hs-423-111 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:aerophona ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/336> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:bourou ;
+    skos:notation "423.111" ;
+    skos:prefLabel "Κοχύλια-σάλπιγγες, φυσούμενα στο άκρο"@el,
+        "End-blown conches"@en .
+
+hfi:hs-423-121 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:aerophona ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/341> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:voukino ;
+    skos:notation "423.121" ;
+    skos:prefLabel "Φυσικά χάλκινα/κέρατα, φυσούμενα στο άκρο"@el,
+        "End-blown labrosones"@en .
+
+hfi:hs-423-22 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:aerophona ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/356> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:tromponi ;
+    skos:notation "423.22" ;
+    skos:prefLabel "Χάλκινα με ολκό (τρομπόνια)"@el,
+        "Labrosones with slides"@en .
+
+hfi:chiliavlin a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "γαβάλ (Πόντος)"@el,
+        "χειλιαύλι"@el,
+        "Pontic kaval"@en,
+        "chiliavlin"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/253>,
+        <http://www.mimo-db.eu/InstrumentsKeywords/3940> ;
+    skos:broader hfi:hs-421-111-12 ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Χειλιαύλιν"@el,
+        "Chiliavlin (Pontic flute)"@en ;
+    skos:scopeNote "Περιοχές: Πόντος"@el .
+
+hfi:diplo-souravli a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:souravli ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Διπλό σουραύλι"@el,
+        "Diplo souravli (Thracian double flute)"@en ;
+    skos:scopeNote "Περιοχές: Θράκη"@el,
+        "Τεκμηριωμένο στο Διδυμότειχο Έβρου."@el .
+
+hfi:dodekanisiaki-lyra a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "λύρα Κάσου"@el,
+        "λύρα Καρπάθου"@el,
+        "λύρα με γερακοκούδουνα"@el,
+        "Karpathos lyra"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/InstrumentsKeywords/3186> ;
+    skos:broader hfi:lyra ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Λύρα Δωδεκανήσου"@el,
+        "Dodecanese lyra"@en ;
+    skos:scopeNote "Περιοχές: Δωδεκάνησα (Κάρπαθος, Κάσος, Χάλκη)"@el .
+
+hfi:gioukalili a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "ουκουλέλε"@el ;
+    skos:broader hfi:hs-321-322 ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Γιουκαλίλι"@el,
+        "Ukulele"@en .
+
+hfi:hs-111-142 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:idiophona ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/10> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:masia,
+        hfi:zilia ;
+    skos:notation "111.142" ;
+    skos:prefLabel "Κύμβαλα"@el,
+        "Cymbals"@en .
+
+hfi:hs-422-112 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:aerophona ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/318> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:fagoto,
+        hfi:zournas ;
+    skos:notation "422.112" ;
+    skos:prefLabel "Όμποε (διπλό γλωσσίδι) με κωνική διάτρηση"@el,
+        "(Single) oboes with conical bore"@en .
+
+hfi:hs-422-211 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:aerophona ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:hs-422-211-2,
+        hfi:sournavli ;
+    skos:notation "422.211" ;
+    skos:prefLabel "422.211"@el,
+        "422.211"@en .
+
+hfi:hs-422-211-2 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:hs-422-211 ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/326> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:klarino,
+        hfi:mantoura ;
+    skos:notation "422.211.2" ;
+    skos:prefLabel "Κλαρινέτα με κυλινδρική διάτρηση και δακτυλότρυπες"@el,
+        "(Single) clarinets with cylindrical bore, with fingerholes"@en .
+
+hfi:ilektriko-baso a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "μπάσο"@el,
+        "μπάσο κιθάρα"@el,
+        "bass guitar"@en,
+        "electric bass guitar"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/206> ;
+    skos:broader hfi:hs-321-322 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/3235>,
+        <http://www.wikidata.org/entity/Q64166304> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Ηλεκτρικό μπάσο"@el,
+        "Electric bass"@en ;
+    skos:scopeNote "Περιοχές: πανελλήνια (σύγχρονα σχήματα)"@el .
+
+hfi:ilektrophona a crm:E55_Type,
+        skos:Concept ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/6154> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:armonio,
+        hfi:ilektriki-kithara ;
+    skos:notation "5" ;
+    skos:prefLabel "Ηλεκτρόφωνα"@el,
+        "Electrophones"@en ;
+    skos:topConceptOf hfi: .
+
+hfi:kaval a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "γαβάλ (Θράκη)"@el,
+        "καβάλι"@el ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/253> ;
+    skos:broader hfi:hs-421-111-12 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/3983> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Καβάλ"@el,
+        "Kaval"@en ;
+    skos:scopeNote "Περιοχές: Θράκη (βόρεια)"@el .
+
+hfi:krousta a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "κρουστά"@el,
+        "κρουστά όργανα"@el,
+        "percussion"@en,
+        "percussion instruments"@en ;
+    skos:definition "Ένα ή περισσότερα κρουστά όργανα (ιδιόφωνα ή μεμβρανόφωνα κατά Hornbostel–Sachs) που η πηγή ή ο τεκμηριωτής δεν προσδιορίζει."@el,
+        "One or more percussion instruments (idiophones or membranophones in the Hornbostel–Sachs classification) that the source or the cataloguer does not identify."@en ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Κρουστά (αδιευκρίνιστα)"@el,
+        "Percussion (unspecified)"@en ;
+    skos:related <https://w3id.org/hfi/collection/krousta>,
+        hfi:idiophona,
+        hfi:memvranophona ;
+    skos:scopeNote "Χρησιμοποιείται όταν η καταλογογράφηση δεν διακρίνει το συγκεκριμένο κρουστό. Να αντικαθίσταται από ειδικότερη έννοια (π.χ. νταούλι, ντέφι, τουμπάκι) όταν η πηγή το επιτρέπει. Τα συγκεκριμένα κρουστά συγκεντρώνονται στη συλλογή «Κρουστά»."@el ;
+    skos:topConceptOf hfi: .
+
+hfi:makedoniki-lyra a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "κεμενέ (Δράμα)"@el,
+        "λύρα Δράμας"@el,
+        "λύρα Μακεδονίας"@el ;
+    skos:broadMatch <http://www.mimo-db.eu/InstrumentsKeywords/3186> ;
+    skos:broader hfi:lyra ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Μακεδονική λύρα"@el,
+        "Macedonian lyra"@en ;
+    skos:scopeNote "Περιοχές: Ανατολική Μακεδονία (Δράμα, Καλή Βρύση)"@el,
+        "Τεκμηριωμένη στα χωριά Μοναστηράκι, Πετρούσα, Πύργοι και Ξηροπόταμος της Δράμας, με την τοπική ονομασία «κεμενέ». Κούρδισμα Λα–Λα–Μι."@el .
+
+hfi:pistelka a crm:E55_Type,
+        skos:Concept ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/253> ;
+    skos:broader hfi:hs-421-111-12 ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Πιστέλκα"@el,
+        "Pistelka"@en ;
+    skos:scopeNote "Περιοχές: Θράκη"@el,
+        "Ροδόπη Ξάνθης – πομακικό ρεπερτόριο."@el .
+
+hfi:pithkiavli a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "πιθκιαύλιν"@el,
+        "Cypriot shepherd pipe"@en ;
+    skos:broader hfi:hs-421-111-12 ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Πιθκιαύλι"@el,
+        "Pithkiavli"@en ;
+    skos:scopeNote "Περιοχές: Κύπρος"@el .
+
+hfi:thiamboli a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "γλωσσοχάμπουλο"@el,
+        "θαμπιόλι"@el,
+        "μπαμπιόλι"@el,
+        "πειροχάμπουλο"@el,
+        "σφυροχάμπουλο"@el,
+        "χαμπιόλι"@el,
+        "habioli"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/InstrumentsKeywords/3932> ;
+    skos:broader hfi:souravli ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Θιαμπόλι"@el,
+        "Thiamboli"@en ;
+    skos:scopeNote "Περιοχές: Κρήτη"@el .
+
+hfi:thrakiki-lyra a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "θρακική λύρα"@el,
+        "λύρα Θράκης"@el ;
+    skos:broadMatch <http://www.mimo-db.eu/InstrumentsKeywords/3186> ;
+    skos:broader hfi:lyra ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Θρακιώτικη λύρα"@el,
+        "Thracian lyra"@en ;
+    skos:scopeNote "Παίζεται και στους προσφυγικούς οικισμούς των Κωστιλιδών στη Μακεδονία, όπως η Αγία Ελένη Σερρών."@el,
+        "Περιοχές: Θράκη (Έβρος, Ροδόπη)"@el .
+
+hfi:viololyra a crm:E55_Type,
+        skos:Concept ;
+    skos:broadMatch <http://www.mimo-db.eu/InstrumentsKeywords/3186> ;
+    skos:broader hfi:kritiki-lyra ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Βιολόλυρα"@el,
+        "Viololyra"@en ;
+    skos:scopeNote "Περιοχές: Κρήτη"@el .
+
+hfi:angeion a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "αγγείο"@el,
+        "τουλούμ"@el,
+        "τουλούμι Πόντου"@el,
+        "angeion"@en,
+        "tulum"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/6519> ;
+    skos:broader hfi:hs-422-22-62 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/3775> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Αγγείον"@el,
+        "Angeion (Pontic bagpipe)"@en ;
+    skos:related hfi:tsampouna ;
+    skos:scopeNote "Περιοχές: Πόντος"@el .
+
+hfi:armonio a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "ηλεκτρονικό αρμόνιο"@el,
+        "πλήκτρο"@el,
+        "keyboard"@en ;
+    skos:broader hfi:ilektrophona ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Αρμόνιο"@el,
+        "Electronic keyboard"@en ;
+    skos:scopeNote "Περιοχές: Θράκη"@el,
+        "Το ηλεκτρονικό πλήκτρο των σύγχρονων μειονοτικών συγκροτημάτων της Θράκης (Κομοτηνή, Ξάνθη)."@el .
+
+hfi:boulgari a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "μπουργάνα"@el,
+        "bulgari"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/205>,
+        <http://www.mimo-db.eu/InstrumentsKeywords/3313> ;
+    skos:broader hfi:hs-321-321 ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Μπουλγαρί"@el,
+        "Boulgari"@en ;
+    skos:related hfi:tambouras ;
+    skos:scopeNote "Περιοχές: Κρήτη (Ηράκλειο, Ρέθυμνο)"@el .
+
+hfi:fagoto a crm:E55_Type,
+        skos:Concept ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/318> ;
+    skos:broader hfi:hs-422-112 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/3795> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Φαγκότο"@el,
+        "Bassoon"@en ;
+    skos:scopeNote "Περιοχές: λαϊκές ορχήστρες"@el .
+
+hfi:fysarmonika a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "αρμόνικα του στόματος"@el,
+        "mouth organ"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/236> ;
+    skos:broader hfi:hs-412-132 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/4111> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Φυσαρμόνικα"@el,
+        "Harmonica"@en ;
+    skos:scopeNote "Περιοχές: αστικά κέντρα"@el .
+
+hfi:gkran-kasa a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "γκρανκάσα"@el,
+        "gran cassa"@en ;
+    skos:broader hfi:hs-211-212-1 ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Γκραν κάσα"@el,
+        "Bass drum"@en .
+
+hfi:hs-211-212-1 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:memvranophona ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/106> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:gkran-kasa,
+        hfi:tampourlo,
+        hfi:toumpaki ;
+    skos:notation "211.212.1" ;
+    skos:prefLabel "Μεμονωμένα κυλινδρικά τύμπανα με δύο μεμβράνες"@el,
+        "Individual double-skin cylindrical drums"@en .
+
+hfi:hs-314-122-4 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:chordophona ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/6456> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:hs-314-122-4-8,
+        hfi:santouri,
+        hfi:tsimbalo ;
+    skos:notation "314.122-4" ;
+    skos:prefLabel "Επίπεδα πολύχορδα με ηχείο-κιβώτιο, κρουόμενα με μπαγκέτες"@el,
+        "True board zithers with resonator box sounded by hammers or beaters"@en .
+
+hfi:hs-321-321-7 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:hs-321-321 ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/6470> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:giayli-tampour,
+        hfi:kemanes,
+        hfi:lyra ;
+    skos:notation "321.321-7" ;
+    skos:prefLabel "Λαουτοειδή με λαιμό και σκαφωτό ηχείο, τοξωτά"@el,
+        "Necked bowl lutes sounded by bowing"@en .
+
+hfi:hs-423-23 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:aerophona ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/357> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:korneta,
+        hfi:toumpa,
+        hfi:trompeta ;
+    skos:notation "423.23" ;
+    skos:prefLabel "Χάλκινα με βαλβίδες"@el,
+        "Labrosones with valves"@en .
+
+hfi:ilektriki-kithara a crm:E55_Type,
+        skos:Concept ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/6154> ;
+    skos:broader hfi:ilektrophona ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/3236> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Ηλεκτρική κιθάρα"@el,
+        "Electric guitar"@en ;
+    skos:scopeNote "Περιοχές: λαϊκές ορχήστρες"@el .
+
+hfi:kachon a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "cajon"@en ;
+    skos:broader hfi:idiophona ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/2520> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Καχόν"@el,
+        "Cajón"@en ;
+    skos:scopeNote "Περιοχές: σύγχρονα σχήματα"@el .
+
+hfi:kritiki-lyra a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "βροντόλυρα"@el,
+        "λυράκι"@el,
+        "λύρα"@el ;
+    skos:broader hfi:lyra ;
+    skos:closeMatch <http://www.mimo-db.eu/InstrumentsKeywords/3186> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:viololyra ;
+    skos:prefLabel "Κρητική λύρα"@el,
+        "Cretan lyra"@en ;
+    skos:scopeNote "Περιοχές: Κρήτη"@el .
+
+hfi:masia a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "μασά"@el,
+        "μασιά με ζίλια"@el,
+        "fire-tongs with jingles"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/10> ;
+    skos:broader hfi:hs-111-142 ;
+    skos:closeMatch <http://www.mimo-db.eu/InstrumentsKeywords/4851> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Μασιά"@el,
+        "Masia"@en ;
+    skos:scopeNote "Περιοχές: Θράκη"@el .
+
+hfi:mpentir a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "bendir frame drum"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/116> ;
+    skos:broader hfi:hs-211-311 ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Μπεντίρ"@el,
+        "Bendir"@en .
+
+hfi:politiko-laouto a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "λάφτα"@el,
+        "λαβτά"@el,
+        "λαούτο Κωνσταντινούπολης"@el,
+        "lavta"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/205> ;
+    skos:broader hfi:hs-321-321 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/5484> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Πολίτικο λαούτο"@el,
+        "Politiko laouto"@en ;
+    skos:scopeNote "Περιοχές: Κωνσταντινούπολη; Μικρά Ασία"@el .
+
+hfi:pontiaki-lyra a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "κεμεντζές"@el,
+        "κεμετζές"@el,
+        "λύρα της Μαύρης Θάλασσας"@el,
+        "kemençe"@en ;
+    skos:broader hfi:lyra ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/3175> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Ποντιακή λύρα"@el,
+        "Pontic lyra"@en ;
+    skos:scopeNote "Περιοχές: Πόντος; Μακεδονία (προσφυγικοί οικισμοί)"@el .
+
+hfi:sournavli a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "πιναύλι"@el,
+        "πινιαύλι"@el,
+        "σουβριάλι"@el,
+        "σουλιαύρι"@el,
+        "σουργάλι"@el,
+        "sournavli"@en ;
+    skos:broader hfi:hs-422-211 ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Σουρναύλι"@el,
+        "Sournavli (Aegean reed pipe)"@en ;
+    skos:scopeNote "Περιοχές: Δωδεκάνησα; Κυκλάδες"@el .
+
+hfi:toumpa a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "μπάσο χάλκινο"@el ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/357> ;
+    skos:broader hfi:hs-423-23 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/4467> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Τούμπα"@el,
+        "Tuba"@en ;
+    skos:scopeNote "Περιοχές: Μακεδονία"@el .
+
+hfi:trigono a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "καμπανάκι"@el,
+        "σήμαντρο (τοπ.)"@el,
+        "σημαντήρι"@el,
+        "σκάρα"@el,
+        "triangle"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/14> ;
+    skos:broader hfi:hs-111-211 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/3005> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Τρίγωνο"@el,
+        "Trigono"@en ;
+    skos:scopeNote "Περιοχές: πανελλήνια (κάλαντα)"@el .
+
+hfi:tzamala a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "tzamala"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/5>,
+        <http://www.mimo-db.eu/InstrumentsKeywords/2424> ;
+    skos:broader hfi:hs-111-11 ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Τζαμάλα"@el,
+        "Tzamala (wooden clapper)"@en ;
+    skos:scopeNote "Περιοχές: Θράκη (Καστανιές Έβρου και γύρω περιοχή)"@el .
+
+hfi:tzamara a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "τζαμάρα Ρούμελης"@el ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/253>,
+        <http://www.mimo-db.eu/InstrumentsKeywords/3940> ;
+    skos:broader hfi:hs-421-111-12 ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Τζαμάρα"@el,
+        "Tzamara"@en ;
+    skos:scopeNote "Περιοχές: Δυτική Ρούμελη; Ήπειρος"@el .
+
+hfi:tzouras a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "καβουράκι (σώμα)"@el ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/205>,
+        <http://www.mimo-db.eu/InstrumentsKeywords/3313> ;
+    skos:broader hfi:hs-321-321 ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Τζουράς"@el,
+        "Tzouras"@en ;
+    skos:related hfi:bouzouki ;
+    skos:scopeNote "Περιοχές: αστικά κέντρα"@el .
+
+hfi:viola a crm:E55_Type,
+        skos:Concept ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/6473> ;
+    skos:broader hfi:hs-321-322-71 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/3561> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Βιόλα"@el,
+        "Viola"@en ;
+    skos:scopeNote "Περιοχές: αστικά κέντρα"@el .
+
+hfi:violontselo a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "τσέλο"@el,
+        "violoncello"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/6473> ;
+    skos:broader hfi:hs-321-322-71 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/3582> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Βιολοντσέλο"@el,
+        "Cello"@en ;
+    skos:scopeNote "Περιοχές: αστικά κέντρα"@el .
+
+hfi:voukino a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "τρουμπέτα"@el,
+        "horn trumpet"@en,
+        "voukino"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/341> ;
+    skos:broader hfi:hs-423-121 ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Βούκινο"@el,
+        "Voukino (horn trumpet)"@en ;
+    skos:scopeNote "Περιοχές: ύπαιθρος (ποιμενικά, δρώμενα)"@el .
+
+hfi:askomantoura a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "ασκομπαντούρα"@el,
+        "Cretan bagpipe"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/6519> ;
+    skos:broader hfi:hs-422-22-62 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/4643> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Ασκομαντούρα"@el,
+        "Askomantoura"@en ;
+    skos:related hfi:mantoura,
+        hfi:tsampouna ;
+    skos:scopeNote "Περιοχές: Κρήτη"@el .
+
+hfi:baglamas a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "μπαγλαμαδάκι"@el ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/205> ;
+    skos:broader hfi:hs-321-321 ;
+    skos:closeMatch <http://www.mimo-db.eu/InstrumentsKeywords/3317> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Μπαγλαμάς"@el,
+        "Baglamas"@en ;
+    skos:related hfi:bouzouki ;
+    skos:scopeNote "Περιοχές: αστικά κέντρα; πανελλήνια"@el .
+
+hfi:banjo a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "μπάντζο-μαντολίνο"@el,
+        "μπάντζο-τσέλο"@el,
+        "πάντζο"@el ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/206> ;
+    skos:broader hfi:hs-321-322 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/3226> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Μπάντζο"@el,
+        "Banjo"@en ;
+    skos:scopeNote "Περιοχές: Θράκη (παλαιότερα); Βόρειο Αιγαίο (Λέσβος)"@el .
+
+hfi:bourou a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "κοχύλι"@el,
+        "bourou"@en,
+        "conch-shell trumpet"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/336> ;
+    skos:broader hfi:hs-423-111 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/4389> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Μπουρού"@el,
+        "Bourou (conch trumpet)"@en ;
+    skos:scopeNote "Περιοχές: νησιά; παράκτιες περιοχές"@el .
+
+hfi:flauto a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "πλαγίαυλος"@el,
+        "flute"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/268> ;
+    skos:broader hfi:hs-421-121-12 ;
+    skos:closeMatch <http://www.mimo-db.eu/InstrumentsKeywords/4093> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Φλάουτο"@el,
+        "Flute (transverse)"@en ;
+    skos:scopeNote "Περιοχές: αστικά κέντρα; φιλαρμονικές"@el .
+
+hfi:gaida a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "γκάιδα"@el,
+        "γκάιντα Θράκης"@el,
+        "γκάιντα Μακεδονίας"@el,
+        "Thracian bagpipe"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/6519>,
+        <http://www.mimo-db.eu/InstrumentsKeywords/3746> ;
+    skos:broader hfi:hs-422-22-62 ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Γκάιντα"@el,
+        "Gaida"@en ;
+    skos:scopeNote "Περιοχές: Θράκη; Μακεδονία; Βόρειο Αιγαίο"@el .
+
+hfi:giayli-tampour a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "yaili tanbur"@el,
+        "δοξαρωτό ταμπούρ"@el,
+        "bowed tanbur"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/6470> ;
+    skos:broader hfi:hs-321-321-7 ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Γιαϊλί ταμπούρ"@el,
+        "Yaylı tanbur"@en ;
+    skos:scopeNote "Περιοχές: Κωνσταντινούπολη; Τουρκία"@el .
+
+hfi:giogkari a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "γιονγκάρ"@el,
+        "τσενγκούζ (κατά Καρακάση)"@el,
+        "yongar"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/205>,
+        <http://www.mimo-db.eu/InstrumentsKeywords/3313> ;
+    skos:broader hfi:hs-321-321 ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Γιογκάρι"@el,
+        "Giogkari"@en ;
+    skos:related hfi:tambouras ;
+    skos:scopeNote "Περιοχές: Πελοπόννησος; Ρούμελη (ιστορικά)"@el .
+
+hfi:hs-321-322-71 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:hs-321-322 ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/6473> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:kontrabaso,
+        hfi:viola,
+        hfi:violi,
+        hfi:violontselo ;
+    skos:notation "321.322-71" ;
+    skos:prefLabel "Κιθαροειδή τοξωτά (οικογένεια βιολιού)"@el,
+        "Necked box lutes or necked guitars sounded by bowing with a bow"@en .
+
+hfi:hs-412-132 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:aerophona ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/236> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:fysarmonika,
+        hfi:hs-412-132-62-8,
+        hfi:mpagian,
+        hfi:mpantoneon ;
+    skos:notation "412.132" ;
+    skos:prefLabel "Σύνολα ελεύθερων γλωσσιδίων"@el,
+        "Sets of free reeds"@en .
+
+hfi:hs-422-22-62 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:aerophona ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/6519> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:angeion,
+        hfi:askomantoura,
+        hfi:gaida,
+        hfi:tsampouna ;
+    skos:notation "422.22-62" ;
+    skos:prefLabel "Ασκαυλοί (σύνολα αυλών με απλό γλωσσίδι και ασκό)"@el,
+        "Sets of clarinets with flexible air reservoir"@en .
+
+hfi:kemanes a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "καππαδοκικός κεμανές"@el,
+        "kemane"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/6470>,
+        <http://www.mimo-db.eu/InstrumentsKeywords/3113> ;
+    skos:broader hfi:hs-321-321-7 ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Κεμανές"@el,
+        "Kemane (Cappadocian fiddle)"@en ;
+    skos:scopeNote "Περιοχές: Καππαδοκία; Πόντος; Μακεδονία (προσφυγικοί οικισμοί)"@el .
+
+hfi:kontrabaso a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "μπάσο"@el,
+        "bass"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/6473> ;
+    skos:broader hfi:hs-321-322-71 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/3111> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Κοντραμπάσο"@el,
+        "Double bass"@en ;
+    skos:scopeNote "Περιοχές: αστικά κέντρα; λαϊκές ορχήστρες"@el .
+
+hfi:korneta a crm:E55_Type,
+        skos:Concept ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/357> ;
+    skos:broader hfi:hs-423-23 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/3860> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Κορνέτα"@el,
+        "Cornet"@en ;
+    skos:scopeNote "Περιοχές: Βόρειο Αιγαίο (Λέσβος); Μακεδονία"@el .
+
+hfi:koudounia a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "κυπριά"@el,
+        "τσοκάνια"@el,
+        "bells"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/32> ;
+    skos:broader hfi:hs-111-242 ;
+    skos:closeMatch <http://www.mimo-db.eu/InstrumentsKeywords/2390> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Κουδούνια"@el,
+        "Koudounia"@en ;
+    skos:scopeNote "Περιοχές: Μακεδονία; πανελλήνια (ποιμενικά, δρώμενα)"@el .
+
+hfi:laoutokithara a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "laouto-guitar"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/206> ;
+    skos:broader hfi:hs-321-322 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/3245> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Λαουτοκιθάρα"@el,
+        "Laoutokithara"@en ;
+    skos:scopeNote "Περιοχές: πανελλήνια (μεταπολεμικά); Δυτική Ελλάδα; Στερεά Ελλάδα"@el .
+
+hfi:mandola a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "μαντολοτσέλο"@el,
+        "mandocello"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/205>,
+        <http://www.mimo-db.eu/InstrumentsKeywords/3509> ;
+    skos:broader hfi:hs-321-321 ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Μαντόλα"@el,
+        "Mandola"@en ;
+    skos:scopeNote "Περιοχές: Επτάνησα; Αθήνα (μαντολινάτες)"@el .
+
+hfi:mantoura a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "διπλή μαντούρα"@el,
+        "Cretan reed clarinet"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/326> ;
+    skos:broader hfi:hs-422-211-2 ;
+    skos:closeMatch <http://www.mimo-db.eu/InstrumentsKeywords/5685> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Μαντούρα"@el,
+        "Mantoura"@en ;
+    skos:related hfi:askomantoura ;
+    skos:scopeNote "Περιοχές: Κρήτη; Αιγαίο"@el .
+
+hfi:mpantoneon a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "μπαντονεόν"@el,
+        "bandoneón"@en ;
+    skos:broader hfi:hs-412-132 ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Μπαντονέον"@el,
+        "Bandoneon"@en ;
+    skos:scopeNote "Περιοχές: Αργεντινή; Ουρουγουάη (τάνγκο)"@el .
+
+hfi:mpouzouk a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "μποζούκ"@el,
+        "bozuk saz"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/205> ;
+    skos:broader hfi:hs-321-321 ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Μπουζούκ"@el,
+        "Bozuk"@en ;
+    skos:scopeNote "Περιοχές: Τουρκία; Μικρά Ασία"@el .
+
+hfi:nei a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "νάι"@el,
+        "nay"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/253> ;
+    skos:broader hfi:hs-421-111-12 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/4229> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Νέι"@el,
+        "Ney"@en ;
+    skos:scopeNote "Περιοχές: Μικρά Ασία; Κωνσταντινούπολη; αστικά κέντρα"@el .
+
+hfi:panduri a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "παντούρ"@el,
+        "panduri"@en ;
+    skos:broader hfi:hs-321-321 ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Παντούρι"@el,
+        "Panduri (Georgian three-string lute)"@en ;
+    skos:scopeNote "Περιοχές: Γεωργία; Πόντος (σύγχρονα σχήματα)"@el .
+
+hfi:piano a crm:E55_Type,
+        skos:Concept ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/6458> ;
+    skos:broader hfi:hs-314-122-4-8 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/2299> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Πιάνο"@el,
+        "Piano"@en ;
+    skos:scopeNote "Περιοχές: αστικά κέντρα; λαϊκές ορχήστρες"@el .
+
+hfi:politiki-lyra a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "κεμεντζές (Πόλης)"@el,
+        "κλασική κεμεντζέ"@el,
+        "Politiki lyra"@en,
+        "classical kemençe"@en ;
+    skos:broader hfi:lyra ;
+    skos:closeMatch <http://www.mimo-db.eu/InstrumentsKeywords/4701> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Πολίτικη λύρα"@el,
+        "Politiki lyra (Constantinopolitan kemençe)"@en ;
+    skos:scopeNote "Περιοχές: Κωνσταντινούπολη; Ανατολική Θράκη; αστικά κέντρα"@el .
+
+hfi:rokana a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "ratchet"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/54> ;
+    skos:broader hfi:hs-112-24 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/3011> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Ροκάνα"@el,
+        "Rokana"@en ;
+    skos:scopeNote "Περιοχές: πανελλήνια (απόκριες, δρώμενα)"@el .
+
+hfi:saxofono a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:hs-422-212 ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Σαξόφωνο"@el,
+        "Saxophone"@en ;
+    skos:scopeNote "Περιοχές: Μακεδονία (χάλκινα); αστικά κέντρα"@el .
+
+hfi:tabur a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "οθωμανικό ταμπούρ"@el,
+        "tanbur"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/205> ;
+    skos:broader hfi:hs-321-321 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/3466> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Ταμπούρ"@el,
+        "Tanbur (Ottoman)"@en ;
+    skos:scopeNote "Περιοχές: Κωνσταντινούπολη; Μικρά Ασία"@el .
+
+hfi:tampoutsa a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "ταμπουτσιά"@el,
+        "τουμπανάς"@el,
+        "τουμπανιδάκι"@el,
+        "tampoutsa"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/116> ;
+    skos:broader hfi:hs-211-311 ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Ταμπουτσά"@el,
+        "Tampoutsa (sieve drum)"@en ;
+    skos:scopeNote "Περιοχές: Κύπρος; Ικαρία (Χρυσομηλιά Φούρνων)"@el .
+
+hfi:trompeta a crm:E55_Type,
+        skos:Concept ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/357> ;
+    skos:broader hfi:hs-423-23 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/4446> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Τρομπέτα"@el,
+        "Trumpet"@en ;
+    skos:scopeNote "Περιοχές: Δυτική/Κεντρική Μακεδονία (Κοζάνη, Φλώρινα, Γουμένισσα); Βόρειο Αιγαίο"@el .
+
+hfi:tromponi a crm:E55_Type,
+        skos:Concept ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/356> ;
+    skos:broader hfi:hs-423-22 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/4369> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Τρομπόνι"@el,
+        "Trombone"@en ;
+    skos:scopeNote "Περιοχές: Μακεδονία; Βόρειο Αιγαίο (Λέσβος)"@el .
+
+hfi:tsimbalo a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "κύμβαλο"@el,
+        "τσιμπάλο"@el ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/6456> ;
+    skos:broader hfi:hs-314-122-4 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/3633> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Τσίμπαλο"@el,
+        "Cimbalom"@en ;
+    skos:scopeNote "Περιοχές: Μακεδονία; Θράκη; Ήπειρος"@el .
+
+hfi:tsivouri a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "γόνατο"@el,
+        "τζιβούρι"@el ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/205>,
+        <http://www.mimo-db.eu/InstrumentsKeywords/3313> ;
+    skos:broader hfi:hs-321-321 ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Τσιβούρι"@el,
+        "Tsivouri"@en ;
+    skos:related hfi:tambouras ;
+    skos:scopeNote "Περιοχές: Σύρος; αστικά κέντρα (προ 1920)"@el .
+
+hfi:tsoumpous a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "τζουμπούς"@el,
+        "cumbus"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/205> ;
+    skos:broader hfi:hs-321-321 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/3338> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Τσουμπούς"@el,
+        "Cümbüş"@en ;
+    skos:scopeNote "Περιοχές: Μικρά Ασία; αστικά κέντρα (προσφυγικά)"@el .
+
+hfi:akornteon a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "αρμόνικα"@el ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/6769> ;
+    skos:broader hfi:hs-412-132-62-8 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/3732> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Ακορντεόν"@el,
+        "Accordion"@en ;
+    skos:scopeNote "Περιοχές: πανελλήνια (20ός αι.); Θράκη; Κυκλάδες; λαϊκές ορχήστρες"@el .
+
+hfi:hs-211-311 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:memvranophona ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/116> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:daires,
+        hfi:defi,
+        hfi:mpentir,
+        hfi:tamporello,
+        hfi:tampoutsa ;
+    skos:notation "211.311" ;
+    skos:prefLabel "Τύμπανα πλαισίου με μία μεμβράνη, χωρίς λαβή"@el,
+        "Single-skin frame drums without handle"@en .
+
+hfi:kithara a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "δημοτική κιθάρα"@el,
+        "λαϊκή κιθάρα"@el ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/206> ;
+    skos:broader hfi:hs-321-322 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/3237> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Κιθάρα"@el,
+        "Guitar"@en ;
+    skos:scopeNote "Περιοχές: Επτάνησα; Κυκλάδες; Βόρειο Αιγαίο; αστικά κέντρα"@el .
+
+hfi:koutalia a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "ξύλινα κουτάλια"@el,
+        "spoons"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/8> ;
+    skos:broader hfi:hs-111-14 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/6787> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Κουτάλια"@el,
+        "Koutalia"@en ;
+    skos:scopeNote "Περιοχές: πανελλήνια; Θράκη; Μικρά Ασία"@el .
+
+hfi:memvranophona a crm:E55_Type,
+        skos:Concept ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/94> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:hs-211-212-1,
+        hfi:hs-211-212-12,
+        hfi:hs-211-26,
+        hfi:hs-211-311 ;
+    skos:notation "2" ;
+    skos:prefLabel "Μεμβρανόφωνα"@el,
+        "Membranophones"@en ;
+    skos:related hfi:krousta ;
+    skos:topConceptOf hfi: .
+
+hfi:mpagian a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "ρωσικό ακορντεόν"@el,
+        "Russian button accordion"@en ;
+    skos:broader hfi:hs-412-132 ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Μπαγιάν"@el,
+        "Bayan"@en ;
+    skos:scopeNote "Περιοχές: Ρωσία; Ουκρανία; Ανατολική Ευρώπη"@el .
+
+hfi:sazi a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "μπαγλαμά (τουρκ.)"@el,
+        "bağlama"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/205> ;
+    skos:broader hfi:hs-321-321 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/3443> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Σάζι"@el,
+        "Saz"@en ;
+    skos:related hfi:tambouras ;
+    skos:scopeNote "Περιοχές: Μικρά Ασία; Θράκη; Πόντος"@el .
+
+hfi:simantro a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "σημαντήρι"@el,
+        "semantron"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/17> ;
+    skos:broader hfi:hs-111-221 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/2999> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Σήμαντρο"@el,
+        "Simantron"@en ;
+    skos:scopeNote "Περιοχές: μοναστήρια; πανελλήνια"@el .
+
+hfi:tamporello a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "ταμπορέλο"@el,
+        "ταμπουρέλο"@el,
+        "tamborello"@en,
+        "tamburello"@en ;
+    skos:broader hfi:hs-211-311 ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Ταμπορέλλο"@el,
+        "Tamborello (jingle frame drum)"@en ;
+    skos:scopeNote "Περιοχές: Επτάνησα; Κρήτη"@el .
+
+hfi:tampourlo a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "ταμπούρλα"@el,
+        "snare drum"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/106> ;
+    skos:broader hfi:hs-211-212-1 ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Ταμπούρλο"@el,
+        "Side drum"@en ;
+    skos:scopeNote "Περιοχές: φιλαρμονικές; αστικά κέντρα"@el .
+
+hfi:tarhu a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "tarhu"@el ;
+    skos:broader hfi:chordophona ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/6836> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Ταρχού"@el,
+        "Tarhu"@en ;
+    skos:scopeNote "Περιοχές: σύγχρονο όργανο (Αυστραλία); Τουρκία; Ανατολική Μεσόγειος"@el .
+
+hfi:toumpaki a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "νταουλάκι"@el,
+        "ντουμπάκι"@el,
+        "ντουμπί"@el,
+        "τουμπί"@el,
+        "τουμπανάκι"@el,
+        "τούμπι"@el,
+        "small double-headed drum"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/106> ;
+    skos:broader hfi:hs-211-212-1 ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Τουμπάκι"@el,
+        "Toumpaki"@en ;
+    skos:scopeNote "Περιοχές: Δωδεκάνησα; Κρήτη; Βόρειο Αιγαίο"@el .
+
+hfi:tsampouna a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "ασκί"@el,
+        "ασκός"@el,
+        "ζαμπούνα"@el,
+        "σαμπούνα"@el,
+        "τουλούμι"@el,
+        "τσαμπουνοφυλάκα"@el,
+        "Aegean bagpipe"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/6519> ;
+    skos:broader hfi:hs-422-22-62 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/4658> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Τσαμπούνα"@el,
+        "Tsampouna"@en ;
+    skos:related hfi:angeion,
+        hfi:askomantoura ;
+    skos:scopeNote "Περιοχές: Αιγαίο (Κυκλάδες, Δωδεκάνησα, Βόρειο Αιγαίο); Κρήτη (ως ασκομαντούρα)"@el .
+
+hfi:zilia a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "ζήλια"@el,
+        "ζιλ"@el,
+        "κύμβαλα"@el,
+        "σαχανάκια (Μέγαρα)"@el,
+        "finger cymbals"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/10>,
+        <http://www.mimo-db.eu/InstrumentsKeywords/2471> ;
+    skos:broader hfi:hs-111-142 ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Ζίλια"@el,
+        "Zilia"@en ;
+    skos:scopeNote "Περιοχές: πανελλήνια; Θεσσαλία; Μακεδονία"@el .
+
+hfi:bouzouki a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "μπουζούκι τετράχορδο"@el,
+        "μπουζούκι τρίχορδο"@el,
+        "μπουζούκια πλατιά (Σταθόπουλος 1913)"@el ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/205> ;
+    skos:broader hfi:hs-321-321 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/3329> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Μπουζούκι"@el,
+        "Bouzouki"@en ;
+    skos:related hfi:baglamas,
+        hfi:tambouras,
+        hfi:tzouras ;
+    skos:scopeNote "Περιοχές: αστικά κέντρα (Πειραιάς, Αθήνα, Θεσσαλονίκη); πανελλήνια"@el .
+
+hfi:chordophona a crm:E55_Type,
+        skos:Concept ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/140> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:hs-314-122-4,
+        hfi:hs-314-122-6,
+        hfi:hs-314-122-9,
+        hfi:hs-321-321,
+        hfi:hs-321-322,
+        hfi:tarhu ;
+    skos:notation "3" ;
+    skos:prefLabel "Χορδόφωνα"@el,
+        "Chordophones"@en ;
+    skos:topConceptOf hfi: .
+
+hfi:hs-321-322 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:chordophona ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/206> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:banjo,
+        hfi:gioukalili,
+        hfi:hs-321-322-71,
+        hfi:ilektriko-baso,
+        hfi:kithara,
+        hfi:laoutokithara ;
+    skos:notation "321.322" ;
+    skos:prefLabel "Λαουτοειδή με λαιμό και κιβωτιόσχημο ηχείο (κιθαροειδή)"@el,
+        "Necked box lutes or necked guitars"@en .
+
+hfi:mandolino a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "μανδολίνο"@el,
+        "μαντολίνο ναπολιτάνικο"@el ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/205> ;
+    skos:broader hfi:hs-321-321 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/3510> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Μαντολίνο"@el,
+        "Mandolin"@en ;
+    skos:scopeNote "Περιοχές: Επτάνησα; Κρήτη; Κυκλάδες; Αθήνα (μαντολινάτες); Βόρειο Αιγαίο"@el .
+
+hfi:outi a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "αραβικό λαούτο"@el,
+        "ουτ"@el,
+        "ud"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/205> ;
+    skos:broader hfi:hs-321-321 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/3476> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Ούτι"@el,
+        "Oud"@en ;
+    skos:scopeNote "Περιοχές: Θράκη; Μικρά Ασία; Ήπειρος (παλαιότερα); Δωδεκάνησα; αστικά κέντρα"@el .
+
+hfi:santouri a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "σαντούρ"@el,
+        "τσίμπαλο"@el,
+        "hammered dulcimer"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/6456> ;
+    skos:broader hfi:hs-314-122-4 ;
+    skos:closeMatch <http://www.mimo-db.eu/InstrumentsKeywords/3689> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Σαντούρι"@el,
+        "Santouri"@en ;
+    skos:scopeNote "Περιοχές: πανελλήνια; Αιγαίο; Θεσσαλία; Πελοπόννησος; Μικρά Ασία"@el .
+
+hfi:souravli a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "πιδαύλι"@el,
+        "πιθιαύλι"@el,
+        "σουβλιάρι (Νάξος)"@el,
+        "σουράβλι"@el,
+        "σουραβλάκι"@el,
+        "σουραύλι διπλό (Νάξος)"@el,
+        "φιαμπόλι"@el,
+        "Greek duct flute"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/293> ;
+    skos:broader hfi:hs-421-221-12 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/4730> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:diplo-souravli,
+        hfi:thiamboli ;
+    skos:prefLabel "Σουραύλι"@el,
+        "Souravli"@en ;
+    skos:scopeNote "Περιοχές: Αιγαίο (Κυκλάδες, Βόρειο Αιγαίο); Δωδεκάνησα; Βόρεια Ελλάδα"@el .
+
+hfi:daires a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "νταιρές (Πόντος)"@el,
+        "νταχαρές (Θράκη)"@el,
+        "νταχαρές (Μακεδονία)"@el,
+        "ντεφ"@el,
+        "dayre"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/116> ;
+    skos:broader hfi:hs-211-311 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/2536> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Νταϊρές"@el,
+        "Daires"@en ;
+    skos:related hfi:defi ;
+    skos:scopeNote "Περιοχές: Θράκη; Πόντος; Μακεδονία (Δράμα); Μικρά Ασία"@el .
+
+hfi:defi a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "ντέφι ανοιχτό"@el,
+        "ντέφι κλειστό"@el,
+        "ντέφι με ζίλια"@el,
+        "frame drum"@en,
+        "tambourine"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/116> ;
+    skos:broader hfi:hs-211-311 ;
+    skos:closeMatch <http://www.mimo-db.eu/InstrumentsKeywords/2746> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Ντέφι"@el,
+        "Defi"@en ;
+    skos:related hfi:daires ;
+    skos:scopeNote "Περιοχές: πανελλήνια; Ήπειρος; Θεσσαλία; Πελοπόννησος"@el .
+
+hfi:flogera a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "καλάμι"@el,
+        "πωγωνίτικη φλογέρα"@el,
+        "φλάουτο"@el,
+        "φλοέρα"@el,
+        "Greek end-blown flute"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/253>,
+        <http://www.mimo-db.eu/InstrumentsKeywords/3940> ;
+    skos:broader hfi:hs-421-111-12 ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Φλογέρα"@el,
+        "Floghera"@en ;
+    skos:scopeNote "Περιοχές: πανελλήνια; Ήπειρος; Θεσσαλία; Στερεά; Θράκη; Πελοπόννησος"@el .
+
+hfi:hs-421-111-12 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:aerophona ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/253> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:chiliavlin,
+        hfi:flogera,
+        hfi:kaval,
+        hfi:nei,
+        hfi:pistelka,
+        hfi:pithkiavli,
+        hfi:tzamara ;
+    skos:notation "421.111.12" ;
+    skos:prefLabel "Ανοιχτές μονές φλογέρες, φυσούμενες στο άκρο, με δακτυλότρυπες"@el,
+        "Open single end-blown flutes with fingerholes"@en .
+
+hfi:kanonaki a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "κανούν"@el,
+        "κανόνι"@el,
+        "ψαλτήρι"@el,
+        "ψαλτήριο"@el,
+        "kanun"@en,
+        "qanun"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/6460> ;
+    skos:broader hfi:hs-314-122-6 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/3678> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Κανονάκι"@el,
+        "Kanonaki"@en ;
+    skos:scopeNote "Περιοχές: Θράκη; Μικρά Ασία; Κωνσταντινούπολη; Ήπειρος (παλαιότερα); Δωδεκάνησα; αστικά κέντρα"@el .
+
+hfi:klarino a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "κλαρίνο λαϊκό"@el,
+        "κλαρινέτο"@el,
+        "clarinet"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/326> ;
+    skos:broader hfi:hs-422-211-2 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/3836> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Κλαρίνο"@el,
+        "Klarino"@en ;
+    skos:scopeNote "Περιοχές: πανελλήνια; Ήπειρος; Θεσσαλία; Μακεδονία; Στερεά; Πελοπόννησος"@el .
+
+hfi:laterna a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "ρομβία"@el,
+        "barrel piano"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/6462> ;
+    skos:broader hfi:hs-314-122-9 ;
+    skos:closeMatch <http://www.mimo-db.eu/InstrumentsKeywords/2260> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Λατέρνα"@el,
+        "Laterna"@en ;
+    skos:scopeNote "Περιοχές: Αθήνα; Πειραιάς; Κωνσταντινούπολη; Σμύρνη; Σύρος; Θράκη"@el .
+
+hfi:toumpeleki a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "νταρμπούκα"@el,
+        "σταμνάκι"@el,
+        "ταραμπούκα"@el,
+        "τουμπερλέκι"@el,
+        "darbuka"@en,
+        "goblet drum"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/112> ;
+    skos:broader hfi:hs-211-26 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/2554> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Τουμπελέκι"@el,
+        "Toumpeleki"@en ;
+    skos:scopeNote "Περιοχές: Θράκη; Μακεδονία; Αιγαίο; Μικρά Ασία; αστικά κέντρα"@el .
+
+hfi:daouli a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "νταβούλι"@el,
+        "ταβούλι"@el,
+        "ταμπούρλο (Δυτ. Ρούμελη)"@el,
+        "ταούλιν (Πόντος)"@el,
+        "ταπάν"@el,
+        "τουμπανέλι"@el,
+        "τούμπανο"@el,
+        "τύμπανος"@el,
+        "davul"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/2180> ;
+    skos:broader hfi:hs-211-212-12 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/2561> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Νταούλι"@el,
+        "Daouli"@en ;
+    skos:scopeNote "Περιοχές: πανελλήνια; Μακεδονία; Θράκη; Ρούμελη; Πελοπόννησος; Πόντος"@el .
+
+hfi:laouto a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "λαβούτο"@el,
+        "λαγούτο"@el,
+        "λαούτο κρητικό"@el,
+        "λαούτο νησιώτικο"@el,
+        "λαούτο στεριανό"@el,
+        "Greek lute"@en,
+        "laghouto"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/205>,
+        <http://www.mimo-db.eu/InstrumentsKeywords/3313> ;
+    skos:broader hfi:hs-321-321 ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Λαούτο"@el,
+        "Laouto"@en ;
+    skos:scopeNote "Περιοχές: πανελλήνια; Κρήτη; Δωδεκάνησα; Ήπειρος; Θεσσαλία; Επτάνησα; Αιγαίο"@el .
+
+hfi:violi a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "βιολί λαϊκό"@el,
+        "fiddle"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/6473> ;
+    skos:broader hfi:hs-321-322-71 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/3573> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Βιολί"@el,
+        "Violin"@en ;
+    skos:scopeNote "Περιοχές: πανελλήνια; Αιγαίο; Ήπειρος; Θεσσαλία; Θράκη; Πελοπόννησος; Επτάνησα"@el .
+
+hfi:zournas a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "καραμούζα"@el,
+        "νταμζουρνάς"@el,
+        "πίπιζα"@el,
+        "karamouza"@en,
+        "pipiza"@en,
+        "zurna"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/318> ;
+    skos:broader hfi:hs-422-112 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/4291> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Ζουρνάς"@el,
+        "Zournas"@en ;
+    skos:scopeNote "Περιοχές: Μακεδονία; Θράκη; Ρούμελη; Πελοπόννησος; Επτάνησα (Ζάκυνθος); Αττική; Πόντος"@el .
+
+hfi:idiophona a crm:E55_Type,
+        skos:Concept ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/1> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:hs-111-11,
+        hfi:hs-111-14,
+        hfi:hs-111-142,
+        hfi:hs-111-211,
+        hfi:hs-111-221,
+        hfi:hs-111-242,
+        hfi:hs-112-24,
+        hfi:kachon ;
+    skos:notation "1" ;
+    skos:prefLabel "Ιδιόφωνα"@el,
+        "Idiophones"@en ;
+    skos:related hfi:krousta ;
+    skos:topConceptOf hfi: .
+
+hfi:tambouras a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "γιογκάρι"@el,
+        "θαμπούρα"@el,
+        "θαμπούρι"@el,
+        "κίτελι"@el,
+        "καβόντο"@el,
+        "μπουλγαρί"@el,
+        "πανδουρίς"@el,
+        "πανδούρα (ιστ.)"@el,
+        "σάζι"@el,
+        "τάμπουρας"@el,
+        "τάμπουρο"@el,
+        "ταμπούρι"@el,
+        "ταμπράς"@el,
+        "τζιβούρι"@el,
+        "pandoura (hist.)"@en,
+        "tanbur"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/205> ;
+    skos:broader hfi:hs-321-321 ;
+    skos:closeMatch <http://www.mimo-db.eu/InstrumentsKeywords/3461> ;
+    skos:inScheme hfi: ;
+    skos:prefLabel "Ταμπουράς"@el,
+        "Tambouras"@en ;
+    skos:related hfi:boulgari,
+        hfi:bouzouki,
+        hfi:giogkari,
+        hfi:sazi,
+        hfi:tsivouri ;
+    skos:scopeNote "Περιοχές: πανελλήνια (ιστορικά); Ρούμελη; Πελοπόννησος"@el .
+
+hfi:aerophona a crm:E55_Type,
+        skos:Concept ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/225> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:hs-412-132,
+        hfi:hs-421-111-12,
+        hfi:hs-421-121-12,
+        hfi:hs-421-221-12,
+        hfi:hs-422-112,
+        hfi:hs-422-211,
+        hfi:hs-422-212,
+        hfi:hs-422-22-62,
+        hfi:hs-423-111,
+        hfi:hs-423-121,
+        hfi:hs-423-22,
+        hfi:hs-423-23 ;
+    skos:notation "4" ;
+    skos:prefLabel "Αερόφωνα"@el,
+        "Aerophones"@en ;
+    skos:topConceptOf hfi: .
+
+hfi:lyra a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "βροντόλυρα"@el,
+        "βυζαντινή λύρα"@el,
+        "κοινή λύρα"@el,
+        "λυράκι"@el,
+        "λύρα αχλαδόσχημη"@el,
+        "Byzantine lyra"@en,
+        "lyra"@en ;
+    skos:broadMatch <http://www.mimo-db.eu/HornbostelAndSachs/6470> ;
+    skos:broader hfi:hs-321-321-7 ;
+    skos:exactMatch <http://www.mimo-db.eu/InstrumentsKeywords/3186> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:dodekanisiaki-lyra,
+        hfi:kritiki-lyra,
+        hfi:makedoniki-lyra,
+        hfi:politiki-lyra,
+        hfi:pontiaki-lyra,
+        hfi:thrakiki-lyra ;
+    skos:prefLabel "Λύρα"@el,
+        "Lyra (Greek pear-shaped fiddle)"@en ;
+    skos:scopeNote "Περιοχές: Κρήτη; Δωδεκάνησα; Θράκη; Μακεδονία; Πόντος; Κωνσταντινούπολη; Αττική (παλαιότερα)"@el .
+
+hfi:hs-321-321 a crm:E55_Type,
+        skos:Concept ;
+    skos:broader hfi:chordophona ;
+    skos:exactMatch <http://www.mimo-db.eu/HornbostelAndSachs/205> ;
+    skos:inScheme hfi: ;
+    skos:narrower hfi:baglamas,
+        hfi:boulgari,
+        hfi:bouzouki,
+        hfi:giogkari,
+        hfi:hs-321-321-7,
+        hfi:laouto,
+        hfi:mandola,
+        hfi:mandolino,
+        hfi:mpouzouk,
+        hfi:outi,
+        hfi:panduri,
+        hfi:politiko-laouto,
+        hfi:sazi,
+        hfi:tabur,
+        hfi:tambouras,
+        hfi:tsivouri,
+        hfi:tsoumpous,
+        hfi:tzouras ;
+    skos:notation "321.321" ;
+    skos:prefLabel "Λαουτοειδή με λαιμό και σκαφωτό ηχείο"@el,
+        "Necked bowl lutes"@en .
+
+hfi: a skos:ConceptScheme ;
+    rdfs:label "Ελληνικά λαϊκά μουσικά όργανα (HFI)"@el,
+        "Hellenic Folk Instruments (HFI)"@en ;
+    dcterms:creator "Ioannis Valiantzas" ;
+    dcterms:description "Δίγλωσσος θησαυρός SKOS των ελληνικών λαϊκών μουσικών οργάνων (δημοτική και αστική λαϊκή παράδοση), με κύρια ιεραρχία κατά την αναθεωρημένη ταξινόμηση Hornbostel–Sachs της MIMO (2011) και ευθυγραμμίσεις προς το MIMO thesaurus of instrument names."@el ;
+    dcterms:issued "2026-09-21"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-09"^^xsd:date ;
+    dcterms:title "Ελληνικά λαϊκά μουσικά όργανα (HFI)"@el,
+        "Hellenic Folk Instruments (HFI)"@en ;
+    vann:preferredNamespacePrefix "hfi" ;
+    vann:preferredNamespaceUri "https://w3id.org/hfi/" ;
+    rdfs:seeAlso <https://data.tropos.org.gr/hfi/> ;
+    owl:versionInfo "0.2.6" ;
+    skos:hasTopConcept hfi:aerophona,
+        hfi:chordophona,
+        hfi:idiophona,
+        hfi:ilektrophona,
+        hfi:krousta,
+        hfi:memvranophona ;
+    skos:scopeNote "Κάλυψη: τα όργανα της ελληνικής δημοτικής και αστικής λαϊκής παράδοσης (πυρήνας), μαζί με περιφερειακή ζώνη οργάνων (ευρωπαϊκών ή άλλων μουσικών παραδόσεων) που τεκμηριώνονται σε επιτελέσεις των συλλογών οι οποίες χρησιμοποιούν τον θησαυρό. Κανόνας εισδοχής περιφερειακής έννοιας: τεκμηριωμένη χρήση σε συγκεκριμένο τεκμήριο συλλογής."@el .
+

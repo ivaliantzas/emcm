@@ -1,0 +1,16 @@
+PREFIX emcm: <https://w3id.org/emcm/>
+PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX lrm: <http://iflastandards.info/ns/lrm/lrmoo/>
+PREFIX oa: <http://www.w3.org/ns/oa#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+# CQ6. Which interview segments concern a theme, with temporal location?
+SELECT ?segment ?theme ?source ?fragment ?coder WHERE {
+  ?segment a emcm:EM21_Interview_Segment ;
+           oa:hasBody ?theme ;
+           oa:hasTarget ?t .
+  ?theme skos:inScheme <https://w3id.org/emcm/vocab/themes/> .
+  ?t oa:hasSource ?source ; oa:hasSelector/rdf:value ?fragment .
+  OPTIONAL { ?segment crm:P14_carried_out_by ?coder }
+}

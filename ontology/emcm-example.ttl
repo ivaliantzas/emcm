@@ -1,0 +1,175 @@
+@prefix emcm:  <https://w3id.org/emcm/> .
+@prefix crm:   <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix lrm:   <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix oa:    <http://www.w3.org/ns/oa#> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+@prefix ex:    <https://example.org/archive/> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix v:     <https://w3id.org/emcm/vocab/> .
+
+#################################################################
+# Worked example: a performance documented in an episode of the
+# television documentary series on traditional music (fictitious data).
+#################################################################
+
+# --- Occasion: the production/recording of the episode ---------
+ex:occasion-ep-2019-14 a emcm:EM6_Occasion ;
+    rdfs:label "Γύρισμα επεισοδίου «Μουσικές του Έβρου»"@el ;
+    crm:P2_has_type <https://w3id.org/emcm/vocab/occasions/broadcast-production> ;
+    crm:P7_took_place_at ex:place-didymoteicho ;
+    crm:P4_has_time-span [ a crm:E52_Time-Span ; crm:P82a_begin_of_the_begin "2019-11-01T00:00:00Z"^^xsd:dateTime ; crm:P82b_end_of_the_end "2019-11-30T23:59:59Z"^^xsd:dateTime ] .
+
+# --- The performance -------------------------------------------
+ex:perf-ep-2019-14-03 a emcm:EM1_Music_Performance ;
+    rdfs:label "Επιτέλεση ζωναράδικου «Σήμερα μαύρος ουρανός»"@el ;
+    emcm:EMP1_had_occasion ex:occasion-ep-2019-14 ;
+    emcm:EMP2_follows_tradition ex:tradition-thracian-zonaradikos ;
+    lrm:R80_performed ex:work-simera-mavros-ouranos ;
+    crm:P14_carried_out_by ex:person-p041 , ex:person-p077 ;
+    crm:P16_used_specific_object ex:instrument-gaida-041 ;
+    crm:P125_used_object_of_type <https://w3id.org/hfi/gaida> ;
+    emcm:EMP3_has_episode_section <https://w3id.org/emcm/vocab/episode-sections/glenti> .
+
+# a participant's share in the performance: who played what
+ex:perf-ep-2019-14-03-part-1 a crm:E7_Activity ;
+    crm:P9i_forms_part_of ex:perf-ep-2019-14-03 ;
+    crm:P14_carried_out_by ex:person-p041 ;
+    crm:P125_used_object_of_type <https://w3id.org/hfi/gaida> ;
+    crm:P16_used_specific_object ex:instrument-gaida-041 .
+
+# the voice is not an object: it is stated through the singer role (PC14/P14.1 below),
+# not with P125 (see EMP9)
+ex:perf-ep-2019-14-03-part-2 a crm:E7_Activity ;
+    crm:P9i_forms_part_of ex:perf-ep-2019-14-03 ;
+    crm:P14_carried_out_by ex:person-p077 .
+
+ex:perf-ep-2019-14-03-role-2 a crm:PC14_carried_out_by ;
+    crm:P01_has_domain ex:perf-ep-2019-14-03 ;
+    crm:P02_has_range  ex:person-p077 ;
+    <http://www.cidoc-crm.org/cidoc-crm/P14.1_in_the_role_of> <https://w3id.org/emcm/vocab/roles/singer> .
+
+# role of a participant, via the PC mechanism
+ex:perf-ep-2019-14-03-role-1 a crm:PC14_carried_out_by ;
+    crm:P01_has_domain ex:perf-ep-2019-14-03 ;
+    crm:P02_has_range  ex:person-p041 ;
+    <http://www.cidoc-crm.org/cidoc-crm/P14.1_in_the_role_of> <https://w3id.org/emcm/vocab/roles/gaida-player> .
+
+ex:work-simera-mavros-ouranos a emcm:EM3_Music_Work ;
+    rdfs:label "«Σήμερα μαύρος ουρανός» (τύπος τραγουδιού)"@el ;
+    emcm:EMP4_is_variant_of ex:work-simera-mavros-family .
+
+ex:tradition-thracian-zonaradikos a emcm:EM7_Tradition ;
+    rdfs:label "Παράδοση του ζωναράδικου στη Θράκη"@el .
+
+# --- Recording and broadcast object ----------------------------
+ex:event-rec-ep-2019-14-03 a emcm:EM9_Video_Recording ;
+    lrm:R81_recorded ex:perf-ep-2019-14-03 , ex:event-int-2019-14-a ;
+    lrm:R17_created  ex:record-2019-14-03 ;
+    emcm:EMP14_is_covered_by_consent ex:consent-c-2019-14 .
+
+ex:record-2019-14-03 a emcm:EM11_Video_Record ;
+    crm:P1_is_identified_by [ a crm:E42_Identifier ;
+        crm:P190_has_symbolic_content "EP-1914-P03" ] ;
+    emcm:EMP13_has_access_condition <https://w3id.org/emcm/vocab/access/educational-use> .
+
+ex:consent-c-2019-14 a emcm:EM30_Consent_Event ;
+    crm:P2_has_type <https://w3id.org/emcm/vocab/consent/broadcast-and-educational> ;
+    crm:P14_carried_out_by ex:person-p041 .
+
+# --- The researcher's observation ------------------------------
+ex:obs-017 a emcm:EM23_Musical_Observation ;
+    crm:P140_assigned_attribute_to ex:perf-ep-2019-14-03 ;
+    crm:P177_assigned_property_of_type <https://w3id.org/emcm/vocab/characteristic-types/mode> ;
+    crm:P141_assigned <https://w3id.org/emcm/vocab/dromoi/chitzaz> ;
+    crm:P33_used_specific_technique ex:method-aural-modal-analysis ;
+    crm:P2_has_type <https://w3id.org/emcm/vocab/attribution-modes/explicit> ;
+    crm:P14_carried_out_by ex:person-researcher-iv ;
+    crm:P4_has_time-span [ a crm:E52_Time-Span ; crm:P82a_begin_of_the_begin "2026-09-01T00:00:00Z"^^xsd:dateTime ; crm:P82b_end_of_the_end "2026-09-30T23:59:59Z"^^xsd:dateTime ] .
+
+# tempo is a characteristic of the performance only (never of the work)
+ex:obs-018 a emcm:EM23_Musical_Observation ;
+    crm:P140_assigned_attribute_to ex:perf-ep-2019-14-03 ;
+    crm:P177_assigned_property_of_type <https://w3id.org/emcm/vocab/characteristic-types/tempo> ;
+    crm:P141_assigned [ a crm:E54_Dimension ;
+        crm:P90_has_value 112 ;
+        crm:P91_has_unit ex:unit-bpm ] ;
+    crm:P14_carried_out_by ex:person-researcher-iv .
+
+ex:obs-019 a emcm:EM23_Musical_Observation ;
+    crm:P140_assigned_attribute_to ex:perf-ep-2019-14-03 ;
+    crm:P177_assigned_property_of_type <https://w3id.org/emcm/vocab/characteristic-types/tonal-base> ;
+    crm:P141_assigned <https://w3id.org/emcm/vocab/tonal-bases/re> ;
+    crm:P14_carried_out_by ex:person-researcher-iv .
+
+# --- An interview from the same fieldwork ----------------------
+ex:event-int-2019-14-a a emcm:EM14_Interviewing ;
+    crm:P2_has_type <https://w3id.org/emcm/vocab/activity/ethnographic-interview> ;
+    emcm:EMP1_had_occasion ex:occasion-ep-2019-14 ;
+    crm:P14_carried_out_by ex:person-p041 , ex:person-researcher-iv .
+
+ex:segment-int-2019-14-a-05 a emcm:EM21_Interview_Segment ;
+    oa:hasTarget [ a oa:SpecificResource ;
+        oa:hasSource ex:record-2019-14-03 ;
+        oa:hasSelector [ a oa:FragmentSelector ;
+            dcterms:conformsTo <http://www.w3.org/TR/media-frags/> ;
+            rdf:value "t=1245,1530" ] ] ;
+    oa:hasBody <https://w3id.org/emcm/vocab/themes/metanastevsi> ;
+    oa:motivatedBy oa:classifying ;
+    dcterms:creator ex:person-researcher-iv ;
+    # the same segment read as an E13 attribution (EM21 is also E13)
+    crm:P177_assigned_property_of_type <https://w3id.org/emcm/vocab/characteristic-types/theme> ;
+    crm:P2_has_type <https://w3id.org/emcm/vocab/attribution-modes/explicit> ;
+    crm:P14_carried_out_by ex:person-researcher-iv .
+
+# --- Kinship attested in the interview -------------------------
+ex:rel-k-102 a emcm:EM28_Kinship_Relation ;
+    emcm:EMP11_has_relation_participant ex:person-p041 , ex:person-p099 ;
+    emcm:EMP12_has_relation_type <https://w3id.org/emcm/vocab/kinship-types/parent-child> .
+
+ex:person-p041 a crm:E21_Person ;
+    rdfs:label "Πληροφορητής/ερμηνευτής (γκαϊντατζής)"@el ;
+    emcm:EMP8_has_place_of_origin ex:place-didymoteicho ;
+    emcm:EMP10_learned_from ex:person-p099 .
+
+ex:instrument-gaida-041 a emcm:EM24_Musical_Instrument ;
+    crm:P2_has_type <https://w3id.org/hfi/gaida> .
+
+# biographical shortcut: voice may be stated here, outside a performance
+ex:person-p041 emcm:EMP9_plays_instrument_type <https://w3id.org/hfi/gaida> .
+ex:person-p077 emcm:EMP9_plays_instrument_type <https://w3id.org/emcm/vocab/voice/foni> .
+
+# --- Places, persons and method referred to above --------------
+ex:place-didymoteicho a crm:E53_Place ;
+    rdfs:label "Διδυμότειχο"@el .
+
+ex:person-p077 a crm:E21_Person ;
+    rdfs:label "Τραγουδίστρια"@el .
+
+ex:person-p099 a crm:E21_Person ;
+    rdfs:label "Πατέρας και δάσκαλος του γκαϊντατζή"@el .
+
+ex:person-researcher-iv a crm:E21_Person ;
+    rdfs:label "Ερευνητής"@el .
+
+ex:method-aural-modal-analysis a crm:E29_Design_or_Procedure ;
+    rdfs:label "Ακουστική τροπική ανάλυση από καταγραφή"@el .
+
+# --- Evidence for person-to-person shortcuts --------------------
+# EMP10 and EM28 are shortcuts/reifications; the claim behind each is an
+# E13 attribute assignment motivated by (P17) the interview segment.
+ex:claim-learned-from-1 a crm:E13_Attribute_Assignment ;
+    crm:P140_assigned_attribute_to ex:person-p041 ;
+    crm:P177_assigned_property_of_type emcm:EMP10_learned_from ;
+    crm:P141_assigned ex:person-p099 ;
+    crm:P17_was_motivated_by ex:segment-int-2019-14-a-05 ;
+    crm:P14_carried_out_by ex:person-researcher-iv .
+
+ex:claim-kinship-k-102 a crm:E13_Attribute_Assignment ;
+    crm:P140_assigned_attribute_to ex:rel-k-102 ;
+    crm:P177_assigned_property_of_type emcm:EMP12_has_relation_type ;
+    crm:P141_assigned <https://w3id.org/emcm/vocab/kinship-types/parent-child> ;
+    crm:P17_was_motivated_by ex:segment-int-2019-14-a-05 ;
+    crm:P14_carried_out_by ex:person-researcher-iv .

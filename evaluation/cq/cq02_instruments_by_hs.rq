@@ -1,0 +1,18 @@
+PREFIX emcm: <https://w3id.org/emcm/>
+PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX lrm: <http://iflastandards.info/ns/lrm/lrmoo/>
+PREFIX oa: <http://www.w3.org/ns/oa#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+# CQ2. Which instruments (HFI concepts) are used in performances,
+#      grouped by Hornbostel-Sachs top class?
+SELECT ?hsClass (COUNT(DISTINCT ?instrument) AS ?instruments)
+       (COUNT(DISTINCT ?perf) AS ?performances) WHERE {
+  ?perf a emcm:EM1_Music_Performance ;
+        crm:P125_used_object_of_type ?instrument .
+  ?instrument skos:inScheme <https://w3id.org/hfi/> .
+  OPTIONAL { ?instrument skos:broader+ ?hs . ?hs skos:notation ?n .
+             FILTER(REGEX(STR(?n), "^[1-5]")) }
+  BIND(COALESCE(SUBSTR(STR(?n),1,1), "unclassified") AS ?hsClass)
+} GROUP BY ?hsClass ORDER BY ?hsClass

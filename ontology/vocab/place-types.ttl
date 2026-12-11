@@ -1,0 +1,68 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/emcm/vocab/place-types/chora> a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "Κράτος ως τόπος αναφοράς, κυρίως για ρεπερτόρια της διασποράς και του ξενιτεμού."@el,
+        "A state as a place of reference, mainly for repertoires of the diaspora and of emigration."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/place-types/> ;
+    skos:prefLabel "Χώρα"@el,
+        "Country"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/place-types/> .
+
+<https://w3id.org/emcm/vocab/place-types/evria-periochi> a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "Εκτεταμένη περιοχή με πολιτισμική συνοχή αλλά χωρίς διοικητικά οριστικά όρια, όπως η Θράκη ή η Ήπειρος. Χρησιμοποιείται όταν η πηγή αποδίδει το ρεπερτόριο σε αυτό το επίπεδο και όχι σε οικισμό."@el,
+        "An extended region with cultural coherence but without definite administrative boundaries, such as Thrace or Epirus. Used when the source attributes the repertoire to this level and not to a settlement."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/place-types/> ;
+    skos:prefLabel "Ευρεία περιοχή"@el,
+        "Wider region"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/place-types/> .
+
+<https://w3id.org/emcm/vocab/place-types/nisi> a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "Νησί ως ενιαία τοπική οντότητα, όταν το ρεπερτόριο ή η παράδοση αποδίδεται στο σύνολό του και όχι σε συγκεκριμένο οικισμό του."@el,
+        "An island as a single local entity, when the repertoire or tradition is attributed to the island as a whole and not to a particular settlement."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/place-types/> ;
+    skos:prefLabel "Νησί"@el,
+        "Island"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/place-types/> .
+
+<https://w3id.org/emcm/vocab/place-types/nisiotiko-symplegma> a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "Ομάδα νησιών που λειτουργεί ως ενιαία πολιτισμική αναφορά, όπως τα Δωδεκάνησα ή οι Κυκλάδες."@el,
+        "A group of islands that acts as a single cultural reference, such as the Dodecanese or the Cyclades."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/place-types/> ;
+    skos:prefLabel "Νησιωτικό σύμπλεγμα"@el,
+        "Island group"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/place-types/> .
+
+<https://w3id.org/emcm/vocab/place-types/oikismos> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "τόπος"@el ;
+    skos:definition "Συγκεκριμένος κατοικημένος τόπος – χωριό, κωμόπολη ή πόλη – με όνομα που τον ταυτίζει μονοσήμαντα στην τοπική χρήση."@el,
+        "A particular inhabited place (village, small town or city) with a name that identifies it unambiguously in local usage."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/place-types/> ;
+    skos:prefLabel "Οικισμός"@el,
+        "Settlement"@en ;
+    skos:scopeNote "Η διάκριση χωριού, κωμόπολης και πόλης δεν γίνεται εδώ: δεν τη μαρτυρεί το υλικό και δεν αλλάζει καμία εθνομουσικολογική ανάγνωση."@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/place-types/> .
+
+<https://w3id.org/emcm/vocab/place-types/> a skos:ConceptScheme ;
+    dcterms:description "Το είδος της γεωγραφικής οντότητας που δηλώνει ένα τεκμήριο τόπου, για χρήση με crm:P2_has_type πάνω σε crm:E53_Place. Χρειάζεται ώστε η συγκέντρωση κατά τόπο να μη συγχέει οικισμό με ευρεία περιοχή."@el,
+        "The kind of geographical entity that a place record denotes, for use with P2 has type on E53 Place. It keeps aggregation by place from confusing a settlement with a broad region."@en ;
+    dcterms:issued "2026-09-14"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-08"^^xsd:date ;
+    dcterms:title "Τύποι τόπου"@el,
+        "Place types"@en ;
+    owl:versionInfo "1.1.0-draft (2026-12-08)" ;
+    skos:hasTopConcept <https://w3id.org/emcm/vocab/place-types/chora>,
+        <https://w3id.org/emcm/vocab/place-types/evria-periochi>,
+        <https://w3id.org/emcm/vocab/place-types/nisi>,
+        <https://w3id.org/emcm/vocab/place-types/nisiotiko-symplegma>,
+        <https://w3id.org/emcm/vocab/place-types/oikismos> .
+

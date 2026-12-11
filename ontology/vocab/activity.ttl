@@ -1,0 +1,47 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/emcm/vocab/activity/biographical-interview> a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "Συνέντευξη με αντικείμενο τη βιογραφία του πληροφορητή (EM14)."@el,
+        "An interview about the life history of the informant (EM14)."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/activity/> ;
+    skos:prefLabel "Βιογραφική συνέντευξη"@el,
+        "Biographical interview"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/activity/> .
+
+<https://w3id.org/emcm/vocab/activity/ethnographic-interview> a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "Συνέντευξη στο πλαίσιο εθνογραφικής έρευνας πεδίου (EM14)."@el,
+        "An interview conducted within ethnographic fieldwork (EM14)."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/activity/> ;
+    skos:prefLabel "Εθνογραφική συνέντευξη"@el,
+        "Ethnographic interview"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/activity/> .
+
+<https://w3id.org/emcm/vocab/activity/score-engraving> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Music engraving"@en ;
+    skos:definition "Η στοιχειοθέτηση μιας παρτιτούρας για αναπαραγωγή ή έκδοση, χωριστά από τη μεταγραφή (EM12). Γενική F28 με αυτόν τον τύπο."@el,
+        "The typesetting of a score for reproduction or publication, separate from transcription (EM12); a generic F28 of this type."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/activity/> ;
+    skos:prefLabel "Στοιχειοθεσία παρτιτούρας"@el,
+        "Score engraving"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/activity/> .
+
+<https://w3id.org/emcm/vocab/activity/> a skos:ConceptScheme ;
+    dcterms:description "Τύποι δραστηριοτήτων που χρειάζονται τιμή P2 χωρίς να αποκτούν δική τους κλάση στο EMCM."@el,
+        "Types of activity that need a P2 value without a class of their own in EMCM."@en ;
+    dcterms:issued "2026-11-21"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-08"^^xsd:date ;
+    dcterms:title "Τύποι δραστηριότητας"@el,
+        "Activity types"@en ;
+    owl:versionInfo "1.1.0-draft (2026-12-08)" ;
+    skos:hasTopConcept <https://w3id.org/emcm/vocab/activity/biographical-interview>,
+        <https://w3id.org/emcm/vocab/activity/ethnographic-interview>,
+        <https://w3id.org/emcm/vocab/activity/score-engraving> .
+

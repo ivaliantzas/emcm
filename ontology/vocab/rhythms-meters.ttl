@@ -1,0 +1,624 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/collection-apla> a skos:Collection ;
+    skos:definition "Μέτρα με παλμούς ίσης αξίας και άρτια (÷2) υποδιαίρεση πρώτου βαθμού."@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:member <https://w3id.org/emcm/vocab/rhythms-meters/1-4>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/2-2>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/2-4>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/2-8>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/3-2>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/3-4>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/3-8>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/4-4>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/4-8> ;
+    skos:prefLabel "Απλά μέτρα"@el,
+        "Simple metres"@en .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/collection-meikta> a skos:Collection ;
+    skos:definition "Μέτρα με απλούς και σύνθετους παλμούς (άρτιας και περιττής υποδιαίρεσης), δηλούμενα ακριβέστερα με αναλυτικό χρονοδείκτη."@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:member <https://w3id.org/emcm/vocab/rhythms-meters/10-8-3-2-2-3>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/11-16>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/11-8>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/13-2>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/13-8>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/14-4-6-4-4>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/14-8>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/14-8-3-3-3-2-3>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/16-8-79>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/22-8>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/25-8>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/27-4>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/34-8>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/5-16>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/5-2>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/5-4>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/5-4-2-3>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/5-8-2-3>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/5-8-3-2>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/7-16-2-2-3>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/7-16-3-2-2>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/7-4>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/7-8>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/7-8-2-2-3>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/7-8-2-3-2>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/7-8-3-2-2>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/9-16-2-2-2-3>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/9-16-3-2-2-2>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/9-16-4-2-3>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/9-4-2-2-2-3>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/9-8-2-2-2-3>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/9-8-2-3-2-2>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/9-8-3-2-2-2>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/9-8-4-2-3>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/9-8-4-3-2> ;
+    skos:prefLabel "Μεικτά μέτρα"@el,
+        "Mixed metres"@en .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/collection-syntheta> a skos:Collection ;
+    skos:definition "Μέτρα με παλμούς ίσης αξίας και περιττή (÷3) υποδιαίρεση πρώτου βαθμού."@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:member <https://w3id.org/emcm/vocab/rhythms-meters/12-4>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/12-8>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/24-8>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/6-4>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/6-8>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/9-8-3-3-3> ;
+    skos:prefLabel "Σύνθετα μέτρα"@el,
+        "Compound metres"@en .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/10-4> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "10/4" ;
+    skos:prefLabel "10/4"@el,
+        "10/4"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/15-2> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "15/2" ;
+    skos:prefLabel "15/2"@el,
+        "15/2"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/15-8> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "15/8" ;
+    skos:prefLabel "15/8"@el,
+        "15/8"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/21-8> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "21/8" ;
+    skos:prefLabel "21/8"@el,
+        "21/8"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/26-4> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "26/4" ;
+    skos:prefLabel "26/4"@el,
+        "26/4"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/30-8> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "30/8" ;
+    skos:prefLabel "30/8"@el,
+        "30/8"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/8-4> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "8/4" ;
+    skos:prefLabel "8/4"@el,
+        "8/4"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/8-8> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "8/8" ;
+    skos:prefLabel "8/8"@el,
+        "8/8"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/eleythero> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:prefLabel "Ελεύθερο"@el,
+        "Free rhythm"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/1-4> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "1/4" ;
+    skos:prefLabel "1/4"@el,
+        "1/4"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/10-8> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:narrower <https://w3id.org/emcm/vocab/rhythms-meters/10-8-3-2-2-3> ;
+    skos:notation "10/8" ;
+    skos:prefLabel "10/8"@el,
+        "10/8"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/10-8-3-2-2-3> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/rhythms-meters/10-8> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "3+2+2+3/8" ;
+    skos:prefLabel "10/8 (3+2+2+3)"@el,
+        "10/8 (3+2+2+3)"@en .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/11-16> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "11/16" ;
+    skos:prefLabel "11/16"@el,
+        "11/16"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/11-8> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "11/8" ;
+    skos:prefLabel "11/8"@el,
+        "11/8"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/12-4> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "12/4" ;
+    skos:prefLabel "12/4"@el,
+        "12/4"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/12-8> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "12/8" ;
+    skos:prefLabel "12/8"@el,
+        "12/8"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/13-2> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "13/2" ;
+    skos:prefLabel "13/2"@el,
+        "13/2"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/13-8> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "13/8" ;
+    skos:prefLabel "13/8"@el,
+        "13/8"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/14-4-6-4-4> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "6+4+4/4" ;
+    skos:prefLabel "14/4 (6+4+4)"@el,
+        "14/4 (6+4+4)"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/14-8-3-3-3-2-3> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/rhythms-meters/14-8> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "3+3+3+2+3/8" ;
+    skos:prefLabel "14/8 (3+3+3+2+3)"@el,
+        "14/8 (3+3+3+2+3)"@en .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/16-8-79> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "7+9/8" ;
+    skos:prefLabel "16/8 (7+9)"@el,
+        "16/8 (7+9)"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/2-2> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "2/2" ;
+    skos:prefLabel "2/2"@el,
+        "2/2"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/2-4> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "2/4" ;
+    skos:prefLabel "2/4"@el,
+        "2/4"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/2-8> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "2/8" ;
+    skos:prefLabel "2/8"@el,
+        "2/8"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/22-8> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "22/8" ;
+    skos:prefLabel "22/8"@el,
+        "22/8"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/24-8> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "24/8" ;
+    skos:prefLabel "24/8"@el,
+        "24/8"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/25-8> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "25/8" ;
+    skos:prefLabel "25/8"@el,
+        "25/8"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/27-4> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "27/4" ;
+    skos:prefLabel "27/4"@el,
+        "27/4"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/3-2> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "3/2" ;
+    skos:prefLabel "3/2"@el,
+        "3/2"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/3-4> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "3/4" ;
+    skos:prefLabel "3/4"@el,
+        "3/4"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/3-8> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "3/8" ;
+    skos:prefLabel "3/8"@el,
+        "3/8"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/34-8> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "34/8" ;
+    skos:prefLabel "34/8"@el,
+        "34/8"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/4-4> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "4/4" ;
+    skos:prefLabel "4/4"@el,
+        "4/4"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/4-8> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "4/8" ;
+    skos:prefLabel "4/8"@el,
+        "4/8"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/5-16> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "5/16" ;
+    skos:prefLabel "5/16"@el,
+        "5/16"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/5-2> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "5/2" ;
+    skos:prefLabel "5/2"@el,
+        "5/2"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/5-4-2-3> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/rhythms-meters/5-4> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "2+3/4" ;
+    skos:prefLabel "5/4 (2+3)"@el,
+        "5/4 (2+3)"@en .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/5-8-2-3> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "2+3/8" ;
+    skos:prefLabel "5/8 (2+3)"@el,
+        "5/8 (2+3)"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/5-8-3-2> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "3+2/8" ;
+    skos:prefLabel "5/8 (3+2)"@el,
+        "5/8 (3+2)"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/6-4> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "6/4" ;
+    skos:prefLabel "6/4"@el,
+        "6/4"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/6-8> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "6/8" ;
+    skos:prefLabel "6/8"@el,
+        "6/8"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/7-16-2-2-3> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "2+2+3/16" ;
+    skos:prefLabel "7/16 (2+2+3)"@el,
+        "7/16 (2+2+3)"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/7-16-3-2-2> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "3+2+2/16" ;
+    skos:prefLabel "7/16 (3+2+2)"@el,
+        "7/16 (3+2+2)"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/7-4> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "7/4" ;
+    skos:prefLabel "7/4"@el,
+        "7/4"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/7-8-2-2-3> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/rhythms-meters/7-8> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "2+2+3/8" ;
+    skos:prefLabel "7/8 (2+2+3)"@el,
+        "7/8 (2+2+3)"@en .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/7-8-2-3-2> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/rhythms-meters/7-8> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "2+3+2/8" ;
+    skos:prefLabel "7/8 (2+3+2)"@el,
+        "7/8 (2+3+2)"@en .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/7-8-3-2-2> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/rhythms-meters/7-8> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "3+2+2/8" ;
+    skos:prefLabel "7/8 (3+2+2)"@el,
+        "7/8 (3+2+2)"@en .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/9-16-2-2-2-3> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "2+2+2+3/16" ;
+    skos:prefLabel "9/16 (2+2+2+3)"@el,
+        "9/16 (2+2+2+3)"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/9-16-3-2-2-2> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "3+2+2+2/16" ;
+    skos:prefLabel "9/16 (3+2+2+2)"@el,
+        "9/16 (3+2+2+2)"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/9-16-4-2-3> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "4+2+3/16" ;
+    skos:prefLabel "9/16 (4+2+3)"@el,
+        "9/16 (4+2+3)"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/9-4-2-2-2-3> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "2+2+2+3/4" ;
+    skos:prefLabel "9/4 (2+2+2+3)"@el,
+        "9/4 (2+2+2+3)"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/9-8-2-2-2-3> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "2+2+2+3/8" ;
+    skos:prefLabel "9/8 (2+2+2+3)"@el,
+        "9/8 (2+2+2+3)"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/9-8-2-3-2-2> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "2+3+2+2/8" ;
+    skos:prefLabel "9/8 (2+3+2+2)"@el,
+        "9/8 (2+3+2+2)"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/9-8-3-2-2-2> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "3+2+2+2/8" ;
+    skos:prefLabel "9/8 (3+2+2+2)"@el,
+        "9/8 (3+2+2+2)"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/9-8-3-3-3> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "3+3+3/8" ;
+    skos:prefLabel "9/8 (3+3+3)"@el,
+        "9/8 (3+3+3)"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/9-8-4-2-3> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "4+2+3/8" ;
+    skos:prefLabel "9/8 (4+2+3)"@el,
+        "9/8 (4+2+3)"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/9-8-4-3-2> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:notation "4+3+2/8" ;
+    skos:prefLabel "9/8 (4+3+2)"@el,
+        "9/8 (4+3+2)"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/14-8> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:narrower <https://w3id.org/emcm/vocab/rhythms-meters/14-8-3-3-3-2-3> ;
+    skos:notation "14/8" ;
+    skos:prefLabel "14/8"@el,
+        "14/8"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/5-4> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:narrower <https://w3id.org/emcm/vocab/rhythms-meters/5-4-2-3> ;
+    skos:notation "5/4" ;
+    skos:prefLabel "5/4"@el,
+        "5/4"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/7-8> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/rhythms-meters/> ;
+    skos:narrower <https://w3id.org/emcm/vocab/rhythms-meters/7-8-2-2-3>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/7-8-2-3-2>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/7-8-3-2-2> ;
+    skos:notation "7/8" ;
+    skos:prefLabel "7/8"@el,
+        "7/8"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/rhythms-meters/> .
+
+<https://w3id.org/emcm/vocab/rhythms-meters/> a skos:ConceptScheme ;
+    dcterms:description "Μουσικά μέτρα, με την ανάλυση των ποδισμών σε παρένθεση (π.χ. 7/8 (3+2+2)). Προσχέδιο, θα αναθεωρηθεί (ομαδοποίηση, κανονικοποίηση)."@el,
+        "Musical metres, with the grouping of beats in parentheses (e.g. 7/8 (3+2+2)). Draft, to be revised (grouping, normalisation)."@en ;
+    dcterms:issued "2026-09-01"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-08"^^xsd:date ;
+    dcterms:title "Μέτρα"@el,
+        "Meters"@en ;
+    owl:versionInfo "0.3.1-draft (2026-12-09)" ;
+    skos:hasTopConcept <https://w3id.org/emcm/vocab/rhythms-meters/1-4>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/10-4>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/10-8>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/11-16>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/11-8>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/12-4>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/12-8>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/13-2>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/13-8>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/14-4-6-4-4>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/14-8>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/15-2>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/15-8>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/16-8-79>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/2-2>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/2-4>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/2-8>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/21-8>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/22-8>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/24-8>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/25-8>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/26-4>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/27-4>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/3-2>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/3-4>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/3-8>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/30-8>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/34-8>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/4-4>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/4-8>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/5-16>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/5-2>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/5-4>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/5-8-2-3>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/5-8-3-2>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/6-4>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/6-8>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/7-16-2-2-3>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/7-16-3-2-2>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/7-4>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/7-8>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/8-4>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/8-8>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/9-16-2-2-2-3>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/9-16-3-2-2-2>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/9-16-4-2-3>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/9-4-2-2-2-3>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/9-8-2-2-2-3>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/9-8-2-3-2-2>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/9-8-3-2-2-2>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/9-8-3-3-3>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/9-8-4-2-3>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/9-8-4-3-2>,
+        <https://w3id.org/emcm/vocab/rhythms-meters/eleythero> ;
+    skos:scopeNote "Το σχήμα περιλαμβάνει ρυθμικά σχήματα/μέτρα. Αναλυτικά φαινόμενα όπως η διαρυθμικότητα, η πολυρυθμία, η πολυμετρία και η συγκοπή δεν αποτελούν τιμές του σχήματος. Όπου απαιτούνται, τεκμηριώνονται ως παρατηρήσεις E13 με τη δική τους ορολογία. Τα ονόματα χορών δεν καταχωρίζονται ως ρυθμοί (βλ. σχήμα dances/)."@el .
+

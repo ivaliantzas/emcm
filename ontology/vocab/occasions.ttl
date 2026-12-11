@@ -1,0 +1,716 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/emcm/vocab/occasions/1i-maiou> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/anoixi> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "1η Μαΐου"@el .
+
+<https://w3id.org/emcm/vocab/occasions/1i-martiou-chelidonisma> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/anoixi> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "1η Μαρτίου: χελιδόνισμα"@el .
+
+<https://w3id.org/emcm/vocab/occasions/afixi-sympetherion> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/gamos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Άφιξη συμπεθεριών"@el .
+
+<https://w3id.org/emcm/vocab/occasions/agia-triada> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/anoixi> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Αγία Τριάδα"@el .
+
+<https://w3id.org/emcm/vocab/occasions/agia-varvara> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/cheimonas> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Αγία Βαρβάρα"@el .
+
+<https://w3id.org/emcm/vocab/occasions/agios-antonios> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/cheimonas> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Άγιος Αντώνιος"@el .
+
+<https://w3id.org/emcm/vocab/occasions/agios-athanasios> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/cheimonas> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Άγιος Αθανάσιος"@el .
+
+<https://w3id.org/emcm/vocab/occasions/agios-dimitrios> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/fthinoporo> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Άγιος Δημήτριος"@el .
+
+<https://w3id.org/emcm/vocab/occasions/agios-evthymios> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/cheimonas> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Άγιος Ευθύμιος"@el .
+
+<https://w3id.org/emcm/vocab/occasions/agios-georgios> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/anoixi> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Άγιος Γεώργιος"@el .
+
+<https://w3id.org/emcm/vocab/occasions/agios-ioannis> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/dodekaimero> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Άγιος Ιωάννης"@el .
+
+<https://w3id.org/emcm/vocab/occasions/agios-ioannis-klidonas> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kalokairi> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Άγιος Ιωάννης Κλήδονας"@el .
+
+<https://w3id.org/emcm/vocab/occasions/agios-nikolaos> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/cheimonas> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Άγιος Νικόλαος"@el .
+
+<https://w3id.org/emcm/vocab/occasions/agios-panteleimon> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kalokairi> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Άγιος Παντελεήμων"@el .
+
+<https://w3id.org/emcm/vocab/occasions/agios-savvas> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/cheimonas> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Άγιος Σάββας"@el .
+
+<https://w3id.org/emcm/vocab/occasions/alonisma> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kalokairi-mochthou> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Αλώνισμα"@el .
+
+<https://w3id.org/emcm/vocab/occasions/anachorisi-nyfis> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/gamos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Αναχώρηση νύφης"@el .
+
+<https://w3id.org/emcm/vocab/occasions/analipseos> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/anoixi> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Αναλήψεως"@el .
+
+<https://w3id.org/emcm/vocab/occasions/anomvria> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/anoixi-mochthou> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Ανομβρία"@el .
+
+<https://w3id.org/emcm/vocab/occasions/apokries> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/cheimonas> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Απόκριες"@el .
+
+<https://w3id.org/emcm/vocab/occasions/arravonas> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/gamos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Αρραβώνας"@el .
+
+<https://w3id.org/emcm/vocab/occasions/arrostia> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kyklos-zois> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Αρρώστια"@el .
+
+<https://w3id.org/emcm/vocab/occasions/avtoschedio-glenti> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/diafores-periptoseis> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Αυτοσχέδιο γλέντι"@el .
+
+<https://w3id.org/emcm/vocab/occasions/bampo-gkiouniou> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Ημέρα της Μπάμπως"@el,
+        "Μέρα μαμής"@el ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/dodekaimero> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Μπάμπω γκιουνιού"@el .
+
+<https://w3id.org/emcm/vocab/occasions/broadcast-production> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/alles-peristaseis> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Τηλεοπτική/ραδιοφωνική παραγωγή"@el .
+
+<https://w3id.org/emcm/vocab/occasions/choroi-ektos-eortis> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/diafores-periptoseis> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Χοροί εκτός εορτής"@el .
+
+<https://w3id.org/emcm/vocab/occasions/choros> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/gamos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Χορός"@el .
+
+<https://w3id.org/emcm/vocab/occasions/choros-gyro-apo-tin-ekklisia> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/gamos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Χορός γύρω από την εκκλησία"@el .
+
+<https://w3id.org/emcm/vocab/occasions/christougenna> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/dodekaimero> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Χριστούγεννα"@el .
+
+<https://w3id.org/emcm/vocab/occasions/dekapentavgoustos> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kalokairi> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Δεκαπενταύγουστος"@el .
+
+<https://w3id.org/emcm/vocab/occasions/devtera> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/gamos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Δευτέρα"@el .
+
+<https://w3id.org/emcm/vocab/occasions/dysimo-gamprou> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/gamos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Ντύσιμο γαμπρού"@el .
+
+<https://w3id.org/emcm/vocab/occasions/dysimo-nyfis> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/gamos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Ντύσιμο νύφης"@el .
+
+<https://w3id.org/emcm/vocab/occasions/enivosi> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kyklos-zois> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Ενήβωση"@el .
+
+<https://w3id.org/emcm/vocab/occasions/epistrofi> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/xenitemos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Επιστροφή"@el .
+
+<https://w3id.org/emcm/vocab/occasions/ergasia> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kyklos-vlastisis-mochthou> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Εργασία"@el .
+
+<https://w3id.org/emcm/vocab/occasions/ergatika-allilovoitheias> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kyklos-vlastisis-mochthou> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Εργατικά αλληλοβοήθειας"@el .
+
+<https://w3id.org/emcm/vocab/occasions/ethnikes-giortes> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/diafores-periptoseis> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Εθνικές γιορτές"@el .
+
+<https://w3id.org/emcm/vocab/occasions/evangelismos> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/anoixi> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Ευαγγελισμός"@el .
+
+<https://w3id.org/emcm/vocab/occasions/exodos-stin-exochi> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/anoixi-mochthou> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Έξοδος στην εξοχή"@el .
+
+<https://w3id.org/emcm/vocab/occasions/flampouro> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/gamos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Φλάμπουρο"@el .
+
+<https://w3id.org/emcm/vocab/occasions/folkloriki-ekdilosi> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/diafores-periptoseis> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Φολκλορική εκδήλωση"@el .
+
+<https://w3id.org/emcm/vocab/occasions/fota> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/dodekaimero> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Φώτα"@el .
+
+<https://w3id.org/emcm/vocab/occasions/gia-ta-xena> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/xenitemos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Για τα ξένα"@el .
+
+<https://w3id.org/emcm/vocab/occasions/gia-to-strato> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/xenitemos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Για το στρατό"@el .
+
+<https://w3id.org/emcm/vocab/occasions/gikna> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/gamos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Γίκνα"@el .
+
+<https://w3id.org/emcm/vocab/occasions/iliostasio> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kalokairi> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Ηλιοστάσιο"@el .
+
+<https://w3id.org/emcm/vocab/occasions/kalesma-koumparou> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/gamos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Κάλεσμα κουμπάρου"@el .
+
+<https://w3id.org/emcm/vocab/occasions/kalesmata> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/gamos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Καλέσματα"@el .
+
+<https://w3id.org/emcm/vocab/occasions/koinotiko-glenti> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/diafores-periptoseis> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Κοινοτικό γλέντι"@el .
+
+<https://w3id.org/emcm/vocab/occasions/konstantinou-kai-elenis> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/anoixi> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Κωνσταντίνου και Ελένης"@el .
+
+<https://w3id.org/emcm/vocab/occasions/kounies> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/anoixi-mochthou> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Κούνιες"@el .
+
+<https://w3id.org/emcm/vocab/occasions/kyriaki-ton-vaion> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/anoixi> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Κυριακή των Βαΐων"@el .
+
+<https://w3id.org/emcm/vocab/occasions/kyriaki-tou-thoma> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/anoixi> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Κυριακή του Θωμά"@el .
+
+<https://w3id.org/emcm/vocab/occasions/megali-vdomada> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/anoixi> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Μεγάλη Βδομάδα"@el .
+
+<https://w3id.org/emcm/vocab/occasions/metamorfoseos> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kalokairi> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Μεταμορφώσεως"@el .
+
+<https://w3id.org/emcm/vocab/occasions/nanourisma> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kyklos-zois> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Νανούρισμα"@el ;
+    skos:related <https://w3id.org/emcm/vocab/performance-types/nanourisma>,
+        <https://w3id.org/emcm/vocab/song-content/nanourisma>,
+        <https://w3id.org/emcm/vocab/tune-types/nanourisma> .
+
+<https://w3id.org/emcm/vocab/occasions/nychteria> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kyklos-vlastisis-mochthou> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Νυχτέρια"@el .
+
+<https://w3id.org/emcm/vocab/occasions/oikogeneiako-glenti> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/diafores-periptoseis> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Οικογενειακό γλέντι"@el .
+
+<https://w3id.org/emcm/vocab/occasions/paichnidi> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kyklos-zois> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Παιχνίδι"@el ;
+    skos:related <https://w3id.org/emcm/vocab/performance-types/paichnidi>,
+        <https://w3id.org/emcm/vocab/song-content/paichnidi> .
+
+<https://w3id.org/emcm/vocab/occasions/paidiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kyklos-zois> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Παιδικό"@el ;
+    skos:related <https://w3id.org/emcm/vocab/song-content/paidiko> .
+
+<https://w3id.org/emcm/vocab/occasions/panigyria> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/fthinoporo> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Πανηγύρια"@el .
+
+<https://w3id.org/emcm/vocab/occasions/pascha> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/anoixi> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Πάσχα"@el .
+
+<https://w3id.org/emcm/vocab/occasions/pentikosti> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/anoixi> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Πεντηκοστή"@el .
+
+<https://w3id.org/emcm/vocab/occasions/periodos-meta-to-pascha> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/anoixi> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Περίοδος μετά το Πάσχα"@el .
+
+<https://w3id.org/emcm/vocab/occasions/pistrofia> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Επιστρόφια"@el ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/gamos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Πιστρόφια"@el .
+
+<https://w3id.org/emcm/vocab/occasions/proetoimasies> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/gamos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Προετοιμασίες"@el .
+
+<https://w3id.org/emcm/vocab/occasions/profitis-ilias> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kalokairi> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Προφήτης Ηλίας"@el .
+
+<https://w3id.org/emcm/vocab/occasions/progamiaia-gonimika> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kyklos-zois> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Προγαμιαία-γονιμικά"@el .
+
+<https://w3id.org/emcm/vocab/occasions/proikia> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/gamos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Προικιά"@el .
+
+<https://w3id.org/emcm/vocab/occasions/protochronia> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/dodekaimero> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Πρωτοχρονιά"@el .
+
+<https://w3id.org/emcm/vocab/occasions/proxenia> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/gamos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Προξενιά"@el .
+
+<https://w3id.org/emcm/vocab/occasions/sarakosti> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/anoixi> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Σαρακοστή"@el .
+
+<https://w3id.org/emcm/vocab/occasions/savvato-lazarou> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/anoixi> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Σάββατο Λαζάρου"@el .
+
+<https://w3id.org/emcm/vocab/occasions/se-kathe-periptosi> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/alles-peristaseis> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Σε κάθε περίπτωση"@el .
+
+<https://w3id.org/emcm/vocab/occasions/stavroproskyniseos> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/anoixi> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Σταυροπροσκυνήσεως"@el .
+
+<https://w3id.org/emcm/vocab/occasions/sto-dromo-gia-tin-ekklisia> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/gamos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Στο δρόμο για την εκκλησία"@el .
+
+<https://w3id.org/emcm/vocab/occasions/sto-dromo-gia-to-spiti-tou-gamprou> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/gamos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Στο δρόμο για το σπίτι του γαμπρού"@el .
+
+<https://w3id.org/emcm/vocab/occasions/syllogi-louloudion> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/anoixi-mochthou> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Συλλογή λουλουδιών"@el .
+
+<https://w3id.org/emcm/vocab/occasions/syllogi-votanon> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/anoixi-mochthou> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Συλλογή βοτάνων"@el .
+
+<https://w3id.org/emcm/vocab/occasions/tachtarisma> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kyklos-zois> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Ταχτάρισμα"@el ;
+    skos:related <https://w3id.org/emcm/vocab/performance-types/tachtarisma>,
+        <https://w3id.org/emcm/vocab/song-content/tachtarisma>,
+        <https://w3id.org/emcm/vocab/tune-types/tachtarisma> .
+
+<https://w3id.org/emcm/vocab/occasions/taxiarchon> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/fthinoporo> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Ταξιαρχών"@el .
+
+<https://w3id.org/emcm/vocab/occasions/thanatos> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kyklos-zois> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Θάνατος"@el .
+
+<https://w3id.org/emcm/vocab/occasions/theros> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kalokairi-mochthou> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Θέρος"@el .
+
+<https://w3id.org/emcm/vocab/occasions/tis-apousias> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/xenitemos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Της απουσίας"@el .
+
+<https://w3id.org/emcm/vocab/occasions/tis-thalassas> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kyklos-vlastisis-mochthou> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Της θάλασσας"@el .
+
+<https://w3id.org/emcm/vocab/occasions/tou-argaleiou> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kyklos-vlastisis-mochthou> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Του αργαλειού"@el .
+
+<https://w3id.org/emcm/vocab/occasions/tou-stavrou> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/fthinoporo> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Του Σταυρού"@el .
+
+<https://w3id.org/emcm/vocab/occasions/trapezi> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/gamos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Τραπέζι"@el .
+
+<https://w3id.org/emcm/vocab/occasions/trapezi-gamprou-paramoni> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/gamos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Τραπέζι γαμπρού – παραμονή"@el .
+
+<https://w3id.org/emcm/vocab/occasions/trapezi-nyfis-paramoni> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/gamos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Τραπέζι νύφης – παραμονή"@el .
+
+<https://w3id.org/emcm/vocab/occasions/trion-ierarchon> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/cheimonas> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Τριών Ιεραρχών"@el .
+
+<https://w3id.org/emcm/vocab/occasions/trygos> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kalokairi-mochthou> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Τρύγος"@el .
+
+<https://w3id.org/emcm/vocab/occasions/vaftisi> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kyklos-zois> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Βάφτιση"@el .
+
+<https://w3id.org/emcm/vocab/occasions/vrysi> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/gamos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Βρύση"@el .
+
+<https://w3id.org/emcm/vocab/occasions/xekladiasma> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kalokairi-mochthou> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Ξεκλάδιασμα"@el .
+
+<https://w3id.org/emcm/vocab/occasions/xyrisma-gamprou> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/gamos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Ξύρισμα γαμπρού"@el .
+
+<https://w3id.org/emcm/vocab/occasions/ypapanti> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/cheimonas> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Υπαπαντή"@el .
+
+<https://w3id.org/emcm/vocab/occasions/ypodochi-nyfis> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/gamos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Υποδοχή νύφης"@el .
+
+<https://w3id.org/emcm/vocab/occasions/zoodochos-pigi> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/anoixi> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Ζωοδόχος Πηγή"@el .
+
+<https://w3id.org/emcm/vocab/occasions/alles-peristaseis> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Άλλες Περιστάσεις"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/occasions/> .
+
+<https://w3id.org/emcm/vocab/occasions/fthinoporo> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kyklos-chronou> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Φθινόπωρο"@el .
+
+<https://w3id.org/emcm/vocab/occasions/kalokairi-mochthou> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kyklos-vlastisis-mochthou> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Καλοκαίρι (κύκλος μόχθου)"@el .
+
+<https://w3id.org/emcm/vocab/occasions/xenitemos> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kyklos-zois> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Ξενιτεμός"@el .
+
+<https://w3id.org/emcm/vocab/occasions/anoixi-mochthou> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kyklos-vlastisis-mochthou> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Άνοιξη (κύκλος μόχθου)"@el .
+
+<https://w3id.org/emcm/vocab/occasions/dodekaimero> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/cheimonas> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Δωδεκαήμερο"@el .
+
+<https://w3id.org/emcm/vocab/occasions/kyklos-chronou> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Κύκλος Χρόνου"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/occasions/> .
+
+<https://w3id.org/emcm/vocab/occasions/diafores-periptoseis> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/alles-peristaseis> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Διάφορες περιπτώσεις"@el .
+
+<https://w3id.org/emcm/vocab/occasions/kalokairi> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kyklos-chronou> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Καλοκαίρι"@el .
+
+<https://w3id.org/emcm/vocab/occasions/kyklos-vlastisis-mochthou> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Μαγικός Κύκλος Βλάστησης – Κύκλος Μόχθου"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/occasions/> .
+
+<https://w3id.org/emcm/vocab/occasions/cheimonas> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kyklos-chronou> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Χειμώνας"@el .
+
+<https://w3id.org/emcm/vocab/occasions/kyklos-zois> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Κύκλος Ζωής"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/occasions/> .
+
+<https://w3id.org/emcm/vocab/occasions/anoixi> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kyklos-chronou> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Άνοιξη"@el .
+
+<https://w3id.org/emcm/vocab/occasions/gamos> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/occasions/kyklos-zois> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/occasions/> ;
+    skos:prefLabel "Γάμος"@el .
+
+<https://w3id.org/emcm/vocab/occasions/> a skos:ConceptScheme ;
+    dcterms:description "Ταξινόμηση κατά την περίσταση επιτέλεσης: κύκλος ζωής, κύκλος χρόνου, μαγικός κύκλος βλάστησης – κύκλος μόχθου, άλλες περιστάσεις."@el,
+        "Classification by the occasion of performance: life cycle, calendar cycle, magical cycle of vegetation and labour, other occasions."@en ;
+    dcterms:issued "2026-08-31"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-08"^^xsd:date ;
+    dcterms:title "Ταξινόμηση κατά την περίσταση"@el,
+        "Classification by occasion"@en ;
+    owl:versionInfo "1.3.0-draft (2026-12-08)" ;
+    skos:hasTopConcept <https://w3id.org/emcm/vocab/occasions/alles-peristaseis>,
+        <https://w3id.org/emcm/vocab/occasions/kyklos-chronou>,
+        <https://w3id.org/emcm/vocab/occasions/kyklos-vlastisis-mochthou>,
+        <https://w3id.org/emcm/vocab/occasions/kyklos-zois> .
+

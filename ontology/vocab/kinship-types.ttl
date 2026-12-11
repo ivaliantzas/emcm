@@ -1,0 +1,141 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/emcm/vocab/kinship-types/co-parents-in-law> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/kinship-types/affinal> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/kinship-types/> ;
+    skos:prefLabel "Συμπεθεριά"@el,
+        "Co-parents-in-law (sympetheria)"@en .
+
+<https://w3id.org/emcm/vocab/kinship-types/cousins> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/kinship-types/consanguineal> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/kinship-types/> ;
+    skos:prefLabel "Ξαδέλφια"@el,
+        "Cousins"@en .
+
+<https://w3id.org/emcm/vocab/kinship-types/godparenthood> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/kinship-types/spiritual> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/kinship-types/> ;
+    skos:prefLabel "Νονός/Νονά – βαφτιστήρι"@el,
+        "Godparent–godchild"@en .
+
+<https://w3id.org/emcm/vocab/kinship-types/grandparent-grandchild> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/kinship-types/consanguineal> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/kinship-types/> ;
+    skos:prefLabel "Παππούς/Γιαγιά – εγγόνι"@el,
+        "Grandparent–grandchild"@en .
+
+<https://w3id.org/emcm/vocab/kinship-types/koumbaria> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/kinship-types/spiritual> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/kinship-types/> ;
+    skos:prefLabel "Κουμπαριά"@el,
+        "Koumbaria (wedding sponsorship)"@en .
+
+<https://w3id.org/emcm/vocab/kinship-types/musical-partnership> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/kinship-types/social> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/kinship-types/> ;
+    skos:prefLabel "Συνεργασία μουσικών"@el,
+        "Musical partnership"@en ;
+    skos:scopeNote "Π.χ. σταθερή ζυγιά γκάιντας–νταουλιού."@el .
+
+<https://w3id.org/emcm/vocab/kinship-types/parent-child> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/kinship-types/consanguineal> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/kinship-types/> ;
+    skos:prefLabel "Γονέας – τέκνο"@el,
+        "Parent–child"@en .
+
+<https://w3id.org/emcm/vocab/kinship-types/parent-in-law> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/kinship-types/affinal> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/kinship-types/> ;
+    skos:prefLabel "Πεθερικά – γαμπρός/νύφη"@el,
+        "Parents-in-law – son/daughter-in-law"@en .
+
+<https://w3id.org/emcm/vocab/kinship-types/sibling-in-law> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/kinship-types/affinal> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/kinship-types/> ;
+    skos:prefLabel "Κουνιάδος/Κουνιάδα"@el,
+        "Sibling-in-law"@en .
+
+<https://w3id.org/emcm/vocab/kinship-types/siblings> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/kinship-types/consanguineal> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/kinship-types/> ;
+    skos:prefLabel "Αδέλφια"@el,
+        "Siblings"@en .
+
+<https://w3id.org/emcm/vocab/kinship-types/spouses> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/kinship-types/affinal> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/kinship-types/> ;
+    skos:prefLabel "Σύζυγοι"@el,
+        "Spouses"@en .
+
+<https://w3id.org/emcm/vocab/kinship-types/teacher-student> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/kinship-types/social> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/kinship-types/> ;
+    skos:prefLabel "Δάσκαλος – μαθητής"@el,
+        "Teacher–student"@en ;
+    skos:scopeNote "Η σχέση μουσικής μαθητείας. Συντόμευση σε επίπεδο προσώπων: EMP10_learned_from."@el .
+
+<https://w3id.org/emcm/vocab/kinship-types/uncle-aunt-nibling> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/kinship-types/consanguineal> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/kinship-types/> ;
+    skos:prefLabel "Θείος/Θεία – ανίψι"@el,
+        "Uncle/aunt–nibling"@en .
+
+<https://w3id.org/emcm/vocab/kinship-types/social> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/kinship-types/> ;
+    skos:prefLabel "Κοινωνική και μουσική"@el,
+        "Social and musical"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/kinship-types/> .
+
+<https://w3id.org/emcm/vocab/kinship-types/spiritual> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/kinship-types/> ;
+    skos:prefLabel "Πνευματική και τελετουργική"@el,
+        "Spiritual and ritual"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/kinship-types/> .
+
+<https://w3id.org/emcm/vocab/kinship-types/affinal> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/kinship-types/> ;
+    skos:prefLabel "Εξ αγχιστείας"@el,
+        "Affinal"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/kinship-types/> .
+
+<https://w3id.org/emcm/vocab/kinship-types/consanguineal> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/kinship-types/> ;
+    skos:prefLabel "Εξ αίματος"@el,
+        "Consanguineal"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/kinship-types/> .
+
+<https://w3id.org/emcm/vocab/kinship-types/> a skos:ConceptScheme ;
+    dcterms:description "Τύποι σχέσεων για την αντικειμενοποιημένη σχέση EM28_Kinship_Relation (EMP12_has_relation_type). Οι τύποι ορίζονται σε επίπεδο σχέσης. Η κατεύθυνση προκύπτει από τους συμμετέχοντες. Εννοιολογική ευθυγράμμιση με το AgRelOn (hasParent/hasChild, hasSibling, hasSpouse, hasGodparent κ.λπ.)."@el,
+        "Relation types for the reified relation EM28 Kinship Relation (EMP12 has relation type). Types are defined at the level of the relation; direction follows from the participants. Aligned conceptually with AgRelOn (hasParent/hasChild, hasSibling, hasSpouse, hasGodparent, etc.)."@en ;
+    dcterms:issued "2026-09-02"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-08"^^xsd:date ;
+    dcterms:title "Τύποι συγγενικών και κοινωνικών σχέσεων"@el,
+        "Kinship and social relation types"@en ;
+    owl:versionInfo "1.1.0-draft (2026-12-08)" ;
+    skos:hasTopConcept <https://w3id.org/emcm/vocab/kinship-types/affinal>,
+        <https://w3id.org/emcm/vocab/kinship-types/consanguineal>,
+        <https://w3id.org/emcm/vocab/kinship-types/social>,
+        <https://w3id.org/emcm/vocab/kinship-types/spiritual> .
+

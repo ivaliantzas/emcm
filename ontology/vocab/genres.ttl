@@ -1,0 +1,108 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/emcm/vocab/genres/amanes> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/genres/> ;
+    skos:prefLabel "Αμανές"@el,
+        "Amanes"@en ;
+    skos:related <https://w3id.org/emcm/vocab/performance-types/amanes>,
+        <https://w3id.org/emcm/vocab/tune-types/amanes> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/genres/> .
+
+<https://w3id.org/emcm/vocab/genres/astiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/genres/> ;
+    skos:prefLabel "Αστικό"@el,
+        "Urban"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/genres/> .
+
+<https://w3id.org/emcm/vocab/genres/dimotiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/genres/> ;
+    skos:prefLabel "Δημοτικό"@el,
+        "Folk (dimotiko)"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/genres/> .
+
+<https://w3id.org/emcm/vocab/genres/dimotiko-neotero> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/genres/> ;
+    skos:prefLabel "Δημοτικό νεότερο"@el,
+        "Recent folk"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/genres/> .
+
+<https://w3id.org/emcm/vocab/genres/ekklisiastiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/genres/> ;
+    skos:prefLabel "Εκκλησιαστικό"@el,
+        "Ecclesiastical"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/genres/> .
+
+<https://w3id.org/emcm/vocab/genres/eponymou-poiiti> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/genres/> ;
+    skos:prefLabel "Επώνυμου ποιητή"@el,
+        "By a named poet"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/genres/> .
+
+<https://w3id.org/emcm/vocab/genres/laiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/genres/> ;
+    skos:prefLabel "Λαϊκό"@el,
+        "Popular (laiko)"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/genres/> .
+
+<https://w3id.org/emcm/vocab/genres/laikou-dimiourgou> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/genres/> ;
+    skos:prefLabel "Λαϊκού δημιουργού"@el,
+        "By a vernacular composer"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/genres/> .
+
+<https://w3id.org/emcm/vocab/genres/logio> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/genres/> ;
+    skos:prefLabel "Λόγιο"@el,
+        "Art (learned)"@en ;
+    skos:related <https://w3id.org/emcm/vocab/song-content/logio>,
+        <https://w3id.org/emcm/vocab/tune-types/logio> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/genres/> .
+
+<https://w3id.org/emcm/vocab/genres/neotero> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/genres/> ;
+    skos:prefLabel "Νεότερο"@el,
+        "Recent"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/genres/> .
+
+<https://w3id.org/emcm/vocab/genres/rempetiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/genres/> ;
+    skos:prefLabel "Ρεμπέτικο"@el,
+        "Rebetiko"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/genres/> .
+
+<https://w3id.org/emcm/vocab/genres/> a skos:ConceptScheme ;
+    dcterms:description "Κοινωνικοπολιτισμική ταξινόμηση τραγουδιού ή οργανικού σκοπού."@el,
+        "Sociocultural classification of a song or instrumental tune."@en ;
+    dcterms:issued "2026-08-31"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-08"^^xsd:date ;
+    dcterms:title "Ταξινόμηση κοινωνικοπολιτισμική"@el,
+        "Sociocultural classification"@en ;
+    owl:versionInfo "1.2.0-draft (2026-12-08)" ;
+    skos:hasTopConcept <https://w3id.org/emcm/vocab/genres/amanes>,
+        <https://w3id.org/emcm/vocab/genres/astiko>,
+        <https://w3id.org/emcm/vocab/genres/dimotiko>,
+        <https://w3id.org/emcm/vocab/genres/dimotiko-neotero>,
+        <https://w3id.org/emcm/vocab/genres/ekklisiastiko>,
+        <https://w3id.org/emcm/vocab/genres/eponymou-poiiti>,
+        <https://w3id.org/emcm/vocab/genres/laiko>,
+        <https://w3id.org/emcm/vocab/genres/laikou-dimiourgou>,
+        <https://w3id.org/emcm/vocab/genres/logio>,
+        <https://w3id.org/emcm/vocab/genres/neotero>,
+        <https://w3id.org/emcm/vocab/genres/rempetiko> .
+

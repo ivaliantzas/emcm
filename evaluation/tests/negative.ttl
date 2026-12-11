@@ -1,0 +1,21 @@
+# Negative tests: each block must raise the violation named in its comment.
+@prefix emcm: <https://w3id.org/emcm/> . @prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix oa: <http://www.w3.org/ns/oa#> . @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> . @prefix t: <https://example.org/test/> .
+# N1: EMP5/EMP6 asserted on a performance (2 violations) + no occasion (1)
+t:perf1 a emcm:EM1_Music_Performance ; crm:P14_carried_out_by t:p1 ;
+    emcm:EMP5_has_mode <https://w3id.org/emcm/vocab/dromoi/chitzaz> ;
+    emcm:EMP6_has_metre <https://w3id.org/emcm/vocab/rhythms-meters/> .
+t:p1 a crm:E21_Person .
+# N2: P125 to a deprecated provisional concept (1)
+t:perf1 crm:P125_used_object_of_type <https://w3id.org/emcm/vocab/instruments/foni> .
+# N3: role from the wrong scheme + PC14 without asserted P14 (2)
+t:pc1 a crm:PC14_carried_out_by ; crm:P01_has_domain t:perf1 ; crm:P02_has_range t:p2 ;
+    crm:P14.1_in_the_role_of <https://w3id.org/emcm/vocab/dromoi/chitzaz> .
+t:p2 a crm:E21_Person .
+# N4: reversed temporal fragment (1)
+t:sel a oa:FragmentSelector ; dcterms:conformsTo <http://www.w3.org/TR/media-frags/> ; rdf:value "t=200,100" .
+# N5: observation without analyst (1)
+t:obs a emcm:EM23_Musical_Observation ; crm:P140_assigned_attribute_to t:perf1 ;
+    crm:P177_assigned_property_of_type <https://w3id.org/emcm/vocab/characteristic-types/mode> ;
+    crm:P141_assigned <https://w3id.org/emcm/vocab/dromoi/chitzaz> .

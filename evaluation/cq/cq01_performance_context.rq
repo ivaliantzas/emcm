@@ -1,0 +1,19 @@
+PREFIX emcm: <https://w3id.org/emcm/>
+PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX lrm: <http://iflastandards.info/ns/lrm/lrmoo/>
+PREFIX oa: <http://www.w3.org/ns/oa#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+# CQ1. Which performances took place on an occasion, where, when,
+#      and with which participants in which roles?
+SELECT ?perf ?occasion ?place ?time ?person ?role WHERE {
+  ?perf a emcm:EM1_Music_Performance ;
+        emcm:EMP1_had_occasion ?occasion ;
+        crm:P14_carried_out_by ?person .
+  OPTIONAL { ?occasion crm:P7_took_place_at ?place }
+  OPTIONAL { ?occasion crm:P4_has_time-span ?ts .
+             ?ts crm:P82_at_some_time_within|crm:P82a_begin_of_the_begin ?time }
+  OPTIONAL { ?pc a crm:PC14_carried_out_by ; crm:P01_has_domain ?perf ;
+                 crm:P02_has_range ?person ; crm:P14.1_in_the_role_of ?role }
+}

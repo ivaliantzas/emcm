@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use EMCM, please cite it as below."
+type: dataset
+title: "EMCM – EthnoMusic Conceptual Model"
+abstract: >-
+  EMCM is an event-centric ontology for ethnomusicological archives, engineered
+  in OWL 2 on CIDOC CRM (ISO 21127:2023) and LRMoo, with bilingual
+  (English–Greek) SKOS concept schemes.
+authors:
+  - family-names: Valiantzas
+    given-names: Ioannis
+    orcid: "https://orcid.org/0000-0002-0854-9191"
+    affiliation: "Department of Music Studies, National and Kapodistrian University of Athens"
+version: 1.0.0-beta.4
+date-released: 2026-12-09
+url: "https://w3id.org/emcm/"
+license: CC-BY-4.0
+keywords:
+  - CIDOC CRM
+  - LRMoo
+  - ethnomusicology
+  - ontology engineering
+  - SKOS
+  - audiovisual archives
+  - intangible cultural heritage

@@ -1,0 +1,826 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:vann="http://purl.org/vocab/vann/"
+>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EMP9_plays_instrument_type">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E39_Actor"/>
+    <rdfs:range rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    <rdfs:label xml:lang="en">plays medium of performance</rdfs:label>
+    <rdfs:label xml:lang="el">παίζει / χρησιμοποιεί μέσο επιτέλεσης</rdfs:label>
+    <rdfs:comment xml:lang="en">Associates a musician (or a music group) with a medium of performance they use: an instrument type from the Hellenic Folk Instruments thesaurus (HFI, https://w3id.org/hfi/) or a vocal medium (voice, whistling) from the EMCM voice scheme. A biographical shortcut: it summarises what the P14 carried out by / P125 used object of type pattern states performance by performance, and lets a repository present a musician's media without a performance being documented. In a documented performance, voice and whistling are not stated with P125, since they are not objects, but through the participant's role (singer, whistler) with PC14/P14.1.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Συνδέει μουσικό (ή μουσικό σύνολο) με μέσο επιτέλεσης που χρησιμοποιεί: τύπο οργάνου από τον θησαυρό HFI (https://w3id.org/hfi/) ή φωνητικό μέσο (φωνή, σφύριγμα) από το σχήμα φωνητικών μέσων του EMCM. Βιογραφική συντόμευση: συνοψίζει όσα δηλώνει επιτέλεση προς επιτέλεση το σχήμα P14 / P125. Σε τεκμηριωμένη επιτέλεση η φωνή και το σφύριγμα δεν δηλώνονται με P125, αφού δεν είναι αντικείμενα, αλλά με τον ρόλο του συμμετέχοντος (τραγουδιστής, σφυριχτής) μέσω PC14/P14.1.</rdfs:comment>
+    <owl:inverseOf rdf:resource="https://w3id.org/emcm/EMP9i_is_instrument_type_played_by"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EM16_Interview">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subClassOf rdf:resource="http://iflastandards.info/ns/lrm/lrmoo/F2_Expression"/>
+    <rdfs:label xml:lang="en">Interview</rdfs:label>
+    <rdfs:label xml:lang="el">Συνέντευξη (Πληροφοριακό Αντικείμενο)</rdfs:label>
+    <rdfs:comment xml:lang="en">The informational content of an interview as an expression, independent of its recordings and texts. Its identifiable renderings are EM10/EM11 records (via the recording events) and EM19/EM20 texts.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Το πληροφοριακό περιεχόμενο μιας συνέντευξης ως έκφραση, ανεξάρτητο από τις καταγραφές και τα κείμενά της.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EM29_Education">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E7_Activity"/>
+    <rdfs:label xml:lang="en">Education / Apprenticeship</rdfs:label>
+    <rdfs:label xml:lang="el">Εκπαίδευση / Μαθητεία</rdfs:label>
+    <rdfs:comment xml:lang="en">A teaching or apprenticeship activity through which musical knowledge is transmitted; teacher and pupil participate with P14/PC14 roles. EMP10 learned from is the person-to-person shortcut.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Δραστηριότητα διδασκαλίας ή μαθητείας μέσω της οποίας μεταδίδεται η μουσική γνώση. Δάσκαλος και μαθητής συμμετέχουν με ρόλους P14/PC14. Η EMP10 είναι η συντόμευση προσώπου-προς-πρόσωπο.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EMP6i_is_metre_of">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P2i_is_type_of"/>
+    <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    <rdfs:range rdf:resource="http://iflastandards.info/ns/lrm/lrmoo/F1_Work"/>
+    <rdfs:label xml:lang="en">is metre of</rdfs:label>
+    <rdfs:label xml:lang="el">είναι μέτρο του</rdfs:label>
+    <rdfs:comment xml:lang="en">Associates a metre or rhythmic pattern with the music works that have it; inverse of EMP6 has metre.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Συνδέει ένα μέτρο ή ρυθμικό σχήμα με τα μουσικά έργα που το έχουν. Αντίστροφη της EMP6.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EMP12i_is_relation_type_of">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P2i_is_type_of"/>
+    <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    <rdfs:range rdf:resource="https://w3id.org/emcm/EM28_Kinship_Relation"/>
+    <rdfs:label xml:lang="en">is relation type of</rdfs:label>
+    <rdfs:label xml:lang="el">είναι τύπος της σχέσης</rdfs:label>
+    <rdfs:comment xml:lang="en">Associates a kinship or relation type of the EMCM kinship-types scheme with the reified relations of that type; inverse of EMP12 has relation type.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Συνδέει έναν τύπο συγγενικής ή κοινωνικής σχέσης με τις αντικειμενοποιημένες σχέσεις αυτού του τύπου. Αντίστροφη της EMP12.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EMP8i_is_place_of_origin_of">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
+    <rdfs:range rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E39_Actor"/>
+    <rdfs:label xml:lang="en">is place of origin of</rdfs:label>
+    <rdfs:label xml:lang="el">είναι τόπος καταγωγής</rdfs:label>
+    <rdfs:comment xml:lang="en">Inverse of EMP8 has place of origin.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Αντίστροφη της EMP8 έχει τόπο καταγωγής.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/vocab/roles/">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <dcterms:title xml:lang="en">Participation roles</dcterms:title>
+    <dcterms:title xml:lang="el">Ρόλοι συμμετοχής</dcterms:title>
+    <rdfs:seeAlso rdf:resource="https://data.tropos.org.gr/emcm/vocab/roles.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EMP14i_consent_covers">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:domain rdf:resource="https://w3id.org/emcm/EM30_Consent_Event"/>
+    <rdfs:range rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E7_Activity"/>
+    <rdfs:label xml:lang="en">consent covers</rdfs:label>
+    <rdfs:label xml:lang="el">η συναίνεση καλύπτει</rdfs:label>
+    <rdfs:comment xml:lang="en">Inverse of EMP14 is covered by consent.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Αντίστροφη της EMP14 καλύπτεται από συναίνεση.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EMP5i_is_mode_of">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P2i_is_type_of"/>
+    <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    <rdfs:range rdf:resource="http://iflastandards.info/ns/lrm/lrmoo/F1_Work"/>
+    <rdfs:label xml:lang="en">is mode of</rdfs:label>
+    <rdfs:label xml:lang="el">είναι τρόπος του</rdfs:label>
+    <rdfs:comment xml:lang="en">Associates a mode, dromos, echos or makam with the music works that follow it; inverse of EMP5 has mode.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Συνδέει έναν τρόπο, δρόμο, ήχο ή μακάμ με τα μουσικά έργα που τον ακολουθούν. Αντίστροφη της EMP5.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EMP4_is_variant_of">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P130_shows_features_of"/>
+    <rdfs:domain rdf:resource="http://iflastandards.info/ns/lrm/lrmoo/F1_Work"/>
+    <rdfs:range rdf:resource="http://iflastandards.info/ns/lrm/lrmoo/F1_Work"/>
+    <rdfs:label xml:lang="en">is variant of</rdfs:label>
+    <rdfs:label xml:lang="el">είναι παραλλαγή του</rdfs:label>
+    <rdfs:comment xml:lang="en">Associates two song or tune types that are regarded as variants of each other (tune-family relation). The property is symmetric: in oral repertoires variance is mutual and presupposes no original, so no inverse property is defined (a symmetric property is its own inverse). Directed derivation, where one work is recognised as the source of another (e.g. folk variants of an authored song), is expressed with the parent property P130 shows features of, qualified by P130.1 kind of similarity. Whole tune families are preferably grouped under a family EM3 with R67 has part.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Συνδέει δύο τύπους τραγουδιού ή σκοπού που θεωρούνται παραλλαγές ο ένας του άλλου (σχέση οικογένειας σκοπών). Η ιδιότητα είναι συμμετρική: στα προφορικά ρεπερτόρια η παραλλαγή είναι αμοιβαία και δεν προϋποθέτει πρωτότυπο, γι' αυτό δεν ορίζεται αντίστροφη (μια συμμετρική ιδιότητα είναι αντίστροφη του εαυτού της). Η κατευθυνόμενη παραγωγή, όπου ένα έργο αναγνωρίζεται ως πηγή άλλου (π.χ. λαϊκές παραλλαγές επώνυμου τραγουδιού), δηλώνεται με τη γονική P130 και P130.1 «είδος ομοιότητας». Ολόκληρες οικογένειες σκοπών ομαδοποιούνται κατά προτίμηση κάτω από ένα EM3-οικογένεια με R67.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/vocab/song-content/">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <dcterms:title xml:lang="en">Classification by content</dcterms:title>
+    <dcterms:title xml:lang="el">Ταξινόμηση κατά το περιεχόμενο</dcterms:title>
+    <rdfs:seeAlso rdf:resource="https://data.tropos.org.gr/emcm/vocab/song-content.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EM9_Video_Recording">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subClassOf rdf:resource="http://iflastandards.info/ns/lrm/lrmoo/F28_Expression_Creation"/>
+    <rdfs:label xml:lang="en">Video Recording Event</rdfs:label>
+    <rdfs:label xml:lang="el">Βιντεοσκόπηση</rdfs:label>
+    <rdfs:comment xml:lang="en">The activity of capturing moving image and sound, creating (R17) an EM11 Video Record; R81 recorded links it to the performance or interview captured.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Η δραστηριότητα καταγραφής κινούμενης εικόνας και ήχου, που δημιουργεί (R17) ένα EM11 οπτικοακουστικό τεκμήριο. Η R81 τη συνδέει με την επιτέλεση ή τη συνέντευξη που καταγράφηκε.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/vocab/performance-types/">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <dcterms:title xml:lang="en">Classification by performance</dcterms:title>
+    <dcterms:title xml:lang="el">Ταξινόμηση κατά την εκτέλεση</dcterms:title>
+    <rdfs:seeAlso rdf:resource="https://data.tropos.org.gr/emcm/vocab/performance-types.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/vocab/place-types/">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <dcterms:title xml:lang="en">Place types</dcterms:title>
+    <dcterms:title xml:lang="el">Τύποι τόπου</dcterms:title>
+    <rdfs:seeAlso rdf:resource="https://data.tropos.org.gr/emcm/vocab/place-types.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/vocab/echoi/">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <dcterms:title xml:lang="en">Byzantine echoi</dcterms:title>
+    <dcterms:title xml:lang="el">Βυζαντινοί ήχοι</dcterms:title>
+    <rdfs:seeAlso rdf:resource="https://data.tropos.org.gr/emcm/vocab/echoi.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EM8_Audio_Recording">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subClassOf rdf:resource="http://iflastandards.info/ns/lrm/lrmoo/F28_Expression_Creation"/>
+    <rdfs:label xml:lang="en">Audio Recording Event</rdfs:label>
+    <rdfs:label xml:lang="el">Ηχογράφηση</rdfs:label>
+    <rdfs:comment xml:lang="en">The activity of capturing sound, creating (R17) an EM10 Audio Record. When it captures a performance or an interview, this is stated with R81 recorded. Devices and media are linked with P16 used specific object; digitisation of legacy carriers is documented separately with CRMdig (D2 Digitization Process).</rdfs:comment>
+    <rdfs:comment xml:lang="el">Η δραστηριότητα ηχητικής καταγραφής, που δημιουργεί (R17) ένα EM10 ηχητικό τεκμήριο. Όταν καταγράφει επιτέλεση ή συνέντευξη, αυτό δηλώνεται με R81 recorded. Συσκευές και μέσα με P16. Η ψηφιοποίηση παλαιών φορέων τεκμηριώνεται με CRMdig (D2).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EM30_Consent_Event">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E7_Activity"/>
+    <rdfs:label xml:lang="en">Consent Event</rdfs:label>
+    <rdfs:label xml:lang="el">Πράξη Συναίνεσης</rdfs:label>
+    <rdfs:comment xml:lang="en">The giving, restriction or withdrawal of consent by an informant or performer concerning the recording and the uses of its content (audio, image, name, text). Its scope and status are stated with P2 has type from the consent scheme; the activities it covers are linked with EMP14. Designed for alignment with the W3C Data Privacy Vocabulary (dpv:Consent).</rdfs:comment>
+    <rdfs:comment xml:lang="el">Η παροχή, ο περιορισμός ή η ανάκληση συναίνεσης από πληροφορητή ή ερμηνευτή για την καταγραφή και τις χρήσεις του περιεχομένου της (ήχος, εικόνα, όνομα, κείμενο). Πεδίο και κατάσταση δηλώνονται με P2 από το σχήμα συναίνεσης. Οι δραστηριότητες που καλύπτει συνδέονται με EMP14. Σχεδιασμένη για ευθυγράμμιση με το W3C DPV (dpv:Consent).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EMP7_has_tune_type">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
+    <rdfs:domain rdf:resource="http://iflastandards.info/ns/lrm/lrmoo/F1_Work"/>
+    <rdfs:range rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    <rdfs:label xml:lang="en">has tune type</rdfs:label>
+    <rdfs:label xml:lang="el">έχει είδος σκοπού</rdfs:label>
+    <rdfs:comment xml:lang="en">Assigns to an instrumental music work its tune type, from the EMCM instrumental tune types scheme. Kept apart from the dance genre (P2 / dance scheme) and from the sociocultural classification, since a tune type may be danced or not.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Αποδίδει σε οργανικό μουσικό έργο το είδος του σκοπού, από το σχήμα ειδών οργανικού σκοπού του EMCM. Κρατείται χωριστά από το γένος χορού και από την κοινωνικοπολιτισμική ταξινόμηση, αφού ένας σκοπός μπορεί να χορεύεται ή όχι.</rdfs:comment>
+    <owl:inverseOf rdf:resource="https://w3id.org/emcm/EMP7i_is_tune_type_of"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EMP12_has_relation_type">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
+    <rdfs:domain rdf:resource="https://w3id.org/emcm/EM28_Kinship_Relation"/>
+    <rdfs:range rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    <rdfs:label xml:lang="en">has relation type</rdfs:label>
+    <rdfs:label xml:lang="el">έχει τύπο σχέσης</rdfs:label>
+    <rdfs:comment xml:lang="en">Assigns the kind of kinship or social relation from the EMCM kinship-types scheme (aligned to AgRelOn and Wikidata kinship items).</rdfs:comment>
+    <rdfs:comment xml:lang="el">Αποδίδει τον τύπο συγγενικής ή κοινωνικής σχέσης από το σχήμα τύπων συγγένειας (ευθυγραμμισμένο με AgRelOn και Wikidata).</rdfs:comment>
+    <owl:inverseOf rdf:resource="https://w3id.org/emcm/EMP12i_is_relation_type_of"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EM1_Music_Performance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subClassOf rdf:resource="http://iflastandards.info/ns/lrm/lrmoo/F31_Performance"/>
+    <rdfs:label xml:lang="en">Music Performance</rdfs:label>
+    <rdfs:label xml:lang="el">Μουσική Επιτέλεση</rdfs:label>
+    <rdfs:comment xml:lang="en">A live performance of music – a song or an instrumental tune at a feast, a wedding, an everyday occasion, or an arranged recording or broadcast session. The performed conceptual object, where the archive chooses to identify one, is an EM3 Music Work reached through R80 performed; R80 is optional, since in oral tradition the performance is primary and the 'work' is an analytic abstraction. Performers participate through P14 carried out by, with roles stated through PC14/P14.1; instruments used are linked with P16 used specific object (the individual instrument) or P125 used object of type (the instrument type).</rdfs:comment>
+    <rdfs:comment xml:lang="el">Ζωντανή μουσική επιτέλεση – τραγούδι ή οργανικός σκοπός σε πανηγύρι, γάμο, περίσταση της καθημερινότητας ή οργανωμένη ηχογράφηση/εκπομπή. Το επιτελούμενο εννοιολογικό αντικείμενο, όπου το αρχείο επιλέγει να το ταυτοποιήσει, είναι EM3 Music Work μέσω R80 performed. Η R80 είναι προαιρετική, γιατί στην προφορική παράδοση πρωτεύον είναι η επιτέλεση. Οι δρώντες συμμετέχουν με P14 και ρόλους PC14/P14.1. Τα όργανα με P16/P125.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/vocab/genres/">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <dcterms:title xml:lang="en">Sociocultural classification</dcterms:title>
+    <dcterms:title xml:lang="el">Ταξινόμηση κοινωνικοπολιτισμική</dcterms:title>
+    <rdfs:seeAlso rdf:resource="https://data.tropos.org.gr/emcm/vocab/genres.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EM4_Music_Group">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E74_Group"/>
+    <rdfs:label xml:lang="en">Music Group</rdfs:label>
+    <rdfs:label xml:lang="el">Μουσικό Σύνολο</rdfs:label>
+    <rdfs:comment xml:lang="en">A group of musicians acting collectively (ζυγιά, κομπανία, χορωδία, ορχήστρα). The kind of ensemble is stated with P2 has type from the EMCM ensemble-types scheme; membership over time with E85 Joining / E86 Leaving or P107 has current or former member.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Ομάδα μουσικών που δρα συλλογικά (ζυγιά, κομπανία, χορωδία, ορχήστρα). Το είδος του συνόλου δηλώνεται με P2 has type. Η συμμετοχή στον χρόνο με E85/E86 ή P107.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EMP13_has_access_condition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
+    <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E1_CRM_Entity"/>
+    <rdfs:range rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    <rdfs:label xml:lang="en">has access condition</rdfs:label>
+    <rdfs:label xml:lang="el">έχει όρο πρόσβασης</rdfs:label>
+    <rdfs:comment xml:lang="en">Assigns an access level (open / registered / community-only / closed, after the ELAR/PARADISEC practice) from the EMCM access scheme to a record, text or segment.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Αποδίδει επίπεδο πρόσβασης (ανοικτό / με εγγραφή / μόνο για την κοινότητα / κλειστό) από το σχήμα πρόσβασης σε τεκμήριο, κείμενο ή τμήμα.</rdfs:comment>
+    <owl:inverseOf rdf:resource="https://w3id.org/emcm/EMP13i_is_access_condition_of"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EM19_Transcription">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E33_Linguistic_Object"/>
+    <rdfs:subClassOf rdf:resource="http://iflastandards.info/ns/lrm/lrmoo/F2_Expression"/>
+    <rdfs:label xml:lang="en">Transcription</rdfs:label>
+    <rdfs:label xml:lang="el">Απομαγνητοφωνημένο Κείμενο</rdfs:label>
+    <rdfs:comment xml:lang="en">The verbatim text of a recording (a linguistic object); TEI 'Transcriptions of Speech' is the recommended digital encoding.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Το κατά λέξη κείμενο μιας καταγραφής (γλωσσικό αντικείμενο). Προτεινόμενη ψηφιακή κωδικοποίηση το TEI κεφ. 8.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EM2_Dance_Performance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subClassOf rdf:resource="http://iflastandards.info/ns/lrm/lrmoo/F31_Performance"/>
+    <rdfs:label xml:lang="en">Dance Performance</rdfs:label>
+    <rdfs:label xml:lang="el">Χορευτική Επιτέλεση</rdfs:label>
+    <rdfs:comment xml:lang="en">A live performance of dance, usually simultaneous with an EM1 Music Performance within the same occasion. The dance type is stated with P2 has type from the EMCM dances scheme. EMCM deliberately stops at this hook: choreological description of movement belongs to external ontologies (e.g. Labanotation-based dance ontologies).</rdfs:comment>
+    <rdfs:comment xml:lang="el">Ζωντανή χορευτική επιτέλεση, συνήθως ταυτόχρονη με μια EM1 μουσική επιτέλεση στην ίδια περίσταση. Ο χορός δηλώνεται με P2 has type από το σχήμα χορών. Το EMCM σταματά συνειδητά εδώ: η κινησιολογική περιγραφή ανήκει σε εξωτερικές οντολογίες (π.χ. οντολογίες Labanotation).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EM3_Music_Work">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subClassOf rdf:resource="http://iflastandards.info/ns/lrm/lrmoo/F1_Work"/>
+    <rdfs:label xml:lang="en">Music Work</rdfs:label>
+    <rdfs:label xml:lang="el">Μουσικό Έργο</rdfs:label>
+    <rdfs:comment xml:lang="en">A musical work – a song or a tune – of the collection's repertoire. It is identified in one of two ways: (a) in the oral repertoire, as a song or tune type recognised after the fact from shared title, verses, melody and rhythm across performances (e.g. «Σήμερα μαύρος ουρανός»), with no fixed text of reference; (b) for works of known authorship (newer popular or folk-style songs by named composers and lyricists, or art-music works), as the product of an LRMoo F27 Work Creation (R16), whose authors are stated with P14 carried out by and roles from the EMCM roles scheme (composer, lyricist). Where authorship is contested, it is recorded as an E13 Attribute Assignment with its source rather than as an asserted F27. The origin of the work is classified with P2 has type from the work-types scheme. Mutual variance in the oral repertoire is expressed with EMP4 is variant of (symmetric), and members of a tune family may be grouped under a further EM3 instance with R67 has part; directed derivation (e.g. folk variants of an authored song) is expressed with P130 shows features of, qualified by P130.1 kind of similarity.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Μουσικό έργο – τραγούδι ή σκοπός – του ρεπερτορίου της συλλογής. Ταυτοποιείται με έναν από δύο τρόπους: (α) στο προφορικό ρεπερτόριο, ως τύπος τραγουδιού ή σκοπού που αναγνωρίζεται εκ των υστέρων από κοινό τίτλο, στίχους, μελωδία και ρυθμό μεταξύ επιτελέσεων, χωρίς σταθερό κείμενο αναφοράς. (β) για έργα γνωστών δημιουργών (νεότερα λαϊκά ή δημοτικότροπα τραγούδια επώνυμων συνθετών και στιχουργών, έργα λόγιας μουσικής), ως προϊόν μιας F27 Δημιουργίας Έργου του LRMoo (R16), με τους δημιουργούς μέσω P14 και ρόλων από το σχήμα ρόλων (συνθέτης, στιχουργός). Όπου η πατρότητα αμφισβητείται, καταγράφεται ως απόδοση E13 με την πηγή της και όχι ως βέβαιη F27. Η προέλευση του έργου ταξινομείται με P2 από το σχήμα ειδών μουσικού έργου. Η αμοιβαία παραλλαγή στο προφορικό ρεπερτόριο δηλώνεται με την EMP4 (συμμετρική) και η οικογένεια σκοπών ομαδοποιείται με R67. Η κατευθυνόμενη παραγωγή (π.χ. λαϊκές παραλλαγές επώνυμου τραγουδιού) δηλώνεται με P130 και P130.1 «είδος ομοιότητας».</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/vocab/dromoi/">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <dcterms:title xml:lang="en">Dromoi (Greek popular modes)</dcterms:title>
+    <dcterms:title xml:lang="el">Δρόμοι</dcterms:title>
+    <rdfs:seeAlso rdf:resource="https://data.tropos.org.gr/emcm/vocab/dromoi.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EM7_Tradition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E89_Propositional_Object"/>
+    <rdfs:label xml:lang="en">Tradition</rdfs:label>
+    <rdfs:label xml:lang="el">Παράδοση</rdfs:label>
+    <rdfs:comment xml:lang="en">An element of intangible cultural heritage as a propositional object: the body of shared norms, repertoire knowledge and performance practice of a community (e.g. the zonaradikos dance tradition of Evros). Performances follow it (EMP2); documentation is about it (P129 is about); it may be linked to national ICH inventory entries.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Στοιχείο άυλης πολιτιστικής κληρονομιάς ως προτασιακό αντικείμενο: το σύνολο κανόνων, ρεπερτορίου και πρακτικής επιτέλεσης μιας κοινότητας (π.χ. η παράδοση του ζωναράδικου στον Έβρο).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EM27_Marriage">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E5_Event"/>
+    <rdfs:label xml:lang="en">Marriage</rdfs:label>
+    <rdfs:label xml:lang="el">Γάμος</rdfs:label>
+    <rdfs:comment xml:lang="en">A wedding or the establishment of a lasting union, religious, civil or customary. Participants and their roles (spouses, κουμπάρος/best man, etc.) are stated with P11 had participant and PC14/P14.1 with concepts from the EMCM roles scheme (ritual roles); no gendered classes are used – gender, where recorded, is a property of the person.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Γάμος ή σύναψη σταθερής ένωσης, θρησκευτικός, πολιτικός ή εθιμικός. Οι συμμετέχοντες και οι ρόλοι τους (σύζυγοι, κουμπάρος κ.λπ.) δηλώνονται με P11 και PC14/P14.1 από το σχήμα ρόλων (τελετουργικοί ρόλοι). Δεν χρησιμοποιούνται έμφυλες κλάσεις – το φύλο, όπου καταγράφεται, είναι ιδιότητα του προσώπου.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EM17_Transcribing">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subClassOf rdf:resource="http://iflastandards.info/ns/lrm/lrmoo/F28_Expression_Creation"/>
+    <rdfs:label xml:lang="en">Transcribing</rdfs:label>
+    <rdfs:label xml:lang="el">Απομαγνητοφώνηση</rdfs:label>
+    <rdfs:comment xml:lang="en">The verbatim transcription of an interview or performance recording into text, creating (R17) an EM19 Transcription. The source record is linked with P16 used specific object – transcription does not 'record' an event, and the derivation chain from the record to the text is stated explicitly.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Η κατά λέξη μεταφορά μιας καταγραφής σε κείμενο, που δημιουργεί (R17) μια EM19 απομαγνητοφώνηση. Η πηγαία καταγραφή δηλώνεται με P16 – η απομαγνητοφώνηση δεν «καταγράφει» γεγονός, και η αλυσίδα παραγωγής από την καταγραφή στο κείμενο δηλώνεται ρητά.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EMP3i_is_episode_section_of">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P2i_is_type_of"/>
+    <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    <rdfs:range rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E7_Activity"/>
+    <rdfs:label xml:lang="en">is episode section of</rdfs:label>
+    <rdfs:label xml:lang="el">είναι ενότητα επεισοδίου για</rdfs:label>
+    <rdfs:comment xml:lang="en">Associates an editorial section of a broadcast episode with the performances and interviews that appear in it; inverse of EMP3 has episode section.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Συνδέει μια συντακτική ενότητα επεισοδίου με τις επιτελέσεις και συνεντεύξεις που εμφανίζονται σε αυτήν. Αντίστροφη της EMP3.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/ns/oa#Annotation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/ns/oa#"/>
+    <rdfs:label xml:lang="en">Annotation (W3C Web Annotation)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EMP6_has_metre">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
+    <rdfs:domain rdf:resource="http://iflastandards.info/ns/lrm/lrmoo/F1_Work"/>
+    <rdfs:range rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    <rdfs:label xml:lang="en">has metre</rdfs:label>
+    <rdfs:label xml:lang="el">έχει μέτρο</rdfs:label>
+    <rdfs:comment xml:lang="en">Assigns to a music work its metre or rhythmic pattern, from the EMCM rhythms-meters scheme.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Αποδίδει σε μουσικό έργο το μέτρο ή το ρυθμικό του σχήμα, από το σχήμα μέτρων του EMCM.</rdfs:comment>
+    <owl:inverseOf rdf:resource="https://w3id.org/emcm/EMP6i_is_metre_of"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EM26_Family">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subClassOf rdf:resource="http://iflastandards.info/ns/lrm/lrmoo/F39_Family"/>
+    <rdfs:label xml:lang="en">Family</rdfs:label>
+    <rdfs:label xml:lang="el">Οικογένεια</rdfs:label>
+    <rdfs:comment xml:lang="en">A family as a group of persons related by blood or affinity. Membership over time is stated with E85 Joining / E86 Leaving or P107; formation typically by an EM27 Marriage.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Οικογένεια ως ομάδα προσώπων με συγγένεια εξ αίματος ή εξ αγχιστείας. Η συμμετοχή δηλώνεται με E85/E86 ή P107. Ο σχηματισμός συνήθως με EM27 γάμο.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EM24_Musical_Instrument">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E22_Human-Made_Object"/>
+    <rdfs:label xml:lang="en">Musical Instrument</rdfs:label>
+    <rdfs:label xml:lang="el">Μουσικό Όργανο</rdfs:label>
+    <rdfs:comment xml:lang="en">An individual musical instrument as a physical, human-made object. Its type is stated with P2 has type from the Hellenic Folk Instruments thesaurus (HFI, https://w3id.org/hfi/, aligned to MIMO Hornbostel–Sachs, LCMPT and Wikidata); its use in a performance with P16 used specific object; its making by an EM25 event.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Συγκεκριμένο μουσικό όργανο ως φυσικό, ανθρωπογενές αντικείμενο. Ο τύπος του δηλώνεται με P2 από τον θησαυρό Hellenic Folk Instruments (HFI, https://w3id.org/hfi/, ευθυγραμμισμένο με MIMO Hornbostel–Sachs, LCMPT και Wikidata). Η χρήση του σε επιτέλεση με P16. Η κατασκευή του με γεγονός EM25.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EMP10_learned_from">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E21_Person"/>
+    <rdfs:range rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E21_Person"/>
+    <rdfs:label xml:lang="en">learned from</rdfs:label>
+    <rdfs:label xml:lang="el">έμαθε από</rdfs:label>
+    <rdfs:comment xml:lang="en">Person-to-person shortcut of an EM29 Education/Apprenticeship activity: the subject acquired musical knowledge from the object (transmission lineage).</rdfs:comment>
+    <rdfs:comment xml:lang="el">Συντόμευση προσώπου-προς-πρόσωπο μιας δραστηριότητας EM29: το υποκείμενο απέκτησε μουσική γνώση από το αντικείμενο (γραμμή μετάδοσης).</rdfs:comment>
+    <owl:inverseOf rdf:resource="https://w3id.org/emcm/EMP10i_taught"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EM10_Audio_Record">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subClassOf rdf:resource="http://iflastandards.info/ns/lrm/lrmoo/F2_Expression"/>
+    <rdfs:label xml:lang="en">Audio Record</rdfs:label>
+    <rdfs:label xml:lang="el">Ηχητικό Τεκμήριο</rdfs:label>
+    <rdfs:comment xml:lang="en">The recorded sound content as an expression, independent of carrier. Physical carriers are F5 Items; digital files are CRMdig D1 Digital Objects. Identified by E42 Identifiers (P1); time segments are addressed with Media Fragment URIs.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Το ηχογραφημένο περιεχόμενο ως έκφραση, ανεξάρτητο από φορέα. Οι φυσικοί φορείς είναι F5 Items. Τα ψηφιακά αρχεία CRMdig D1. Ταυτοποιείται με E42 (P1). Τα χρονικά τμήματα με Media Fragment URIs.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EM15_Interview_Plan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E29_Design_or_Procedure"/>
+    <rdfs:label xml:lang="en">Interview Plan</rdfs:label>
+    <rdfs:label xml:lang="el">Σχέδιο Συνέντευξης</rdfs:label>
+    <rdfs:comment xml:lang="en">The questionnaire and methodological plan followed by an interview (P33 used specific technique). The published methodology it implements can be referenced with P67 refers to.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Το ερωτηματολόγιο και το μεθοδολογικό σχέδιο που ακολουθεί μια συνέντευξη (P33). Η δημοσιευμένη μεθοδολογία που εφαρμόζει δηλώνεται με P67.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EMP8_has_place_of_origin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E39_Actor"/>
+    <rdfs:range rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
+    <rdfs:label xml:lang="en">has place of origin</rdfs:label>
+    <rdfs:label xml:lang="el">έχει τόπο καταγωγής</rdfs:label>
+    <rdfs:comment xml:lang="en">Associates an actor with the place regarded as their origin (καταγωγή), independently of residence (P74). A shortcut of a fully documented E13 attribute assignment, so that origin claims can be sourced to interview segments when needed.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Συνδέει δρώντα με τον τόπο καταγωγής του, ανεξάρτητα από τη διαμονή (P74). Συντόμευση πλήρως τεκμηριωμένης απόδοσης E13, ώστε η καταγωγή να μπορεί να τεκμηριώνεται σε τμήματα συνεντεύξεων.</rdfs:comment>
+    <owl:inverseOf rdf:resource="https://w3id.org/emcm/EMP8i_is_place_of_origin_of"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EMP14_is_covered_by_consent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E7_Activity"/>
+    <rdfs:range rdf:resource="https://w3id.org/emcm/EM30_Consent_Event"/>
+    <rdfs:label xml:lang="en">is covered by consent</rdfs:label>
+    <rdfs:label xml:lang="el">καλύπτεται από συναίνεση</rdfs:label>
+    <rdfs:comment xml:lang="en">Associates a recording or interviewing activity with the consent event that governs it and its products.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Συνδέει μια καταγραφή ή συνέντευξη με την πράξη συναίνεσης που τη διέπει, μαζί με τα προϊόντα της.</rdfs:comment>
+    <owl:inverseOf rdf:resource="https://w3id.org/emcm/EMP14i_consent_covers"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EM28_Kinship_Relation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E2_Temporal_Entity"/>
+    <rdfs:label xml:lang="en">Kinship Relation</rdfs:label>
+    <rdfs:label xml:lang="el">Συγγενική Σχέση</rdfs:label>
+    <rdfs:comment xml:lang="en">A reified, time-bounded kinship or social relation between two persons (parent–child, spouses, siblings, godparenthood/κουμπαριά, in-laws, master–apprentice). Participants are given with EMP11, the relation type with EMP12 from the kinship-types scheme, its duration with P4, and its evidential source (the interview segment attesting it) through an E13 attribute assignment. Simple gender-neutral shortcut properties aligned to AgRelOn may be materialised from it for browsing.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Χρονικά προσδιορισμένη, αντικειμενοποιημένη συγγενική ή κοινωνική σχέση δύο προσώπων (γονέας–τέκνο, σύζυγοι, αδέλφια, κουμπαριά, αγχιστεία, μαθητεία). Οι συμμετέχοντες δηλώνονται με EMP11, ο τύπος με EMP12 από το σχήμα τύπων συγγένειας, η διάρκεια με P4, και η πηγή (το τμήμα συνέντευξης που τη μαρτυρεί) μέσω E13. Απλές ουδέτερες συντομεύσεις κατά AgRelOn μπορούν να παράγονται από αυτήν.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/vocab/occasions/">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <dcterms:title xml:lang="en">Classification by occasion</dcterms:title>
+    <dcterms:title xml:lang="el">Ταξινόμηση κατά την περίσταση</dcterms:title>
+    <rdfs:seeAlso rdf:resource="https://data.tropos.org.gr/emcm/vocab/occasions.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EMP1_had_occasion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P9i_forms_part_of"/>
+    <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E7_Activity"/>
+    <rdfs:range rdf:resource="https://w3id.org/emcm/EM6_Occasion"/>
+    <rdfs:label xml:lang="en">had occasion</rdfs:label>
+    <rdfs:label xml:lang="el">είχε περίσταση</rdfs:label>
+    <rdfs:comment xml:lang="en">Associates a performance, interview or recording activity with the social occasion of which it formed part.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Συνδέει επιτέλεση, συνέντευξη ή καταγραφή με την κοινωνική περίσταση της οποίας αποτέλεσε μέρος.</rdfs:comment>
+    <owl:inverseOf rdf:resource="https://w3id.org/emcm/EMP1i_was_occasion_of"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EMP10i_taught">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E21_Person"/>
+    <rdfs:range rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E21_Person"/>
+    <rdfs:label xml:lang="en">taught</rdfs:label>
+    <rdfs:label xml:lang="el">δίδαξε</rdfs:label>
+    <rdfs:comment xml:lang="en">Inverse of EMP10 learned from.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Αντίστροφη της EMP10 έμαθε από.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EM25_Instrument_Making">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E12_Production"/>
+    <rdfs:label xml:lang="en">Instrument Making</rdfs:label>
+    <rdfs:label xml:lang="el">Κατασκευή Μουσικού Οργάνου</rdfs:label>
+    <rdfs:comment xml:lang="en">The making of a musical instrument: P108 has produced the EM24 object; P14/PC14 the maker in the role of instrument maker; P126 employed the materials; P33 the making procedure; P4/P7 time and place.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Η κατασκευή μουσικού οργάνου: P108 το παραγόμενο EM24. P14/PC14 ο κατασκευαστής με ρόλο οργανοποιού. P126 τα υλικά. P33 η διαδικασία. P4/P7 χρόνος και τόπος.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EM12_Music_Transcription">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subClassOf rdf:resource="http://iflastandards.info/ns/lrm/lrmoo/F28_Expression_Creation"/>
+    <rdfs:label xml:lang="en">Music Transcription</rdfs:label>
+    <rdfs:label xml:lang="el">Μουσική Μεταγραφή</rdfs:label>
+    <rdfs:comment xml:lang="en">The activity of transcribing music into notation (staff, Byzantine or other), creating (R17) an EM13 Music Score. The source may be (a) one or more recordings or other records, linked with P16 used specific object (audio, or video for fingering and gesture); (b) a live performance or dictation, linked directly with R81 recorded, as in transcription practices that precede the phonograph and continue in the field; (c) an earlier score (e.g. Byzantine notation rendered in staff notation, or the revision of an older transcription), linked with P16 to the earlier EM13. Software used for analysis or notation (spectrograms, pitch tracking, notation editors such as MuseScore) is linked with P16 to a CRMdig D14 Software. The notation system, and whether the transcription is descriptive or prescriptive, are stated with P2 has type. Transcription is distinct from music engraving, the typesetting of a score for reproduction: where engraving is documented as a separate step, it is a generic F28 Expression Creation typed 'score engraving' from the EMCM activity scheme.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Η δραστηριότητα μεταγραφής μουσικής σε σημειογραφία (πεντάγραμμο, βυζαντινή ή άλλη), που δημιουργεί (R17) μια EM13 παρτιτούρα. Πηγή μπορεί να είναι (α) μία ή περισσότερες καταγραφές, με P16 (ήχος, ή βίντεο για δακτυλοθεσία και κίνηση). (β) ζωντανή επιτέλεση ή υπαγόρευση, απευθείας με R81 recorded, όπως στις πρακτικές μεταγραφής που προηγούνται του φωνογράφου και συνεχίζονται στο πεδίο. (γ) προγενέστερη παρτιτούρα (π.χ. από βυζαντινή σημειογραφία σε πεντάγραμμο, αναθεώρηση παλαιότερης μεταγραφής), με P16 προς την προγενέστερη EM13. Το λογισμικό ανάλυσης ή σημειογραφίας (φασματογράφημα, ανίχνευση τονικού ύψους, MuseScore) δηλώνεται με P16 ως CRMdig D14. Το σύστημα σημειογραφίας, και αν η μεταγραφή είναι περιγραφική ή κανονιστική, δηλώνονται με P2. Η μεταγραφή διακρίνεται από τη στοιχειοθεσία παρτιτούρας (music engraving). Όπου η στοιχειοθεσία τεκμηριώνεται χωριστά, είναι γενική F28 με τύπο «στοιχειοθεσία παρτιτούρας» από το σχήμα τύπων δραστηριότητας.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/vocab/tonal-bases/">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <dcterms:title xml:lang="en">Tonal bases</dcterms:title>
+    <dcterms:title xml:lang="el">Τονικές βάσεις</dcterms:title>
+    <rdfs:seeAlso rdf:resource="https://data.tropos.org.gr/emcm/vocab/tonal-bases.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EMP2_follows_tradition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P15_was_influenced_by"/>
+    <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E7_Activity"/>
+    <rdfs:range rdf:resource="https://w3id.org/emcm/EM7_Tradition"/>
+    <rdfs:label xml:lang="en">follows tradition</rdfs:label>
+    <rdfs:label xml:lang="el">ακολουθεί την παράδοση</rdfs:label>
+    <rdfs:comment xml:lang="en">Associates a performance (or other activity) with the tradition whose norms and repertoire it draws on.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Συνδέει μια επιτέλεση (ή άλλη δραστηριότητα) με την παράδοση από τους κανόνες και το ρεπερτόριο της οποίας αντλεί.</rdfs:comment>
+    <owl:inverseOf rdf:resource="https://w3id.org/emcm/EMP2i_is_followed_in"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EMP2i_is_followed_in">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P15i_influenced"/>
+    <rdfs:domain rdf:resource="https://w3id.org/emcm/EM7_Tradition"/>
+    <rdfs:range rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E7_Activity"/>
+    <rdfs:label xml:lang="en">is followed in</rdfs:label>
+    <rdfs:label xml:lang="el">ακολουθείται σε</rdfs:label>
+    <rdfs:comment xml:lang="en">Inverse of EMP2 follows tradition.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Αντίστροφη της EMP2 ακολουθεί την παράδοση.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EM21_Interview_Segment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/oa#Annotation"/>
+    <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E13_Attribute_Assignment"/>
+    <rdfs:label xml:lang="en">Interview Segment</rdfs:label>
+    <rdfs:label xml:lang="el">Θεματική Ενότητα Συνέντευξης</rdfs:label>
+    <rdfs:comment xml:lang="en">A researcher-defined thematic segment of an interview, expressed as a Web Annotation: its target is the interview record and/or text (with a Media Fragment temporal selector for the audio/video and a text selector for the transcription), its body is one or more concepts from the EMCM themes scheme, its creator is the researcher who made the theme attribution, and its motivation is classifying. This makes segments addressable, time-anchored and attributable. EM21 is also an E13 Attribute Assignment, symmetrically with EM23: the thematic characterisation is the researcher's interpretation. The two readings correspond as follows: oa:hasTarget ≈ P140 assigned attribute to, oa:hasBody ≈ P141 assigned, dcterms:creator ≈ P14 carried out by, dcterms:created ≈ P4 has time-span; the method of attribution is stated with P33 used specific technique, and the mode of attribution (explicit, where the informant names the theme, or inferred by the researcher) with P2 has type from the attribution-modes scheme. Several non-contiguous passages sharing one theme may be gathered in a single annotation with several targets (a segment group); dynamic thematic corpora are obtained by querying segments by theme, and frozen ones are documented as EM22 Thematic Corpus.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Θεματική ενότητα συνέντευξης οριζόμενη από τον ερευνητή, εκφρασμένη ως Web Annotation: στόχος της η καταγραφή ή/και το κείμενο (με χρονικό selector Media Fragment και κειμενικό selector), σώμα της μία ή περισσότερες έννοιες του σχήματος θεματικών, δημιουργός ο ερευνητής που έκανε την απόδοση θεματικής. Έτσι τα τμήματα γίνονται προσπελάσιμα, χρονικά αγκυρωμένα και αποδιδόμενα. Η EM21 είναι επίσης E13 Απόδοση Ιδιοτήτων, συμμετρικά με την EM23: ο θεματικός χαρακτηρισμός είναι ερμηνεία του ερευνητή. Αντιστοιχίες: oa:hasTarget ≈ P140, oa:hasBody ≈ P141, dcterms:creator ≈ P14, dcterms:created ≈ P4. Η μέθοδος απόδοσης δηλώνεται με P33 και ο τρόπος απόδοσης (ρητή, όταν ο πληροφορητής ονομάζει το θέμα, ή συναγόμενη από τον ερευνητή) με P2 από το σχήμα τρόπων απόδοσης. Περισσότερα μη συνεχόμενα αποσπάσματα με κοινή θεματική μπορούν να συγκεντρωθούν σε μία επισημείωση με πολλούς στόχους (ομάδα τμημάτων). Τα δυναμικά θεματικά σώματα κειμένου προκύπτουν με αναζήτηση κατά θεματική, και τα παγιωμένα τεκμηριώνονται ως EM22.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/vocab/rhythms-meters/">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <dcterms:title xml:lang="en">Meters</dcterms:title>
+    <dcterms:title xml:lang="el">Μέτρα</dcterms:title>
+    <rdfs:seeAlso rdf:resource="https://data.tropos.org.gr/emcm/vocab/rhythms-meters.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EM11_Video_Record">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subClassOf rdf:resource="http://iflastandards.info/ns/lrm/lrmoo/F2_Expression"/>
+    <rdfs:label xml:lang="en">Video Record</rdfs:label>
+    <rdfs:label xml:lang="el">Οπτικοακουστικό Τεκμήριο</rdfs:label>
+    <rdfs:comment xml:lang="en">The recorded audiovisual content as an expression, independent of carrier.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Το καταγεγραμμένο οπτικοακουστικό περιεχόμενο ως έκφραση, ανεξάρτητο από φορέα.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EMP7i_is_tune_type_of">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P2i_is_type_of"/>
+    <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    <rdfs:range rdf:resource="http://iflastandards.info/ns/lrm/lrmoo/F1_Work"/>
+    <rdfs:label xml:lang="en">is tune type of</rdfs:label>
+    <rdfs:label xml:lang="el">είναι είδος σκοπού του</rdfs:label>
+    <rdfs:comment xml:lang="en">Associates an instrumental tune type with the instrumental music works of that type; inverse of EMP7 has tune type.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Συνδέει ένα είδος οργανικού σκοπού με τα οργανικά έργα αυτού του είδους. Αντίστροφη της EMP7.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EM18_Editing">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subClassOf rdf:resource="http://iflastandards.info/ns/lrm/lrmoo/F28_Expression_Creation"/>
+    <rdfs:label xml:lang="en">Editing</rdfs:label>
+    <rdfs:label xml:lang="el">Επιμέλεια Κειμένου</rdfs:label>
+    <rdfs:comment xml:lang="en">The researcher's interpretative editing of a transcription, creating (R17) an EM20 Final Text; the transcription used is linked with P16.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Η ερμηνευτική επεξεργασία της απομαγνητοφώνησης από τον ερευνητή, που δημιουργεί (R17) ένα EM20 τελικό κείμενο. Η απομαγνητοφώνηση δηλώνεται με P16.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EMP3_has_episode_section">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
+    <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E7_Activity"/>
+    <rdfs:range rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    <rdfs:label xml:lang="en">has episode section</rdfs:label>
+    <rdfs:label xml:lang="el">ανήκει σε ενότητα επεισοδίου</rdfs:label>
+    <rdfs:comment xml:lang="en">Assigns to a performance or interview the editorial section of the broadcast episode in which it appears, from a small controlled list. A sub-property of P2 has type kept separate so that the editorial structure of a documentary series can be searched independently of the performance's own type.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Αποδίδει σε επιτέλεση ή συνέντευξη τη συντακτική ενότητα του επεισοδίου στην οποία εμφανίζεται, από μικρό ελεγχόμενο κατάλογο. Υπο-ιδιότητα της P2 που κρατείται χωριστή ώστε η συντακτική δομή μιας σειράς ντοκιμαντέρ να αναζητείται ανεξάρτητα από τον τύπο της ίδιας της επιτέλεσης.</rdfs:comment>
+    <owl:inverseOf rdf:resource="https://w3id.org/emcm/EMP3i_is_episode_section_of"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EMP11_has_relation_participant">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:domain rdf:resource="https://w3id.org/emcm/EM28_Kinship_Relation"/>
+    <rdfs:range rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E21_Person"/>
+    <rdfs:label xml:lang="en">has relation participant</rdfs:label>
+    <rdfs:label xml:lang="el">έχει συμμετέχοντα στη σχέση</rdfs:label>
+    <rdfs:comment xml:lang="en">Associates a kinship relation with one of the two related persons. Where the relation type is asymmetric (e.g. parent-of), the ordered reading is given by EMP12 concepts defined as directed types (e.g. 'parent of / child of').</rdfs:comment>
+    <rdfs:comment xml:lang="el">Συνδέει μια συγγενική σχέση με ένα από τα δύο πρόσωπα. Όπου ο τύπος είναι ασύμμετρος (π.χ. γονέας), η φορά δηλώνεται από τις έννοιες του EMP12.</rdfs:comment>
+    <owl:inverseOf rdf:resource="https://w3id.org/emcm/EMP11i_participates_in_relation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <dcterms:title xml:lang="en">EMCM – EthnoMusic Conceptual Model</dcterms:title>
+    <dcterms:title xml:lang="el">EMCM – Εννοιολογικό Μοντέλο Εθνομουσικολογίας</dcterms:title>
+    <dcterms:description xml:lang="en">An ontology for ethnomusicological collections: music and dance performances documented in fieldwork or broadcast archives, their recordings and transcriptions, ethnographic interviews and their thematic segmentation, musical instruments and their making, biographical and kinship information about musicians and informants, analytical observations, and rights/consent. It extends CIDOC CRM 7.1.3 and LRMoo 1.1.1.</dcterms:description>
+    <dcterms:description xml:lang="el">Οντολογία για εθνομουσικολογικές συλλογές: μουσικές και χορευτικές επιτελέσεις που τεκμηριώνονται σε έρευνα πεδίου ή σε ραδιοτηλεοπτικά αρχεία, οι καταγραφές και οι μεταγραφές τους, εθνογραφικές συνεντεύξεις και η θεματική τους κατάτμηση, μουσικά όργανα και η κατασκευή τους, βιογραφικά στοιχεία και σχέσεις συγγένειας μουσικών και πληροφορητών, αναλυτικές παρατηρήσεις, δικαιώματα και συναίνεση. Επεκτείνει το CIDOC CRM 7.1.3 και το LRMoo 1.1.1.</dcterms:description>
+    <dcterms:creator rdf:resource="https://orcid.org/0000-0002-0854-9191"/>
+    <dcterms:bibliographicCitation>Valiantzas, I. (2026). EMCM – EthnoMusic Conceptual Model (version 1.0.0-beta.4). https://w3id.org/emcm/</dcterms:bibliographicCitation>
+    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-11</dcterms:modified>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <vann:preferredNamespacePrefix>emcm</vann:preferredNamespacePrefix>
+    <vann:preferredNamespaceUri>https://w3id.org/emcm/</vann:preferredNamespaceUri>
+    <owl:versionIRI rdf:resource="https://w3id.org/emcm/1.0.0-beta.4/"/>
+    <owl:versionInfo>1.0.0-beta.4 (2026-12-11). Full organology and archival modules are planned.</owl:versionInfo>
+    <owl:imports rdf:resource="https://cidoc-crm.org/rdfs/7.1.3/CIDOC_CRM_v7.1.3.rdfs"/>
+    <owl:imports rdf:resource="https://cidoc-crm.org/rdfs/7.1.3/CIDOC_CRM_v7.1.3_PC.rdfs"/>
+    <owl:imports rdf:resource="https://cidoc-crm.org/extensions/lrmoo/rdfs/1.1.1/LRMoo_v1.1.1.rdf"/>
+    <rdfs:seeAlso rdf:resource="https://data.tropos.org.gr/emcm/"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EM22_Thematic_Corpus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E73_Information_Object"/>
+    <rdfs:label xml:lang="en">Thematic Corpus</rdfs:label>
+    <rdfs:label xml:lang="el">Θεματικό Σώμα Κειμένου</rdfs:label>
+    <rdfs:comment xml:lang="en">A curated, citable body of interview text compiled from the segments (EM21) that carry a given theme or set of themes, after the thematic-corpus method of P. Kavouras. Since a passage may carry several themes, or lie within a wider segment of another theme, the same text may belong to several corpora. Dynamic corpora need no instance: they are obtained by querying the segments by theme, including narrower concepts. An EM22 is created when a corpus must be frozen and cited (e.g. the corpus analysed in a publication): its passages are linked with P106 is composed of, its themes with P129 is about, and its compilation is an E65 Creation (P94i was created by) carrying the compiler (P14), the date (P4) and the selection criteria (P33).</rdfs:comment>
+    <rdfs:comment xml:lang="el">Επιμελημένο σώμα κειμένου συνεντεύξεων, που συγκροτείται από τα τμήματα (EM21) με μια θεματική ή ένα σύνολο θεματικών, κατά τη μέθοδο των θεματικών σωμάτων κειμένου του Π. Κάβουρα. Επειδή ένα απόσπασμα μπορεί να φέρει περισσότερες θεματικές ή να ανήκει σε ευρύτερο τμήμα άλλης θεματικής, το ίδιο κείμενο μπορεί να ανήκει σε περισσότερα σώματα. Τα δυναμικά σώματα δεν χρειάζονται στιγμιότυπο: προκύπτουν με αναζήτηση των τμημάτων κατά θεματική, μαζί με τις στενότερες έννοιες. Στιγμιότυπο EM22 δημιουργείται όταν ένα σώμα πρέπει να παγιωθεί και να παρατεθεί (π.χ. το σώμα που αναλύεται σε δημοσίευση): τα αποσπάσματα συνδέονται με P106, οι θεματικές με P129, και η συγκρότηση είναι E65 Creation (P94i) με επιμελητή (P14), χρόνο (P4) και κριτήρια επιλογής (P33).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/vocab/episode-sections/">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <dcterms:title xml:lang="en">Episode sections</dcterms:title>
+    <dcterms:title xml:lang="el">Ενότητες επεισοδίου</dcterms:title>
+    <rdfs:seeAlso rdf:resource="https://data.tropos.org.gr/emcm/vocab/episode-sections.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EMP11i_participates_in_relation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E21_Person"/>
+    <rdfs:range rdf:resource="https://w3id.org/emcm/EM28_Kinship_Relation"/>
+    <rdfs:label xml:lang="en">participates in relation</rdfs:label>
+    <rdfs:label xml:lang="el">συμμετέχει στη σχέση</rdfs:label>
+    <rdfs:comment xml:lang="en">Associates a person with a kinship or social relation in which he or she is one of the two related parties; inverse of EMP11 has relation participant.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Συνδέει ένα πρόσωπο με συγγενική ή κοινωνική σχέση στην οποία είναι ένα από τα δύο μέρη. Αντίστροφη της EMP11.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EMP9i_is_instrument_type_played_by">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    <rdfs:range rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E39_Actor"/>
+    <rdfs:label xml:lang="en">is medium of performance used by</rdfs:label>
+    <rdfs:label xml:lang="el">είναι μέσο επιτέλεσης που χρησιμοποιεί</rdfs:label>
+    <rdfs:comment xml:lang="en">Inverse of EMP9 plays medium of performance.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Αντίστροφη της EMP9 παίζει / χρησιμοποιεί μέσο επιτέλεσης.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EM13_Music_Score">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subClassOf rdf:resource="http://iflastandards.info/ns/lrm/lrmoo/F2_Expression"/>
+    <rdfs:label xml:lang="en">Music Score</rdfs:label>
+    <rdfs:label xml:lang="el">Παρτιτούρα</rdfs:label>
+    <rdfs:comment xml:lang="en">The notated content resulting from an EM12 event; digital encodings (e.g. MEI) are its digital representations.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Το σημειογραφημένο περιεχόμενο που προκύπτει από ένα γεγονός EM12. Οι ψηφιακές κωδικοποιήσεις (π.χ. MEI) είναι ψηφιακές μορφές του.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EM6_Occasion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E7_Activity"/>
+    <rdfs:label xml:lang="en">Occasion</rdfs:label>
+    <rdfs:label xml:lang="el">Περίσταση</rdfs:label>
+    <rdfs:comment xml:lang="en">A social event that occasions music-making: a feast (πανηγύρι), a wedding, a calendar custom, a working occasion, a broadcast production. Performances documented in the collection form parts of the occasion. The kind of occasion is given by P2 has type with a concept from the EMCM occasions scheme.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Κοινωνικό γεγονός που αποτελεί την περίσταση της μουσικής πράξης: πανηγύρι, γάμος, εθιμικό δρώμενο του κύκλου του χρόνου, περίσταση εργασίας, τηλεοπτική παραγωγή. Οι επιτελέσεις αποτελούν μέρη της περίστασης. Το είδος της δηλώνεται με P2 has type από το σχήμα περιστάσεων.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EMP5_has_mode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
+    <rdfs:domain rdf:resource="http://iflastandards.info/ns/lrm/lrmoo/F1_Work"/>
+    <rdfs:range rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    <rdfs:label xml:lang="en">has mode</rdfs:label>
+    <rdfs:label xml:lang="el">έχει τρόπο</rdfs:label>
+    <rdfs:comment xml:lang="en">Assigns to a music work the mode, dromos, echos or makam it follows, from the EMCM modes scheme (the central modal scheme) or from the parallel dromoi, echoi and makam schemes. It is expressed as a type shortcut so that modal analysis can draw on a controlled vocabulary.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Αποδίδει σε μουσικό έργο τον τρόπο, τον δρόμο, τον ήχο ή το μακάμ που ακολουθεί, από το σχήμα τρόπων του EMCM (κεντρικό τροπικό σχήμα) ή από τα παράλληλα σχήματα δρόμων, ήχων και μακάμ. Αποδίδεται ως συντόμευση τύπου ώστε η τροπική ανάλυση να αντλεί από ελεγχόμενο λεξιλόγιο.</rdfs:comment>
+    <owl:inverseOf rdf:resource="https://w3id.org/emcm/EMP5i_is_mode_of"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/vocab/access/">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <dcterms:title xml:lang="en">Access conditions</dcterms:title>
+    <dcterms:title xml:lang="el">Όροι πρόσβασης</dcterms:title>
+    <rdfs:seeAlso rdf:resource="https://data.tropos.org.gr/emcm/vocab/access.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/hfi/">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <dcterms:title xml:lang="en">Hellenic Folk Instruments (HFI)</dcterms:title>
+    <dcterms:title xml:lang="el">Ελληνικά λαϊκά μουσικά όργανα (HFI)</dcterms:title>
+    <dcterms:description xml:lang="en">The thesaurus of instrument types used with P2 (EM24), P125 (performances) and EMP9; published separately with its own namespace.</dcterms:description>
+    <rdfs:seeAlso rdf:resource="https://data.tropos.org.gr/hfi/"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/vocab/themes/">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <dcterms:title xml:lang="en">Interview themes</dcterms:title>
+    <dcterms:title xml:lang="el">Θεματικές συνεντεύξεων</dcterms:title>
+    <rdfs:seeAlso rdf:resource="https://data.tropos.org.gr/emcm/vocab/themes.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EM14_Interviewing">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E7_Activity"/>
+    <rdfs:label xml:lang="en">Interviewing</rdfs:label>
+    <rdfs:label xml:lang="el">Διεξαγωγή Συνέντευξης</rdfs:label>
+    <rdfs:comment xml:lang="en">The conduct of an ethnographic, biographical interview, typed 'ethnographic interview' by P2 has type. Following the dialogical understanding of ethnography, the researcher, who conducts the interview, and the informant both carry out the activity (P14 carried out by), with their roles stated through PC14/P14.1 from the EMCM roles scheme (researcher, informant). No separate interviewer role is defined: in ethnographic fieldwork the interview is conducted by the researcher. Instances MAY additionally be declared instances of F31 Performance when the cataloguer treats the interview as a verbal performance; songs, tunes or narrations performed within the interview are in any case separate F31 sub-activities (P9 consists of). The interview questionnaire is an EM15 Interview Plan used through P33 used specific technique; the resulting information object is an EM16 Interview.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Η διεξαγωγή εθνογραφικής, βιογραφικής συνέντευξης, με τύπο «εθνογραφική συνέντευξη» μέσω P2. Κατά τη διαλογική αντίληψη της εθνογραφίας, ερευνητής και πληροφορητής επιτελούν από κοινού τη δραστηριότητα (P14), με ρόλους μέσω PC14/P14.1 από το σχήμα ρόλων (ερευνητής, πληροφορητής). Δεν ορίζεται χωριστός ρόλος για τη διεξαγωγή της συνέντευξης: τη διεξάγει ο ερευνητής. Τα στιγμιότυπα ΜΠΟΡΟΥΝ επιπλέον να δηλωθούν ως F31 Performance όταν ο τεκμηριωτής αντιμετωπίζει τη συνέντευξη ως λεκτική επιτέλεση. Ό,τι τραγουδιέται ή αφηγείται μέσα της είναι πάντως χωριστές υπο-δραστηριότητες F31 (P9). Το ερωτηματολόγιο είναι EM15 (P33). Το παραγόμενο πληροφοριακό αντικείμενο EM16.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/vocab/ensemble-types/">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <dcterms:title xml:lang="en">Music ensemble types</dcterms:title>
+    <dcterms:title xml:lang="el">Τύποι μουσικών συνόλων</dcterms:title>
+    <rdfs:seeAlso rdf:resource="https://data.tropos.org.gr/emcm/vocab/ensemble-types.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EM23_Musical_Observation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E13_Attribute_Assignment"/>
+    <rdfs:label xml:lang="en">Musical Observation</rdfs:label>
+    <rdfs:label xml:lang="el">Μουσικολογική Παρατήρηση</rdfs:label>
+    <rdfs:comment xml:lang="en">The researcher's documented assignment of a musical characteristic to a performance or to a time segment of a record: mode/dromos, tonal base, metre, rhythm, tempo, dance type. The subject is given by P140 assigned attribute to, the kind of characteristic by P177 assigned property of type, and the value by P141 assigned (a SKOS concept or an E54 Dimension, e.g. tempo with P90 has value and P91 has unit 'BPM'). Being an E13, every observation carries its author (P14), date (P4) and method (P33), and rival observations can coexist. The kind of characteristic (P177) is taken from the EMCM characteristic-types scheme. Tonal base and tempo are characteristics of the performance and are never assigned to the work. Alignment note: users of CRMsci may equivalently specialise this as S4 Observation without any change to the data pattern.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Η τεκμηριωμένη απόδοση μουσικού χαρακτηριστικού από τον ερευνητή σε επιτέλεση ή σε χρονικό τμήμα καταγραφής: δρόμος/τρόπος, τονική βάση, μέτρο, ρυθμός, ρυθμική αγωγή, χορός. Το υποκείμενο δηλώνεται με P140, το είδος χαρακτηριστικού με P177 και η τιμή με P141 (έννοια SKOS ή E54 Dimension, π.χ. τέμπο με P90/P91 «BPM»). Ως E13 φέρει δημιουργό (P14), χρόνο (P4) και μέθοδο (P33), και αντίπαλες παρατηρήσεις συνυπάρχουν. Το είδος χαρακτηριστικού (P177) λαμβάνεται από το σχήμα ειδών χαρακτηριστικού. Η τονική βάση και το τέμπο είναι χαρακτηριστικά της επιτέλεσης και δεν αποδίδονται ποτέ στο έργο.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/vocab/activity/">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <dcterms:title xml:lang="en">Activity types</dcterms:title>
+    <dcterms:title xml:lang="el">Τύποι δραστηριότητας</dcterms:title>
+    <rdfs:seeAlso rdf:resource="https://data.tropos.org.gr/emcm/vocab/activity.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/vocab/kinship-types/">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <dcterms:title xml:lang="en">Kinship and social relation types</dcterms:title>
+    <dcterms:title xml:lang="el">Τύποι συγγενικών και κοινωνικών σχέσεων</dcterms:title>
+    <rdfs:seeAlso rdf:resource="https://data.tropos.org.gr/emcm/vocab/kinship-types.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/vocab/work-types/">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <dcterms:title xml:lang="en">Music work type</dcterms:title>
+    <dcterms:title xml:lang="el">Είδος μουσικού έργου</dcterms:title>
+    <rdfs:seeAlso rdf:resource="https://data.tropos.org.gr/emcm/vocab/work-types.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EM5_Fieldwork">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E7_Activity"/>
+    <rdfs:label xml:lang="en">Fieldwork</rdfs:label>
+    <rdfs:label xml:lang="el">Έρευνα Πεδίου</rdfs:label>
+    <rdfs:comment xml:lang="en">An organised undertaking of ethnomusicological fieldwork (a research programme mission, a season of recordings, the production of a documentary series episode) within which performances are attended and interviews are conducted. Individual recording sessions and interviews form parts of it (P9 consists of).</rdfs:comment>
+    <rdfs:comment xml:lang="el">Οργανωμένη εθνομουσικολογική έρευνα πεδίου (αποστολή ερευνητικού προγράμματος, περίοδος καταγραφών, παραγωγή επεισοδίου ντοκιμαντέρ), μέσα στην οποία πραγματοποιούνται επιτελέσεις και συνεντεύξεις (P9 consists of).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/vocab/modes/">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <dcterms:title xml:lang="en">Modes and melodic analysis</dcterms:title>
+    <dcterms:title xml:lang="el">Τρόποι και μελωδική ανάλυση</dcterms:title>
+    <rdfs:seeAlso rdf:resource="https://data.tropos.org.gr/emcm/vocab/modes.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/vocab/characteristic-types/">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <dcterms:title xml:lang="en">Characteristic types</dcterms:title>
+    <dcterms:title xml:lang="el">Είδη χαρακτηριστικού</dcterms:title>
+    <rdfs:seeAlso rdf:resource="https://data.tropos.org.gr/emcm/vocab/characteristic-types.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/vocab/dances/">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <dcterms:title xml:lang="en">Dance genre</dcterms:title>
+    <dcterms:title xml:lang="el">Γένος χορού</dcterms:title>
+    <rdfs:seeAlso rdf:resource="https://data.tropos.org.gr/emcm/vocab/dances.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/vocab/consent/">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <dcterms:title xml:lang="en">Consent types</dcterms:title>
+    <dcterms:title xml:lang="el">Τύποι συναίνεσης</dcterms:title>
+    <rdfs:seeAlso rdf:resource="https://data.tropos.org.gr/emcm/vocab/consent.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EMP13i_is_access_condition_of">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P2i_is_type_of"/>
+    <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    <rdfs:range rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E1_CRM_Entity"/>
+    <rdfs:label xml:lang="en">is access condition of</rdfs:label>
+    <rdfs:label xml:lang="el">είναι όρος πρόσβασης του</rdfs:label>
+    <rdfs:comment xml:lang="en">Associates an access level of the EMCM access scheme with the records, texts or segments to which it applies; inverse of EMP13 has access condition.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Συνδέει ένα επίπεδο πρόσβασης του σχήματος πρόσβασης με τα τεκμήρια, κείμενα ή τμήματα στα οποία εφαρμόζεται. Αντίστροφη της EMP13.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/vocab/voice/">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <dcterms:title xml:lang="en">Vocal media of performance</dcterms:title>
+    <dcterms:title xml:lang="el">Φωνητικά μέσα επιτέλεσης</dcterms:title>
+    <rdfs:seeAlso rdf:resource="https://data.tropos.org.gr/emcm/vocab/voice.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EMP1i_was_occasion_of">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P9_consists_of"/>
+    <rdfs:domain rdf:resource="https://w3id.org/emcm/EM6_Occasion"/>
+    <rdfs:range rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E7_Activity"/>
+    <rdfs:label xml:lang="en">was occasion of</rdfs:label>
+    <rdfs:label xml:lang="el">ήταν περίσταση για</rdfs:label>
+    <rdfs:comment xml:lang="en">Inverse of EMP1 had occasion.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Αντίστροφη της EMP1 είχε περίσταση.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/vocab/attribution-modes/">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <dcterms:title xml:lang="en">Modes of attribution</dcterms:title>
+    <dcterms:title xml:lang="el">Τρόποι απόδοσης</dcterms:title>
+    <rdfs:seeAlso rdf:resource="https://data.tropos.org.gr/emcm/vocab/attribution-modes.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/vocab/makam/">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <dcterms:title xml:lang="en">Arab-Turkish makamlar</dcterms:title>
+    <dcterms:title xml:lang="el">Αραβοτουρκικά μακάμ</dcterms:title>
+    <rdfs:seeAlso rdf:resource="https://data.tropos.org.gr/emcm/vocab/makam.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/EM20_Final_Text">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/emcm/"/>
+    <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E33_Linguistic_Object"/>
+    <rdfs:subClassOf rdf:resource="http://iflastandards.info/ns/lrm/lrmoo/F2_Expression"/>
+    <rdfs:label xml:lang="en">Final Text</rdfs:label>
+    <rdfs:label xml:lang="el">Τελικό Κείμενο</rdfs:label>
+    <rdfs:comment xml:lang="en">The edited, publishable text of an interview, derived from the transcription by an EM18 Editing event.</rdfs:comment>
+    <rdfs:comment xml:lang="el">Το επιμελημένο, δημοσιεύσιμο κείμενο μιας συνέντευξης, παράγωγο της απομαγνητοφώνησης μέσω EM18.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/emcm/vocab/tune-types/">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <dcterms:title xml:lang="en">Instrumental tune type</dcterms:title>
+    <dcterms:title xml:lang="el">Είδος οργανικού σκοπού</dcterms:title>
+    <rdfs:seeAlso rdf:resource="https://data.tropos.org.gr/emcm/vocab/tune-types.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#ConceptScheme">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2004/02/skos/core#"/>
+    <rdfs:label xml:lang="en">Concept Scheme (SKOS)</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

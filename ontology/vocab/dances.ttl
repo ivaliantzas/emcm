@@ -1,0 +1,324 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/emcm/vocab/dances/arapikos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Αράπικος"@el,
+        "Arapikos"@en .
+
+<https://w3id.org/emcm/vocab/dances/astikos-choros-rodou> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Αστικός χορός Ρόδου"@el,
+        "Urban dance of Rhodes"@en .
+
+<https://w3id.org/emcm/vocab/dances/balos-minore> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/dances/balos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Μπάλος μινόρε"@el,
+        "Balos minore"@en .
+
+<https://w3id.org/emcm/vocab/dances/diplos-choros> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Διπλός χορός"@el,
+        "Diplos choros"@en .
+
+<https://w3id.org/emcm/vocab/dances/kangeli> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Καγκέλι"@el,
+        "Kangeli"@en .
+
+<https://w3id.org/emcm/vocab/dances/sousta> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Σούστα"@el,
+        "Sousta"@en .
+
+<https://w3id.org/emcm/vocab/dances/tsamiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Τσάμικο"@el,
+        "Tsamiko"@en .
+
+<https://w3id.org/emcm/vocab/dances/tsigganiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Τσιγγάνικο"@el,
+        "Tsigganiko"@en .
+
+<https://w3id.org/emcm/vocab/dances/baintouska> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Μπαϊντούσκα"@el,
+        "Baidouska"@en ;
+    skos:related <https://w3id.org/emcm/vocab/tune-types/baintouska> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dances/> .
+
+<https://w3id.org/emcm/vocab/dances/balos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Μπάλος"@el,
+        "Balos"@en ;
+    skos:scopeNote "Νησιώτικος ζευγαρωτός χορός, συνήθως σε συνέχεια του συρτού."@el .
+
+<https://w3id.org/emcm/vocab/dances/chasapikos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Χασάπικος"@el,
+        "Hasapikos"@en ;
+    skos:related <https://w3id.org/emcm/vocab/tune-types/chasapikos> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dances/> .
+
+<https://w3id.org/emcm/vocab/dances/dachtiri> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Ντάχτιρι"@el,
+        "Dachtiri"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dances/> .
+
+<https://w3id.org/emcm/vocab/dances/eleno-moma> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Ελένο μόμα"@el,
+        "Eleno moma"@en ;
+    skos:related <https://w3id.org/emcm/vocab/tune-types/eleno-moma> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dances/> .
+
+<https://w3id.org/emcm/vocab/dances/evropaikos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Ευρωπαϊκός"@el,
+        "European-style dance"@en ;
+    skos:related <https://w3id.org/emcm/vocab/tune-types/evropaikos> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dances/> .
+
+<https://w3id.org/emcm/vocab/dances/gkainta> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Γκάιντα"@el,
+        "Gaida"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dances/> .
+
+<https://w3id.org/emcm/vocab/dances/karsilamas> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Καρσιλαμάς"@el,
+        "Karsilamas"@en ;
+    skos:related <https://w3id.org/emcm/vocab/tune-types/karsilamas> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dances/> .
+
+<https://w3id.org/emcm/vocab/dances/ketsekia> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Κετσέκια"@el,
+        "Ketsekia"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dances/> .
+
+<https://w3id.org/emcm/vocab/dances/koukitsa> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Κουκίτσα"@el,
+        "Koukitsa"@en ;
+    skos:related <https://w3id.org/emcm/vocab/tune-types/koukitsa> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dances/> .
+
+<https://w3id.org/emcm/vocab/dances/krai-monastir> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Κράι Μοναστήρ"@el,
+        "Krai Monastir"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dances/> .
+
+<https://w3id.org/emcm/vocab/dances/lazaritsa> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Λαζαρίτσα"@el,
+        "Lazaritsa"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dances/> .
+
+<https://w3id.org/emcm/vocab/dances/marantoi> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Μαραντόι"@el,
+        "Marantoi"@en ;
+    skos:related <https://w3id.org/emcm/vocab/tune-types/marantoi> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dances/> .
+
+<https://w3id.org/emcm/vocab/dances/nastritzin> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Ναστρίτζιν"@el,
+        "Nastritzin"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dances/> .
+
+<https://w3id.org/emcm/vocab/dances/nimpeti> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Νιμπέτι"@el,
+        "Nibeti"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dances/> .
+
+<https://w3id.org/emcm/vocab/dances/ormanli> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Ορμανλί"@el,
+        "Ormanli"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dances/> .
+
+<https://w3id.org/emcm/vocab/dances/podaraki> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Ποδαράκι"@el,
+        "Podaraki"@en ;
+    skos:related <https://w3id.org/emcm/vocab/tune-types/podaraki> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dances/> .
+
+<https://w3id.org/emcm/vocab/dances/sfarlis> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Σφαρλής"@el,
+        "Sfarlis"@en ;
+    skos:related <https://w3id.org/emcm/vocab/tune-types/sfarlis> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dances/> .
+
+<https://w3id.org/emcm/vocab/dances/sta-tria> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Στα τρία"@el,
+        "Sta tria"@en ;
+    skos:related <https://w3id.org/emcm/vocab/tune-types/sta-tria> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dances/> .
+
+<https://w3id.org/emcm/vocab/dances/streis> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Στρεις"@el,
+        "Streis"@en ;
+    skos:related <https://w3id.org/emcm/vocab/tune-types/streis> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dances/> .
+
+<https://w3id.org/emcm/vocab/dances/sygkathistos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Συγκαθιστός"@el,
+        "Sygkathistos"@en ;
+    skos:related <https://w3id.org/emcm/vocab/tune-types/sygkathistos> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dances/> .
+
+<https://w3id.org/emcm/vocab/dances/syrtos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Συρτός"@el,
+        "Syrtos"@en ;
+    skos:related <https://w3id.org/emcm/vocab/tune-types/syrtos> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dances/> .
+
+<https://w3id.org/emcm/vocab/dances/syrtos-sygkathistos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Συρτός συγκαθιστός"@el,
+        "Syrtos sygkathistos"@en ;
+    skos:related <https://w3id.org/emcm/vocab/tune-types/syrtos-sygkathistos> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dances/> .
+
+<https://w3id.org/emcm/vocab/dances/tik> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Τικ"@el,
+        "Tik"@en ;
+    skos:related <https://w3id.org/emcm/vocab/tune-types/tik> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dances/> .
+
+<https://w3id.org/emcm/vocab/dances/trite-pota> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Τρίτε πότα"@el,
+        "Trite pota"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dances/> .
+
+<https://w3id.org/emcm/vocab/dances/trourou> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Τροΰρου"@el,
+        "Trourou"@en ;
+    skos:related <https://w3id.org/emcm/vocab/tune-types/trourou> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dances/> .
+
+<https://w3id.org/emcm/vocab/dances/tsifteteli> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Τσιφτετέλι"@el,
+        "Tsifteteli"@en ;
+    skos:related <https://w3id.org/emcm/vocab/tune-types/tsifteteli> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dances/> .
+
+<https://w3id.org/emcm/vocab/dances/tsourapia> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Τσουράπια"@el,
+        "Tsourapia"@en ;
+    skos:related <https://w3id.org/emcm/vocab/tune-types/tsourapia> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dances/> .
+
+<https://w3id.org/emcm/vocab/dances/vals> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Βαλς"@el,
+        "Waltz"@en ;
+    skos:related <https://w3id.org/emcm/vocab/tune-types/vals> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dances/> .
+
+<https://w3id.org/emcm/vocab/dances/zonaradikos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dances/> ;
+    skos:prefLabel "Ζωναράδικος"@el,
+        "Zonaradikos"@en ;
+    skos:related <https://w3id.org/emcm/vocab/tune-types/zonaradikos> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dances/> .
+
+<https://w3id.org/emcm/vocab/dances/> a skos:ConceptScheme ;
+    dcterms:description "Γένη χορού του ρεπερτορίου, για χρήση με crm:P2_has_type σε emcm:EM2_Dance_Performance."@el,
+        "Dance genres of the repertoire, for use with P2 has type on EM2 Dance Performance."@en ;
+    dcterms:issued "2026-09-01"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-08"^^xsd:date ;
+    dcterms:title "Γένος χορού"@el,
+        "Dance genre"@en ;
+    owl:versionInfo "1.1.0-draft (2026-12-08)" ;
+    skos:hasTopConcept <https://w3id.org/emcm/vocab/dances/baintouska>,
+        <https://w3id.org/emcm/vocab/dances/chasapikos>,
+        <https://w3id.org/emcm/vocab/dances/dachtiri>,
+        <https://w3id.org/emcm/vocab/dances/eleno-moma>,
+        <https://w3id.org/emcm/vocab/dances/evropaikos>,
+        <https://w3id.org/emcm/vocab/dances/gkainta>,
+        <https://w3id.org/emcm/vocab/dances/karsilamas>,
+        <https://w3id.org/emcm/vocab/dances/ketsekia>,
+        <https://w3id.org/emcm/vocab/dances/koukitsa>,
+        <https://w3id.org/emcm/vocab/dances/krai-monastir>,
+        <https://w3id.org/emcm/vocab/dances/lazaritsa>,
+        <https://w3id.org/emcm/vocab/dances/marantoi>,
+        <https://w3id.org/emcm/vocab/dances/nastritzin>,
+        <https://w3id.org/emcm/vocab/dances/nimpeti>,
+        <https://w3id.org/emcm/vocab/dances/ormanli>,
+        <https://w3id.org/emcm/vocab/dances/podaraki>,
+        <https://w3id.org/emcm/vocab/dances/sfarlis>,
+        <https://w3id.org/emcm/vocab/dances/sta-tria>,
+        <https://w3id.org/emcm/vocab/dances/streis>,
+        <https://w3id.org/emcm/vocab/dances/sygkathistos>,
+        <https://w3id.org/emcm/vocab/dances/syrtos>,
+        <https://w3id.org/emcm/vocab/dances/syrtos-sygkathistos>,
+        <https://w3id.org/emcm/vocab/dances/tik>,
+        <https://w3id.org/emcm/vocab/dances/trite-pota>,
+        <https://w3id.org/emcm/vocab/dances/trourou>,
+        <https://w3id.org/emcm/vocab/dances/tsifteteli>,
+        <https://w3id.org/emcm/vocab/dances/tsourapia>,
+        <https://w3id.org/emcm/vocab/dances/vals>,
+        <https://w3id.org/emcm/vocab/dances/zonaradikos> .
+

@@ -1,0 +1,82 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/emcm/vocab/consent/broadcast-and-educational> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/consent/institutional> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/consent/> ;
+    skos:prefLabel "Άδεια μετάδοσης και εκπαιδευτικής χρήσης"@el,
+        "Broadcast and educational-use licence"@en ;
+    skos:scopeNote "Π.χ. η άδεια ραδιοτηλεοπτικού φορέα για το υλικό μιας εκπομπής."@el .
+
+<https://w3id.org/emcm/vocab/consent/implied> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/consent/> ;
+    skos:prefLabel "Τεκμαιρόμενη συναίνεση"@el,
+        "Implied consent"@en ;
+    skos:scopeNote "Να χρησιμοποιείται με επιφύλαξη και μόνο για ιστορικό υλικό όπου δεν σώζεται ρητή συναίνεση."@el,
+        "To be used with caution, and only for historical material for which no explicit consent survives."@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/consent/> .
+
+<https://w3id.org/emcm/vocab/consent/oral-recorded> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/consent/> ;
+    skos:prefLabel "Προφορική καταγεγραμμένη συναίνεση"@el,
+        "Oral recorded consent"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/consent/> .
+
+<https://w3id.org/emcm/vocab/consent/representative> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/consent/> ;
+    skos:prefLabel "Συναίνεση μέσω εκπροσώπου ή κληρονόμων"@el,
+        "Consent by representative or heirs"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/consent/> .
+
+<https://w3id.org/emcm/vocab/consent/unknown> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/consent/> ;
+    skos:prefLabel "Άγνωστη ή εκκρεμής"@el,
+        "Unknown or pending"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/consent/> .
+
+<https://w3id.org/emcm/vocab/consent/withdrawn> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/consent/> ;
+    skos:prefLabel "Ανακληθείσα συναίνεση"@el,
+        "Withdrawn consent"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/consent/> .
+
+<https://w3id.org/emcm/vocab/consent/written> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/consent/> ;
+    skos:prefLabel "Γραπτή συναίνεση"@el,
+        "Written consent"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/consent/> .
+
+<https://w3id.org/emcm/vocab/consent/institutional> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/consent/> ;
+    skos:prefLabel "Θεσμική άδεια φορέα"@el,
+        "Institutional licence"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/consent/> .
+
+<https://w3id.org/emcm/vocab/consent/> a skos:ConceptScheme ;
+    dcterms:description "Τύποι της πράξης συναίνεσης (EM30_Consent_Event, μέσω P2_has_type), με έμφαση στην εθνογραφική πρακτική. Συμβατοί με τις έννοιες συναίνεσης των DPV/GConsent."@el,
+        "Types of consent event (EM30 Consent Event, through P2 has type), with emphasis on ethnographic practice; compatible with the consent concepts of DPV and GConsent."@en ;
+    dcterms:issued "2026-09-02"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-08"^^xsd:date ;
+    dcterms:title "Τύποι συναίνεσης"@el,
+        "Consent types"@en ;
+    owl:versionInfo "1.1.0-draft (2026-12-08)" ;
+    skos:hasTopConcept <https://w3id.org/emcm/vocab/consent/implied>,
+        <https://w3id.org/emcm/vocab/consent/institutional>,
+        <https://w3id.org/emcm/vocab/consent/oral-recorded>,
+        <https://w3id.org/emcm/vocab/consent/representative>,
+        <https://w3id.org/emcm/vocab/consent/unknown>,
+        <https://w3id.org/emcm/vocab/consent/withdrawn>,
+        <https://w3id.org/emcm/vocab/consent/written> .
+

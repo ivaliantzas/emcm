@@ -1,0 +1,150 @@
+@prefix sh:    <http://www.w3.org/ns/shacl#> .
+@prefix emcm:  <https://w3id.org/emcm/> .
+@prefix crm:   <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix lrm:   <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix oa:    <http://www.w3.org/ns/oa#> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+@prefix es:    <https://w3id.org/emcm/shapes/> .
+
+# EMCM – SHACL shapes for the competency-question patterns (ESWC 2027).
+# Validation is run without inference: class constraints list the concrete
+# EMCM/CRM classes used in instance data.
+
+#### reusable value shapes: concepts of a given scheme ###########
+es:HFIConcept a sh:NodeShape ;
+    sh:class skos:Concept ;
+    sh:property [ sh:path skos:inScheme ; sh:hasValue <https://w3id.org/hfi/> ] .
+es:RoleConcept a sh:NodeShape ;
+    sh:class skos:Concept ;
+    sh:property [ sh:path skos:inScheme ; sh:hasValue <https://w3id.org/emcm/vocab/roles/> ] .
+es:SectionConcept a sh:NodeShape ;
+    sh:property [ sh:path skos:inScheme ; sh:hasValue <https://w3id.org/emcm/vocab/episode-sections/> ] .
+es:ThemeConcept a sh:NodeShape ;
+    sh:property [ sh:path skos:inScheme ; sh:hasValue <https://w3id.org/emcm/vocab/themes/> ] .
+es:CharacteristicConcept a sh:NodeShape ;
+    sh:property [ sh:path skos:inScheme ; sh:hasValue <https://w3id.org/emcm/vocab/characteristic-types/> ] .
+es:KinshipConcept a sh:NodeShape ;
+    sh:property [ sh:path skos:inScheme ; sh:hasValue <https://w3id.org/emcm/vocab/kinship-types/> ] .
+es:AccessConcept a sh:NodeShape ;
+    sh:property [ sh:path skos:inScheme ; sh:hasValue <https://w3id.org/emcm/vocab/access/> ] .
+es:ConsentConcept a sh:NodeShape ;
+    sh:property [ sh:path skos:inScheme ; sh:hasValue <https://w3id.org/emcm/vocab/consent/> ] .
+es:Actor a sh:NodeShape ;
+    sh:or ( [ sh:class crm:E21_Person ] [ sh:class emcm:EM4_Music_Group ] [ sh:class crm:E74_Group ] ) .
+
+#### CQ1, CQ2, CQ5 — music performance ###########################
+es:PerformanceShape a sh:NodeShape ;
+    sh:targetClass emcm:EM1_Music_Performance ;
+    sh:property [ sh:path emcm:EMP1_had_occasion ; sh:minCount 1 ; sh:class emcm:EM6_Occasion ;
+                  sh:message "A performance should be placed in its occasion (EMP1)."@en ] ;
+    sh:property [ sh:path crm:P14_carried_out_by ; sh:minCount 1 ; sh:node es:Actor ] ;
+    sh:property [ sh:path crm:P125_used_object_of_type ; sh:node es:HFIConcept ] ;
+    sh:property [ sh:path emcm:EMP3_has_episode_section ; sh:maxCount 1 ; sh:node es:SectionConcept ] ;
+    sh:property [ sh:path lrm:R80_performed ; sh:class emcm:EM3_Music_Work ] ;
+    # analysis is an interpretation: mode and metre of a performance only via EM23
+    sh:property [ sh:path emcm:EMP5_has_mode ; sh:maxCount 0 ;
+                  sh:message "EMP5 is a work-level shortcut; state the mode of a performance with an EM23 observation."@en ] ;
+    sh:property [ sh:path emcm:EMP6_has_metre ; sh:maxCount 0 ;
+                  sh:message "EMP6 is a work-level shortcut; state the metre of a performance with an EM23 observation."@en ] .
+
+es:OccasionShape a sh:NodeShape ;
+    sh:targetClass emcm:EM6_Occasion ;
+    sh:property [ sh:path crm:P7_took_place_at ; sh:class crm:E53_Place ] ;
+    sh:property [ sh:path crm:P4_has_time-span ; sh:maxCount 1 ; sh:class crm:E52_Time-Span ] .
+
+#### CQ1 — role of a participant (CRM property class PC14) #######
+es:RoleShape a sh:NodeShape ;
+    sh:targetClass crm:PC14_carried_out_by ;
+    sh:property [ sh:path crm:P01_has_domain ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path crm:P02_has_range ; sh:minCount 1 ; sh:maxCount 1 ; sh:node es:Actor ] ;
+    sh:property [ sh:path crm:P14.1_in_the_role_of ; sh:minCount 1 ; sh:node es:RoleConcept ] ;
+    sh:sparql [ sh:message "PC14 must reify an asserted P14 statement."@en ;
+        sh:select """PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
+            SELECT $this WHERE { $this crm:P01_has_domain ?a ; crm:P02_has_range ?p .
+                                 FILTER NOT EXISTS { ?a crm:P14_carried_out_by ?p } }""" ] .
+
+#### CQ3 — a participant's part in a performance ###################
+es:PartShape a sh:NodeShape ;
+    sh:targetSubjectsOf crm:P9i_forms_part_of ;
+    sh:property [ sh:path crm:P14_carried_out_by ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path crm:P125_used_object_of_type ; sh:node es:HFIConcept ] ;
+    sh:sparql [ sh:message "A part needs an instrument type (P125, HFI) or a vocal role of its performer in the whole performance (PC14/P14.1, singer or whistler): voice and whistling are not objects."@en ;
+        sh:select """PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
+            PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+            SELECT $this WHERE { $this crm:P9i_forms_part_of ?w ; crm:P14_carried_out_by ?p .
+                                 FILTER NOT EXISTS { $this crm:P125_used_object_of_type ?t }
+                                 FILTER NOT EXISTS { ?pc crm:P01_has_domain ?w ; crm:P02_has_range ?p ;
+                                                         <http://www.cidoc-crm.org/cidoc-crm/P14.1_in_the_role_of> ?r .
+                                                     ?r skos:broader* ?v . FILTER (?v IN (<https://w3id.org/emcm/vocab/roles/singer>, <https://w3id.org/emcm/vocab/roles/whistler>)) } }""" ] ;
+    sh:sparql [ sh:message "The performer of a part must also carry out the whole performance."@en ;
+        sh:select """PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
+            SELECT $this WHERE { $this crm:P9i_forms_part_of ?w ; crm:P14_carried_out_by ?p .
+                                 FILTER NOT EXISTS { ?w crm:P14_carried_out_by ?p } }""" ] .
+
+#### CQ4 — recording event and record ###########################
+es:RecordingShape a sh:NodeShape ;
+    sh:targetClass emcm:EM8_Audio_Recording , emcm:EM9_Video_Recording ;
+    sh:property [ sh:path lrm:R17_created ; sh:minCount 1 ;
+                  sh:or ( [ sh:class emcm:EM10_Audio_Record ] [ sh:class emcm:EM11_Video_Record ] ) ] ;
+    sh:property [ sh:path lrm:R81_recorded ;
+                  sh:or ( [ sh:class emcm:EM1_Music_Performance ] [ sh:class emcm:EM2_Dance_Performance ] [ sh:class emcm:EM14_Interviewing ] ) ] .
+
+#### CQ4, CQ6 — media-fragment selectors ##########################
+es:FragmentSelectorShape a sh:NodeShape ;
+    sh:targetClass oa:FragmentSelector ;
+    sh:property [ sh:path dcterms:conformsTo ; sh:hasValue <http://www.w3.org/TR/media-frags/> ] ;
+    sh:property [ sh:path rdf:value ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:pattern "^t=(npt:)?[0-9]+(\\.[0-9]+)?(,[0-9]+(\\.[0-9]+)?)?$" ] ;
+    sh:sparql [ sh:message "Temporal fragment ends before it starts."@en ;
+        sh:select """PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+            SELECT $this ?value WHERE { $this rdf:value ?v . BIND(STR(?v) AS ?value)
+              FILTER(CONTAINS(?value, ","))
+              BIND(xsd:decimal(STRBEFORE(STRAFTER(?value,"t="),",")) AS ?a)
+              BIND(xsd:decimal(STRAFTER(?value,",")) AS ?b)
+              FILTER(?b <= ?a) }""" ] .
+es:SpecificResourceShape a sh:NodeShape ;
+    sh:targetClass oa:SpecificResource ;
+    sh:property [ sh:path oa:hasSource ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:or ( [ sh:class emcm:EM10_Audio_Record ] [ sh:class emcm:EM11_Video_Record ]
+                          [ sh:class emcm:EM19_Transcription ] [ sh:class emcm:EM20_Final_Text ] ) ] .
+
+#### CQ6 — interview segment ####################################
+es:InterviewSegmentShape a sh:NodeShape ;
+    sh:targetClass emcm:EM21_Interview_Segment ;
+    sh:property [ sh:path oa:hasTarget ; sh:minCount 1 ; sh:class oa:SpecificResource ] ;
+    sh:property [ sh:path oa:hasBody ; sh:minCount 1 ; sh:node es:ThemeConcept ] ;
+    sh:property [ sh:path crm:P14_carried_out_by ; sh:minCount 1 ] .
+
+#### CQ7, CQ8 — kinship and its evidence ##########################
+es:KinshipShape a sh:NodeShape ;
+    sh:targetClass emcm:EM28_Kinship_Relation ;
+    sh:property [ sh:path emcm:EMP11_has_relation_participant ; sh:minCount 2 ; sh:maxCount 2 ; sh:class crm:E21_Person ] ;
+    sh:property [ sh:path emcm:EMP12_has_relation_type ; sh:minCount 1 ; sh:maxCount 1 ; sh:node es:KinshipConcept ] .
+es:ClaimShape a sh:NodeShape ;
+    sh:targetClass crm:E13_Attribute_Assignment ;
+    sh:property [ sh:path crm:P140_assigned_attribute_to ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path crm:P141_assigned ; sh:minCount 1 ] ;
+    sh:property [ sh:path crm:P14_carried_out_by ; sh:minCount 1 ] .
+
+#### CQ9 — musical observation ###################################
+es:ObservationShape a sh:NodeShape ;
+    sh:targetClass emcm:EM23_Musical_Observation ;
+    sh:property [ sh:path crm:P140_assigned_attribute_to ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:or ( [ sh:class emcm:EM1_Music_Performance ] [ sh:class emcm:EM2_Dance_Performance ] [ sh:class oa:SpecificResource ] ) ] ;
+    sh:property [ sh:path crm:P177_assigned_property_of_type ; sh:minCount 1 ; sh:maxCount 1 ; sh:node es:CharacteristicConcept ] ;
+    sh:property [ sh:path crm:P141_assigned ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path crm:P14_carried_out_by ; sh:minCount 1 ;
+                  sh:message "An observation must name its analyst."@en ] .
+
+#### CQ10 — access and consent ###################################
+es:AccessShape a sh:NodeShape ;
+    sh:targetSubjectsOf emcm:EMP13_has_access_condition ;
+    sh:property [ sh:path emcm:EMP13_has_access_condition ; sh:maxCount 1 ; sh:node es:AccessConcept ] .
+es:ConsentShape a sh:NodeShape ;
+    sh:targetClass emcm:EM30_Consent_Event ;
+    sh:property [ sh:path crm:P2_has_type ; sh:minCount 1 ; sh:node es:ConsentConcept ] ;
+    sh:property [ sh:path crm:P14_carried_out_by ; sh:minCount 1 ; sh:class crm:E21_Person ] .

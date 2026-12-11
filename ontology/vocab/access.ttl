@@ -1,0 +1,86 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/emcm/vocab/access/closed> a crm:E55_Type,
+        skos:Concept ;
+    skos:closeMatch <info:eu-repo/semantics/closedAccess> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/access/> ;
+    skos:prefLabel "Κλειστή"@el,
+        "Closed"@en ;
+    skos:relatedMatch <http://purl.org/coar/access_right/c_14cb> ;
+    skos:scopeNote "Κλειστή επ’ αόριστον, χωρίς προκαθορισμένη λήξη. Για μεταβολή του καθεστώτος απαιτείται νέα πράξη απόφασης. Διακρίνεται από το εμπάργκο, που φέρει δηλωμένη ημερομηνία άρσης."@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/access/> .
+
+<https://w3id.org/emcm/vocab/access/educational-use> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/access/> ;
+    skos:prefLabel "Εκπαιδευτική και ερευνητική χρήση"@el,
+        "Educational and research use only"@en ;
+    skos:scopeNote "Π.χ. υλικό με άδεια εκπαιδευτικής χρήσης από ραδιοτηλεοπτικό φορέα."@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/access/> .
+
+<https://w3id.org/emcm/vocab/access/embargo> a crm:E55_Type,
+        skos:Concept ;
+    skos:closeMatch <http://purl.org/coar/access_right/c_f1cf>,
+        <info:eu-repo/semantics/embargoedAccess> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/access/> ;
+    skos:prefLabel "Υπό εμπάργκο"@el,
+        "Under embargo"@en ;
+    skos:scopeNote "Κλειστή έως ορισμένη ημερομηνία. Η ημερομηνία λήξης δηλώνεται στο τεκμήριο (π.χ. P82b)."@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/access/> .
+
+<https://w3id.org/emcm/vocab/access/open> a crm:E55_Type,
+        skos:Concept ;
+    skos:closeMatch <http://purl.org/coar/access_right/c_abf2>,
+        <info:eu-repo/semantics/openAccess> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/access/> ;
+    skos:prefLabel "Ανοιχτή πρόσβαση"@el,
+        "Open access"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/access/> .
+
+<https://w3id.org/emcm/vocab/access/registered> a crm:E55_Type,
+        skos:Concept ;
+    skos:broadMatch <http://purl.org/coar/access_right/c_16ec> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/access/> ;
+    skos:prefLabel "Πρόσβαση με εγγραφή"@el,
+        "Registered users"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/access/> .
+
+<https://w3id.org/emcm/vocab/access/restricted-archive> a crm:E55_Type,
+        skos:Concept ;
+    skos:broadMatch <http://purl.org/coar/access_right/c_16ec>,
+        <info:eu-repo/semantics/restrictedAccess> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/access/> ;
+    skos:prefLabel "Περιορισμένη – με άδεια του αρχείου ή του ερευνητή"@el,
+        "Restricted – archive/researcher permission"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/access/> .
+
+<https://w3id.org/emcm/vocab/access/restricted-community> a crm:E55_Type,
+        skos:Concept ;
+    skos:broadMatch <http://purl.org/coar/access_right/c_16ec>,
+        <info:eu-repo/semantics/restrictedAccess> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/access/> ;
+    skos:prefLabel "Περιορισμένη – με άδεια πληροφορητή ή κοινότητας"@el,
+        "Restricted – informant/community permission"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/access/> .
+
+<https://w3id.org/emcm/vocab/access/> a skos:ConceptScheme ;
+    dcterms:description "Όροι πρόσβασης σε τεκμήρια και καταγραφές (EMP13_has_access_condition), κατά τα πρότυπα εθνογραφικών αρχείων (ELAR, PARADISEC)."@el,
+        "Access conditions for records and recordings (EMP13 has access condition), following the practice of ethnographic archives (ELAR, PARADISEC)."@en ;
+    dcterms:issued "2026-09-02"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-08"^^xsd:date ;
+    dcterms:title "Όροι πρόσβασης"@el,
+        "Access conditions"@en ;
+    owl:versionInfo "1.2.0-draft (2026-12-08)" ;
+    skos:hasTopConcept <https://w3id.org/emcm/vocab/access/closed>,
+        <https://w3id.org/emcm/vocab/access/educational-use>,
+        <https://w3id.org/emcm/vocab/access/embargo>,
+        <https://w3id.org/emcm/vocab/access/open>,
+        <https://w3id.org/emcm/vocab/access/registered>,
+        <https://w3id.org/emcm/vocab/access/restricted-archive>,
+        <https://w3id.org/emcm/vocab/access/restricted-community> .
+

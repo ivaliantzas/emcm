@@ -1,0 +1,22 @@
+PREFIX emcm: <https://w3id.org/emcm/>
+PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX lrm: <http://iflastandards.info/ns/lrm/lrmoo/>
+PREFIX oa: <http://www.w3.org/ns/oa#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+# CQ10. Which records may be published under a given access condition,
+#       with no withdrawal of consent recorded for the activity that created
+#       them?  (parameters: access open or educational-use; consent, where
+#       recorded, of any type other than withdrawn)
+SELECT ?record ?access ?consent ?consentType WHERE {
+  ?record emcm:EMP13_has_access_condition ?access .
+  FILTER(?access IN (<https://w3id.org/emcm/vocab/access/open>,
+                     <https://w3id.org/emcm/vocab/access/educational-use>))
+  OPTIONAL { ?creation lrm:R17_created ?record ;
+                       emcm:EMP14_is_covered_by_consent ?consent .
+             ?consent crm:P2_has_type ?consentType }
+  FILTER NOT EXISTS { ?c lrm:R17_created ?record ;
+                         emcm:EMP14_is_covered_by_consent/crm:P2_has_type
+                           <https://w3id.org/emcm/vocab/consent/withdrawn> }
+}
