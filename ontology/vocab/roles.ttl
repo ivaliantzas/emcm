@@ -1,0 +1,337 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/emcm/vocab/roles/artistic-director> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "επιμέλεια"@el,
+        "καλλιτεχνικός/-ή διευθυντής/-τρια"@el,
+        "υπεύθυνος/-η συνόλου"@el,
+        "υπεύθυνος/-η χορωδίας"@el ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/organisation> ;
+    skos:definition "Το πρόσωπο που έχει την καλλιτεχνική ευθύνη ενός συνόλου ή τμήματος συλλόγου (χορωδίας, χορευτικού). Οι πηγές το γράφουν «επιμέλεια», «υπεύθυνος/-η» ή «καλλιτεχνικός διευθυντής». Δεν καλύπτει τη μουσική επιμέλεια ή ενορχήστρωση ενός έργου, που είναι ρόλος δημιουργίας."@el,
+        "The person holding artistic responsibility for an ensemble or a section of an association (choir, dance group). Sources write «επιμέλεια», «υπεύθυνος/-η» or «καλλιτεχνικός διευθυντής». Does not cover musical arrangement of a work, which is a creation role."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Καλλιτεχνική επιμέλεια"@el,
+        "Artistic director"@en .
+
+<https://w3id.org/emcm/vocab/roles/association-president> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "πρόεδρος"@el ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/organisation> ;
+    skos:definition "Ο πρόεδρος ή η πρόεδρος του διοικητικού συμβουλίου ενός πολιτιστικού, λαογραφικού ή χορευτικού συλλόγου, όπως δηλώνεται στις πηγές («πρόεδρος: …»). Ο πρόεδρος κοινότητας ή δήμου δεν είναι μέλος συνόλου και δεν καταγράφεται με αυτή την έννοια."@el,
+        "The president of the board of a cultural, folklore or dance association, as stated in the sources. A community or municipal president is not an ensemble member and is not recorded with this concept."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Πρόεδρος συλλόγου"@el,
+        "Association president"@en .
+
+<https://w3id.org/emcm/vocab/roles/bride> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/ritual> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Νύφη"@el,
+        "Bride"@en .
+
+<https://w3id.org/emcm/vocab/roles/collector> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/research> ;
+    skos:closeMatch <http://id.loc.gov/vocabulary/relators/col> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Συλλέκτης"@el,
+        "Collector"@en .
+
+<https://w3id.org/emcm/vocab/roles/composer> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/creation> ;
+    skos:closeMatch <http://id.loc.gov/vocabulary/relators/cmp> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Συνθέτης"@el,
+        "Composer"@en .
+
+<https://w3id.org/emcm/vocab/roles/dance-leader> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/performance> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Επικεφαλής του χορού"@el,
+        "Dance leader"@en .
+
+<https://w3id.org/emcm/vocab/roles/dance-teacher> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "υπεύθυνος/-η χορού"@el,
+        "χοροδιδάσκαλος"@el ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/organisation> ;
+    skos:definition "Το πρόσωπο που διδάσκει τους χορούς στα μέλη ενός συλλόγου ή χορευτικού ομίλου."@el,
+        "The person who teaches the dances to the members of an association or dance group."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Δάσκαλος/-α χορού"@el,
+        "Dance teacher"@en .
+
+<https://w3id.org/emcm/vocab/roles/dancer> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/performance> ;
+    skos:closeMatch <http://id.loc.gov/vocabulary/relators/dnc> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Χορευτής/-τρια"@el,
+        "Dancer"@en .
+
+<https://w3id.org/emcm/vocab/roles/daouli-player> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/instrumentalist> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Παίκτης νταουλιού"@el,
+        "Daouli player"@en .
+
+<https://w3id.org/emcm/vocab/roles/director> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/production> ;
+    skos:closeMatch <http://id.loc.gov/vocabulary/relators/drt> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Σκηνοθέτης/-τρια"@el,
+        "Director"@en .
+
+<https://w3id.org/emcm/vocab/roles/ensemble-member> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/performance> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Μέλος μουσικού συνόλου"@el,
+        "Ensemble member"@en .
+
+<https://w3id.org/emcm/vocab/roles/gaida-player> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/instrumentalist> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Παίκτης γκάιντας"@el,
+        "Gaida player"@en .
+
+<https://w3id.org/emcm/vocab/roles/groom> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/ritual> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Γαμπρός"@el,
+        "Groom"@en .
+
+<https://w3id.org/emcm/vocab/roles/informant> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/interview> ;
+    skos:closeMatch <http://id.loc.gov/vocabulary/relators/ive> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Πληροφορητής/-τρια"@el,
+        "Informant"@en ;
+    skos:scopeNote "Ο συνομιλητής της εθνογραφικής συνέντευξης. Ο ερευνητής (researcher) είναι ο συν-επιτελεστής της."@el .
+
+<https://w3id.org/emcm/vocab/roles/instrument-maker> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/creation> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Κατασκευαστής οργάνων"@el,
+        "Instrument maker"@en .
+
+<https://w3id.org/emcm/vocab/roles/koumbaros> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/ritual> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Κουμπάρος/Κουμπάρα"@el,
+        "Koumbaros (wedding sponsor)"@en .
+
+<https://w3id.org/emcm/vocab/roles/lyra-player> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/instrumentalist> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Παίκτης λύρας"@el,
+        "Lyra player"@en .
+
+<https://w3id.org/emcm/vocab/roles/lyricist> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/creation> ;
+    skos:closeMatch <http://id.loc.gov/vocabulary/relators/lyr> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Στιχουργός"@el,
+        "Lyricist"@en .
+
+<https://w3id.org/emcm/vocab/roles/photographer> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/research> ;
+    skos:closeMatch <http://id.loc.gov/vocabulary/relators/pht> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Φωτογράφος"@el,
+        "Photographer"@en .
+
+<https://w3id.org/emcm/vocab/roles/presenter> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/production> ;
+    skos:closeMatch <http://id.loc.gov/vocabulary/relators/hst> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Παρουσιαστής/-τρια"@el,
+        "Presenter / host"@en .
+
+<https://w3id.org/emcm/vocab/roles/producer> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/production> ;
+    skos:closeMatch <http://id.loc.gov/vocabulary/relators/pro> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Παραγωγός"@el,
+        "Producer"@en .
+
+<https://w3id.org/emcm/vocab/roles/researcher> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/research> ;
+    skos:closeMatch <http://id.loc.gov/vocabulary/relators/ivr>,
+        <http://id.loc.gov/vocabulary/relators/res> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Ερευνητής/-τρια"@el,
+        "Researcher"@en ;
+    skos:scopeNote "Στην εθνογραφική συνέντευξη τη διεξάγει ο ερευνητής. Δεν ορίζεται χωριστός ρόλος (η αντιστοιχία προς MARC ivr δηλώνεται με closeMatch)."@el .
+
+<https://w3id.org/emcm/vocab/roles/singer> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/musician> ;
+    skos:closeMatch <http://id.loc.gov/vocabulary/relators/sng> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Τραγουδιστής/-τρια"@el,
+        "Singer"@en .
+
+<https://w3id.org/emcm/vocab/roles/sound-engineer> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/research> ;
+    skos:closeMatch <http://id.loc.gov/vocabulary/relators/rce> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Ηχολήπτης/-τρια"@el,
+        "Sound engineer"@en .
+
+<https://w3id.org/emcm/vocab/roles/text-editor> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/research> ;
+    skos:closeMatch <http://id.loc.gov/vocabulary/relators/edt> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Επιμελητής/-τρια κειμένου"@el,
+        "Text editor"@en .
+
+<https://w3id.org/emcm/vocab/roles/thematic-coder> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Κωδικοποιητής/-τρια θεματικών"@el ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/research> ;
+    skos:closeMatch <http://id.loc.gov/vocabulary/relators/ann> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Ερευνητής/-τρια απόδοσης θεματικών"@el,
+        "Thematic coder"@en ;
+    skos:scopeNote "Ο ερευνητής που κάνει την απόδοση θεματικής στις θεματικές ενότητες EM21 (dcterms:creator της επισημείωσης, P14 της απόδοσης E13)."@el .
+
+<https://w3id.org/emcm/vocab/roles/transcriber> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/research> ;
+    skos:closeMatch <http://id.loc.gov/vocabulary/relators/trc> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Απομαγνητοφωνητής/-τρια"@el,
+        "Transcriber"@en .
+
+<https://w3id.org/emcm/vocab/roles/videographer> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/research> ;
+    skos:closeMatch <http://id.loc.gov/vocabulary/relators/vdg> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Εικονολήπτης/-τρια"@el,
+        "Videographer"@en .
+
+<https://w3id.org/emcm/vocab/roles/whistler> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/musician> ;
+    skos:definition "Το πρόσωπο που αποδίδει μελωδία με σφύριγμα, χωρίς όργανο. Στην επιτέλεση δηλώνεται με αυτόν τον ρόλο και όχι με P125, γιατί το σφύριγμα δεν είναι αντικείμενο."@el,
+        "A person who performs a melody by whistling, without an instrument. In a performance this is stated through the role and not with P125, since whistling is not an object."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Σφυριχτής/-τρια"@el,
+        "Whistler"@en .
+
+<https://w3id.org/emcm/vocab/roles/zurna-player> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/instrumentalist> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Παίκτης ζουρνά"@el,
+        "Zurna player"@en .
+
+<https://w3id.org/emcm/vocab/roles/interview> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Συνέντευξη"@el,
+        "Interview"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/roles/> .
+
+<https://w3id.org/emcm/vocab/roles/musician> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/performance> ;
+    skos:definition "Γενικός ρόλος επιτέλεσης, όταν η πηγή δηλώνει συμμετοχή ως μουσικού χωρίς να διακρίνει οργανοπαιξία από τραγούδι. Εξειδικεύεται στον οργανοπαίκτη και στον τραγουδιστή."@el,
+        "A general performance role, used when the source states participation as a musician without distinguishing instrumental playing from singing. Specialised into instrumentalist and singer."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Μουσικός"@el,
+        "Musician"@en .
+
+<https://w3id.org/emcm/vocab/roles/creation> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Δημιουργία και κατασκευή"@el,
+        "Creation and making"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/roles/> .
+
+<https://w3id.org/emcm/vocab/roles/instrumentalist> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/roles/musician> ;
+    skos:closeMatch <http://id.loc.gov/vocabulary/relators/itr> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Οργανοπαίκτης/-τρια"@el,
+        "Instrumentalist"@en .
+
+<https://w3id.org/emcm/vocab/roles/organisation> a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "Ρόλοι προσώπων μέσα σε μουσικό σύνολο, χορευτικό όμιλο ή πολιτιστικό σύλλογο, ως είδος μέλους (P107.1) της σχέσης P107 και όχι ως ρόλοι επιτέλεσης."@el,
+        "Roles of persons within a music ensemble, dance group or cultural association, used as kind of member (P107.1) of P107 rather than as performance roles."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Οργάνωση και διεύθυνση συνόλων"@el,
+        "Ensemble and association roles"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/roles/> .
+
+<https://w3id.org/emcm/vocab/roles/production> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Παραγωγή"@el,
+        "Production"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/roles/> .
+
+<https://w3id.org/emcm/vocab/roles/ritual> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Τελετουργικοί ρόλοι"@el,
+        "Ritual roles"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/roles/> .
+
+<https://w3id.org/emcm/vocab/roles/performance> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Επιτέλεση"@el,
+        "Performance"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/roles/> .
+
+<https://w3id.org/emcm/vocab/roles/research> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/roles/> ;
+    skos:prefLabel "Έρευνα και τεκμηρίωση"@el,
+        "Research and documentation"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/roles/> .
+
+<https://w3id.org/emcm/vocab/roles/> a skos:ConceptScheme ;
+    dcterms:description "Ρόλοι προσώπων σε επιτελέσεις, συνεντεύξεις, τεκμηρίωση, δημιουργία και παραγωγή, για χρήση με τον μηχανισμό PC14_carried_out_by / P14.1_in_the_role_of. Ευθυγράμμιση με MARC relators (skos:closeMatch)."@el,
+        "Roles of persons in performances, interviews, documentation, creation and production, for use with PC14 carried out by and P14.1 in the role of. Aligned with the MARC relators (skos:closeMatch)."@en ;
+    dcterms:issued "2026-09-02"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-09"^^xsd:date ;
+    dcterms:title "Ρόλοι συμμετοχής"@el,
+        "Participation roles"@en ;
+    owl:versionInfo "1.4.0-draft (2026-12-09)" ;
+    skos:hasTopConcept <https://w3id.org/emcm/vocab/roles/creation>,
+        <https://w3id.org/emcm/vocab/roles/interview>,
+        <https://w3id.org/emcm/vocab/roles/organisation>,
+        <https://w3id.org/emcm/vocab/roles/performance>,
+        <https://w3id.org/emcm/vocab/roles/production>,
+        <https://w3id.org/emcm/vocab/roles/research>,
+        <https://w3id.org/emcm/vocab/roles/ritual> .
+

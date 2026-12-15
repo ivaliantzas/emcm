@@ -1,0 +1,152 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/emcm/vocab/performance-types/agermiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/performance-types/> ;
+    skos:prefLabel "Αγερμικό"@el,
+        "Questing song"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/performance-types/> .
+
+<https://w3id.org/emcm/vocab/performance-types/amanes> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/performance-types/> ;
+    skos:prefLabel "Αμανές"@el,
+        "Amanes"@en ;
+    skos:related <https://w3id.org/emcm/vocab/genres/amanes>,
+        <https://w3id.org/emcm/vocab/tune-types/amanes> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/performance-types/> .
+
+<https://w3id.org/emcm/vocab/performance-types/avtoschediasmos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/performance-types/> ;
+    skos:prefLabel "Αυτοσχεδιασμός"@el,
+        "Improvisation"@en ;
+    skos:related <https://w3id.org/emcm/vocab/tune-types/avtoschediasmos> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/performance-types/> .
+
+<https://w3id.org/emcm/vocab/performance-types/chorevtikou-rythmou> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/performance-types/> ;
+    skos:prefLabel "Χορευτικού ρυθμού"@el,
+        "Dance rhythm"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/performance-types/> .
+
+<https://w3id.org/emcm/vocab/performance-types/dromiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/performance-types/> ;
+    skos:prefLabel "Δρομικό"@el,
+        "Road song"@en ;
+    skos:related <https://w3id.org/emcm/vocab/tune-types/dromiko> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/performance-types/> .
+
+<https://w3id.org/emcm/vocab/performance-types/elevtherou-rythmou> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Καθιστικό ελεύθερου ρυθμού"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/performance-types/> ;
+    skos:prefLabel "Ελεύθερου ρυθμού"@el,
+        "Free rhythm"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/performance-types/> .
+
+<https://w3id.org/emcm/vocab/performance-types/emvatirio> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/performance-types/> ;
+    skos:prefLabel "Εμβατήριο"@el,
+        "March"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/performance-types/> .
+
+<https://w3id.org/emcm/vocab/performance-types/errythmo-kathistiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/performance-types/> ;
+    skos:prefLabel "Έρρυθμο καθιστικό"@el,
+        "Measured table song"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/performance-types/> .
+
+<https://w3id.org/emcm/vocab/performance-types/kantada> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/performance-types/> ;
+    skos:prefLabel "Καντάδα"@el,
+        "Serenade (kantada)"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/performance-types/> .
+
+<https://w3id.org/emcm/vocab/performance-types/klimakoto> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/performance-types/> ;
+    skos:prefLabel "Κλιμακωτό"@el,
+        "Cumulative song"@en ;
+    skos:related <https://w3id.org/emcm/vocab/song-content/klimakoto> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/performance-types/> .
+
+<https://w3id.org/emcm/vocab/performance-types/moiroloi> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/performance-types/> ;
+    skos:prefLabel "Μοιρολόι"@el,
+        "Lament (moiroloi)"@en ;
+    skos:related <https://w3id.org/emcm/vocab/song-content/moiroloi>,
+        <https://w3id.org/emcm/vocab/tune-types/moiroloi> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/performance-types/> .
+
+<https://w3id.org/emcm/vocab/performance-types/nanourisma> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/performance-types/> ;
+    skos:prefLabel "Νανούρισμα"@el,
+        "Lullaby"@en ;
+    skos:related <https://w3id.org/emcm/vocab/occasions/nanourisma>,
+        <https://w3id.org/emcm/vocab/song-content/nanourisma>,
+        <https://w3id.org/emcm/vocab/tune-types/nanourisma> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/performance-types/> .
+
+<https://w3id.org/emcm/vocab/performance-types/paichnidi> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/performance-types/> ;
+    skos:prefLabel "Παιχνίδι"@el,
+        "Game song"@en ;
+    skos:related <https://w3id.org/emcm/vocab/occasions/paichnidi>,
+        <https://w3id.org/emcm/vocab/song-content/paichnidi> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/performance-types/> .
+
+<https://w3id.org/emcm/vocab/performance-types/rythmiko-tis-douleias> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/performance-types/> ;
+    skos:prefLabel "Ρυθμικό της δουλειάς"@el,
+        "Work song (rhythmic)"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/performance-types/> .
+
+<https://w3id.org/emcm/vocab/performance-types/tachtarisma> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/performance-types/> ;
+    skos:prefLabel "Ταχτάρισμα"@el,
+        "Dandling song (tachtarisma)"@en ;
+    skos:related <https://w3id.org/emcm/vocab/occasions/tachtarisma>,
+        <https://w3id.org/emcm/vocab/song-content/tachtarisma>,
+        <https://w3id.org/emcm/vocab/tune-types/tachtarisma> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/performance-types/> .
+
+<https://w3id.org/emcm/vocab/performance-types/> a skos:ConceptScheme ;
+    dcterms:description "Ταξινόμηση τραγουδιού ή οργανικού σκοπού κατά την εκτέλεση."@el,
+        "Classification of a song or instrumental tune by its manner of performance."@en ;
+    dcterms:issued "2026-08-31"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-08"^^xsd:date ;
+    dcterms:title "Ταξινόμηση κατά την εκτέλεση"@el,
+        "Classification by performance"@en ;
+    owl:versionInfo "1.2.0-draft (2026-12-08)" ;
+    skos:hasTopConcept <https://w3id.org/emcm/vocab/performance-types/agermiko>,
+        <https://w3id.org/emcm/vocab/performance-types/amanes>,
+        <https://w3id.org/emcm/vocab/performance-types/avtoschediasmos>,
+        <https://w3id.org/emcm/vocab/performance-types/chorevtikou-rythmou>,
+        <https://w3id.org/emcm/vocab/performance-types/dromiko>,
+        <https://w3id.org/emcm/vocab/performance-types/elevtherou-rythmou>,
+        <https://w3id.org/emcm/vocab/performance-types/emvatirio>,
+        <https://w3id.org/emcm/vocab/performance-types/errythmo-kathistiko>,
+        <https://w3id.org/emcm/vocab/performance-types/kantada>,
+        <https://w3id.org/emcm/vocab/performance-types/klimakoto>,
+        <https://w3id.org/emcm/vocab/performance-types/moiroloi>,
+        <https://w3id.org/emcm/vocab/performance-types/nanourisma>,
+        <https://w3id.org/emcm/vocab/performance-types/paichnidi>,
+        <https://w3id.org/emcm/vocab/performance-types/rythmiko-tis-douleias>,
+        <https://w3id.org/emcm/vocab/performance-types/tachtarisma> .
+

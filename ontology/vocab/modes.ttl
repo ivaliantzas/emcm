@@ -1,0 +1,201 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/emcm/vocab/modes/asafis> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/modes/melodiki-analysi> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/modes/> ;
+    skos:prefLabel "Ασαφής"@el,
+        "Indeterminate"@en .
+
+<https://w3id.org/emcm/vocab/modes/chromatikos> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/modes/melodiki-analysi> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/modes/> ;
+    skos:prefLabel "Χρωματικός"@el,
+        "Chromatic"@en .
+
+<https://w3id.org/emcm/vocab/modes/diatonikos> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/modes/melodiki-analysi> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/modes/> ;
+    skos:prefLabel "Διατονικός"@el,
+        "Diatonic"@en .
+
+<https://w3id.org/emcm/vocab/modes/elasson> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/modes/tropos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/modes/> ;
+    skos:prefLabel "Ελάσσων"@el,
+        "Minor"@en .
+
+<https://w3id.org/emcm/vocab/modes/elleiptikos> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/modes/melodiko-fonima> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/modes/> ;
+    skos:prefLabel "Ελλειπτικός"@el,
+        "Defective"@en .
+
+<https://w3id.org/emcm/vocab/modes/meizon> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/modes/tropos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/modes/> ;
+    skos:prefLabel "Μείζων"@el,
+        "Major"@en .
+
+<https://w3id.org/emcm/vocab/modes/miktos-tropos-tou-do> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/modes/tropos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/modes/> ;
+    skos:prefLabel "Μικτός τρόπος του ντο"@el,
+        "Mixed mode on C"@en .
+
+<https://w3id.org/emcm/vocab/modes/miktos-tropos-tou-do-kai-mi> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/modes/tropos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/modes/> ;
+    skos:prefLabel "Μικτός τρόπος του ντο και μι"@el,
+        "Mixed mode on C and E"@en .
+
+<https://w3id.org/emcm/vocab/modes/miktos-tropos-tou-do-kai-re> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/modes/tropos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/modes/> ;
+    skos:prefLabel "Μικτός τρόπος του ντο και ρε"@el,
+        "Mixed mode on C and D"@en .
+
+<https://w3id.org/emcm/vocab/modes/miktos-tropos-tou-re> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/modes/tropos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/modes/> ;
+    skos:prefLabel "Μικτός τρόπος του ρε"@el,
+        "Mixed mode on D"@en .
+
+<https://w3id.org/emcm/vocab/modes/oligotonikos> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/modes/melodiko-fonima> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/modes/> ;
+    skos:prefLabel "Ολιγοτονικός"@el,
+        "Oligotonic"@en .
+
+<https://w3id.org/emcm/vocab/modes/pentatonikos> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/modes/melodiko-fonima> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/modes/> ;
+    skos:prefLabel "Πεντατονικός"@el,
+        "Pentatonic"@en .
+
+<https://w3id.org/emcm/vocab/modes/tropos-tou-do> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/modes/tropos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/modes/> ;
+    skos:prefLabel "Τρόπος του ντο"@el,
+        "Mode on C"@en .
+
+<https://w3id.org/emcm/vocab/modes/tropos-tou-fa> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/modes/tropos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/modes/> ;
+    skos:prefLabel "Τρόπος του φα"@el,
+        "Mode on F"@en .
+
+<https://w3id.org/emcm/vocab/modes/tropos-tou-la> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/modes/tropos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/modes/> ;
+    skos:prefLabel "Τρόπος του λα"@el,
+        "Mode on A"@en .
+
+<https://w3id.org/emcm/vocab/modes/tropos-tou-mi> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/modes/tropos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/modes/> ;
+    skos:prefLabel "Τρόπος του μι"@el,
+        "Mode on E"@en .
+
+<https://w3id.org/emcm/vocab/modes/tropos-tou-re-chroa-a> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/modes/tropos-tou-re> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/modes/> ;
+    skos:prefLabel "Τρόπος του ρε, χρόα Α'"@el,
+        "Mode on D, chroa A"@en .
+
+<https://w3id.org/emcm/vocab/modes/tropos-tou-re-chroa-d> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/modes/tropos-tou-re> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/modes/> ;
+    skos:prefLabel "Τρόπος του ρε, χρόα Δ'"@el,
+        "Mode on D, chroa D"@en .
+
+<https://w3id.org/emcm/vocab/modes/tropos-tou-re-chroa-g> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/modes/tropos-tou-re> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/modes/> ;
+    skos:prefLabel "Τρόπος του ρε, χρόα Γ'"@el,
+        "Mode on D, chroa C"@en .
+
+<https://w3id.org/emcm/vocab/modes/tropos-tou-re-chroa-v> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/modes/tropos-tou-re> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/modes/> ;
+    skos:prefLabel "Τρόπος του ρε, χρόα Β'"@el,
+        "Mode on D, chroa B"@en .
+
+<https://w3id.org/emcm/vocab/modes/tropos-tou-si> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/modes/tropos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/modes/> ;
+    skos:prefLabel "Τρόπος του σι"@el,
+        "Mode on B"@en .
+
+<https://w3id.org/emcm/vocab/modes/tropos-tou-sol> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/modes/tropos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/modes/> ;
+    skos:prefLabel "Τρόπος του σολ"@el,
+        "Mode on G"@en .
+
+<https://w3id.org/emcm/vocab/modes/melodiki-analysi> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/modes/> ;
+    skos:prefLabel "Μελωδική ανάλυση"@el,
+        "Melodic analysis"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/modes/> .
+
+<https://w3id.org/emcm/vocab/modes/melodiko-fonima> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/modes/> ;
+    skos:prefLabel "Μελωδικό φώνημα"@el,
+        "Melodic phoneme"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/modes/> .
+
+<https://w3id.org/emcm/vocab/modes/tropos-tou-re> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/modes/tropos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/modes/> ;
+    skos:prefLabel "Τρόπος του ρε"@el,
+        "Mode on D"@en .
+
+<https://w3id.org/emcm/vocab/modes/tropos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/modes/> ;
+    skos:prefLabel "Τρόπος"@el,
+        "Mode"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/modes/> .
+
+<https://w3id.org/emcm/vocab/modes/> a skos:ConceptScheme ;
+    dcterms:description "Τρόποι κατά την πενταγραμμική τροπική ανάλυση της ελληνικής επιτόπιας έρευνας, μελωδικό γένος και ολιγοτονικά χαρακτηριστικά. Προσχέδιο, θα αναθεωρηθεί."@el,
+        "Modes according to the staff-notation modal analysis of Greek fieldwork, melodic genus and oligotonic features. Draft, to be revised."@en ;
+    dcterms:issued "2026-09-01"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-08"^^xsd:date ;
+    dcterms:title "Τρόποι και μελωδική ανάλυση"@el,
+        "Modes and melodic analysis"@en ;
+    owl:versionInfo "0.2.0-draft (2026-12-08)" ;
+    skos:hasTopConcept <https://w3id.org/emcm/vocab/modes/melodiki-analysi>,
+        <https://w3id.org/emcm/vocab/modes/melodiko-fonima>,
+        <https://w3id.org/emcm/vocab/modes/tropos> .
+

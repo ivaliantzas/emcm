@@ -1,0 +1,155 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/emcm/vocab/echoi/defteroprotos> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/echoi/ichos-defteros> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/echoi/> ;
+    skos:prefLabel "Δευτερόπρωτος"@el,
+        "Deuteroprotos"@en .
+
+<https://w3id.org/emcm/vocab/echoi/legetos> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/echoi/ichos-tetartos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/echoi/> ;
+    skos:prefLabel "Λέγετος"@el,
+        "Legetos"@en .
+
+<https://w3id.org/emcm/vocab/echoi/plagios-protou-difonos-fthorikos> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/echoi/plagios-protou> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/echoi/> ;
+    skos:prefLabel "Πλάγιος του πρώτου δίφωνος φθορικός"@el,
+        "Plagal of the first, diphonic phthoric"@en .
+
+<https://w3id.org/emcm/vocab/echoi/plagios-protou-skliros> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/echoi/plagios-protou> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/echoi/> ;
+    skos:prefLabel "Πλάγιος του πρώτου σκληρός"@el,
+        "Plagal of the first, hard"@en ;
+    skos:scopeNote "Περιλαμβάνει και τη σκληρή τετράφωνη μορφή."@el .
+
+<https://w3id.org/emcm/vocab/echoi/plagios-protou-tetrafonos> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/echoi/plagios-protou> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/echoi/> ;
+    skos:prefLabel "Πλάγιος του πρώτου τετράφωνος"@el,
+        "Plagal of the first, tetraphonic"@en .
+
+<https://w3id.org/emcm/vocab/echoi/plagios-tetartou-chromatikos> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/echoi/plagios-tetartou> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/echoi/> ;
+    skos:prefLabel "Πλάγιος του τετάρτου χρωματικός"@el,
+        "Plagal of the fourth, chromatic"@en ;
+    skos:scopeNote "Σκληρός χρωματικός."@el .
+
+<https://w3id.org/emcm/vocab/echoi/protovarys> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/echoi/varys> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/echoi/> ;
+    skos:prefLabel "Πρωτόβαρυς"@el,
+        "Protovarys"@en .
+
+<https://w3id.org/emcm/vocab/echoi/tetartos-skliros> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/echoi/ichos-tetartos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/echoi/> ;
+    skos:prefLabel "Τέταρτος σκληρός"@el,
+        "Fourth, hard"@en ;
+    skos:scopeNote "Σκληρή διατονική μορφή, κοινή για τον Δ΄ και τον Πλ. Δ΄."@el .
+
+<https://w3id.org/emcm/vocab/echoi/varys-apo-zo> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/echoi/varys> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/echoi/> ;
+    skos:prefLabel "Βαρύς από Ζω (ύφεση)"@el,
+        "Grave from Zo (flat)"@en .
+
+<https://w3id.org/emcm/vocab/echoi/ichos-protos> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Α΄"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/echoi/> ;
+    skos:prefLabel "Ήχος πρώτος"@el,
+        "Echos protos"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/echoi/> .
+
+<https://w3id.org/emcm/vocab/echoi/ichos-tritos> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Γ΄"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/echoi/> ;
+    skos:prefLabel "Ήχος τρίτος"@el,
+        "Echos tritos"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/echoi/> .
+
+<https://w3id.org/emcm/vocab/echoi/plagios-defterou> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Πλ. Β΄"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/echoi/> ;
+    skos:prefLabel "Πλάγιος του δευτέρου"@el,
+        "Plagios defteros"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/echoi/> .
+
+<https://w3id.org/emcm/vocab/echoi/ichos-defteros> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Β΄"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/echoi/> ;
+    skos:prefLabel "Ήχος δεύτερος"@el,
+        "Echos defteros"@en ;
+    skos:scopeNote "Μαλακός χρωματικός."@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/echoi/> .
+
+<https://w3id.org/emcm/vocab/echoi/plagios-tetartou> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Πλ. Δ΄"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/echoi/> ;
+    skos:prefLabel "Πλάγιος του τετάρτου"@el,
+        "Plagios tetartos"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/echoi/> .
+
+<https://w3id.org/emcm/vocab/echoi/ichos-tetartos> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Δ΄"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/echoi/> ;
+    skos:prefLabel "Ήχος τέταρτος"@el,
+        "Echos tetartos"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/echoi/> .
+
+<https://w3id.org/emcm/vocab/echoi/varys> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Βαρύς"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/echoi/> ;
+    skos:prefLabel "Ήχος βαρύς"@el,
+        "Echos varys"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/echoi/> .
+
+<https://w3id.org/emcm/vocab/echoi/plagios-protou> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Πλ. Α΄"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/echoi/> ;
+    skos:prefLabel "Πλάγιος του πρώτου"@el,
+        "Plagios protos"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/echoi/> .
+
+<https://w3id.org/emcm/vocab/echoi/> a skos:ConceptScheme ;
+    dcterms:description "Οι βυζαντινοί ήχοι ως αναλυτικές κατηγορίες της προφορικής μουσικής πράξης, με τις επώνυμες μορφές τους ως στενότερες έννοιες. Η απόδοση στη δυτική σημειογραφία είναι προσεγγιστική. Το σχήμα δεν υποκαθιστά τη βυζαντινή θεωρία."@el,
+        "The Byzantine echoi as analytical categories of oral music practice, with their named forms as narrower concepts. Their rendering in Western notation is approximate; the scheme does not replace Byzantine theory."@en ;
+    dcterms:issued "2026-11-02"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-08"^^xsd:date ;
+    dcterms:title "Βυζαντινοί ήχοι"@el,
+        "Byzantine echoi"@en ;
+    owl:versionInfo "0.2.0-draft (2026-12-08)" ;
+    skos:hasTopConcept <https://w3id.org/emcm/vocab/echoi/ichos-defteros>,
+        <https://w3id.org/emcm/vocab/echoi/ichos-protos>,
+        <https://w3id.org/emcm/vocab/echoi/ichos-tetartos>,
+        <https://w3id.org/emcm/vocab/echoi/ichos-tritos>,
+        <https://w3id.org/emcm/vocab/echoi/plagios-defterou>,
+        <https://w3id.org/emcm/vocab/echoi/plagios-protou>,
+        <https://w3id.org/emcm/vocab/echoi/plagios-tetartou>,
+        <https://w3id.org/emcm/vocab/echoi/varys> .
+

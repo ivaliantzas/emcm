@@ -1,0 +1,36 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/emcm/vocab/attribution-modes/explicit> a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "Ο πληροφορητής αναφέρεται ρητά στο θέμα μέσα στο τμήμα."@el,
+        "The informant refers to the theme explicitly within the segment."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/attribution-modes/> ;
+    skos:prefLabel "Ρητή"@el,
+        "Explicit"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/attribution-modes/> .
+
+<https://w3id.org/emcm/vocab/attribution-modes/inferred> a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "Η θεματική συνάγεται από τον ερευνητή χωρίς ρητή αναφορά στο κείμενο. Η αιτιολόγηση καταγράφεται με P3 has note."@el,
+        "The theme is inferred by the researcher without explicit mention in the text; the reasoning is recorded with P3 has note."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/attribution-modes/> ;
+    skos:prefLabel "Συναγόμενη"@el,
+        "Inferred"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/attribution-modes/> .
+
+<https://w3id.org/emcm/vocab/attribution-modes/> a skos:ConceptScheme ;
+    dcterms:description "Ο τρόπος με τον οποίο τεκμηριώνεται μια απόδοση θεματικής (EM21): αν στηρίζεται σε ρητή αναφορά του πληροφορητή ή συνάγεται από τον ερευνητή. Για χρήση με P2 has type."@el,
+        "How a theme attribution (EM21) is grounded: on the informant's explicit reference or on the researcher's inference. For use with P2 has type."@en ;
+    dcterms:issued "2026-11-21"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-08"^^xsd:date ;
+    dcterms:title "Τρόποι απόδοσης"@el,
+        "Modes of attribution"@en ;
+    owl:versionInfo "1.1.0-draft (2026-12-08)" ;
+    skos:hasTopConcept <https://w3id.org/emcm/vocab/attribution-modes/explicit>,
+        <https://w3id.org/emcm/vocab/attribution-modes/inferred> .
+

@@ -1,0 +1,16 @@
+PREFIX emcm: <https://w3id.org/emcm/>
+PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX lrm: <http://iflastandards.info/ns/lrm/lrmoo/>
+PREFIX oa: <http://www.w3.org/ns/oa#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+# CQ4. Which recording event captured a performance, which record did it
+#      create, and where in the record is the performance located?
+SELECT ?perf ?recording ?record ?fragment WHERE {
+  ?perf a emcm:EM1_Music_Performance .
+  ?recording lrm:R81_recorded ?perf ; lrm:R17_created ?record .
+  ?record a ?recClass . VALUES ?recClass { emcm:EM10_Audio_Record emcm:EM11_Video_Record }
+  OPTIONAL { ?seg oa:hasBody ?perf ; oa:hasTarget ?t .
+             ?t oa:hasSource ?record ; oa:hasSelector/rdf:value ?fragment }
+}

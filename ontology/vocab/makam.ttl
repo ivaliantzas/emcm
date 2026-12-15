@@ -1,0 +1,271 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/emcm/vocab/makam/atzem-asiran> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Acem Aşiran"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/makam/> ;
+    skos:prefLabel "Ατζέμ-Ασιράν"@el,
+        "Acem Asiran"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/makam/> .
+
+<https://w3id.org/emcm/vocab/makam/atzemli-rast> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Acemli Rast"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/makam/> ;
+    skos:prefLabel "Ατζεμλί-Ραστ"@el,
+        "Acemli Rast"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/makam/> .
+
+<https://w3id.org/emcm/vocab/makam/begiati> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Beyati"@el ;
+    skos:closeMatch <https://w3id.org/emcm/vocab/echoi/ichos-protos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/makam/> ;
+    skos:prefLabel "Μπεγιατί"@el,
+        "Beyati"@en ;
+    skos:relatedMatch <https://w3id.org/emcm/vocab/echoi/plagios-protou> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/makam/> .
+
+<https://w3id.org/emcm/vocab/makam/bouselik> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Buselik"@el,
+        "Nahawand"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/makam/> ;
+    skos:prefLabel "Μπουσελίκ"@el,
+        "Buselik"@en ;
+    skos:relatedMatch <https://w3id.org/emcm/vocab/echoi/ichos-tetartos>,
+        <https://w3id.org/emcm/vocab/echoi/plagios-tetartou> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/makam/> .
+
+<https://w3id.org/emcm/vocab/makam/chitzaz> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Hicaz"@el,
+        "Hijaz"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/makam/> ;
+    skos:prefLabel "Χιτζάζ"@el,
+        "Hicaz"@en ;
+    skos:relatedMatch <https://w3id.org/emcm/vocab/echoi/ichos-defteros>,
+        <https://w3id.org/emcm/vocab/echoi/plagios-defterou> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/makam/> .
+
+<https://w3id.org/emcm/vocab/makam/chitzazkar> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Hicazkâr"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/makam/> ;
+    skos:prefLabel "Χιτζαζκάρ"@el,
+        "Hicazkâr"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/makam/> .
+
+<https://w3id.org/emcm/vocab/makam/choumagioun> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Hümayun"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/makam/> ;
+    skos:prefLabel "Χουμαγιούν"@el,
+        "Hümayun"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/makam/> .
+
+<https://w3id.org/emcm/vocab/makam/chouseini> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Hüseyni"@el ;
+    skos:closeMatch <https://w3id.org/emcm/vocab/echoi/ichos-protos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/makam/> ;
+    skos:prefLabel "Χουσεϊνί"@el,
+        "Hüseyni"@en ;
+    skos:relatedMatch <https://w3id.org/emcm/vocab/echoi/plagios-protou> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/makam/> .
+
+<https://w3id.org/emcm/vocab/makam/irak> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Irak"@el ;
+    skos:closeMatch <https://w3id.org/emcm/vocab/echoi/legetos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/makam/> ;
+    skos:prefLabel "Ιράκ"@el,
+        "Irak"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/makam/> .
+
+<https://w3id.org/emcm/vocab/makam/karsigiar> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Karcığar"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/makam/> ;
+    skos:prefLabel "Καρσιγιάρ"@el,
+        "Karcığar"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/makam/> .
+
+<https://w3id.org/emcm/vocab/makam/kiournti> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Kurd"@el,
+        "Kürdi"@el ;
+    skos:closeMatch <https://w3id.org/emcm/vocab/echoi/plagios-protou> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/makam/> ;
+    skos:prefLabel "Κιουρντί"@el,
+        "Kürdi"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/makam/> .
+
+<https://w3id.org/emcm/vocab/makam/machour> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Mahur"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/makam/> ;
+    skos:prefLabel "Μαχούρ"@el,
+        "Mahur"@en ;
+    skos:relatedMatch <https://w3id.org/emcm/vocab/echoi/ichos-tritos>,
+        <https://w3id.org/emcm/vocab/echoi/varys> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/makam/> .
+
+<https://w3id.org/emcm/vocab/makam/neva> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Neva"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/makam/> ;
+    skos:prefLabel "Νεβά"@el,
+        "Neva"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/makam/> .
+
+<https://w3id.org/emcm/vocab/makam/neveser> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Neveser"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/makam/> ;
+    skos:prefLabel "Νεβεσέρ"@el,
+        "Neveser"@en ;
+    skos:relatedMatch <https://w3id.org/emcm/vocab/echoi/plagios-tetartou> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/makam/> .
+
+<https://w3id.org/emcm/vocab/makam/nichavent> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Nihavend"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/makam/> ;
+    skos:prefLabel "Νιχαβέντ"@el,
+        "Nihavend"@en ;
+    skos:relatedMatch <https://w3id.org/emcm/vocab/echoi/ichos-tetartos>,
+        <https://w3id.org/emcm/vocab/echoi/plagios-tetartou> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/makam/> .
+
+<https://w3id.org/emcm/vocab/makam/nikriz> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Nikris"@el,
+        "Nikriz"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/makam/> ;
+    skos:prefLabel "Νικρίζ"@el,
+        "Nikriz"@en ;
+    skos:relatedMatch <https://w3id.org/emcm/vocab/echoi/plagios-tetartou> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/makam/> .
+
+<https://w3id.org/emcm/vocab/makam/nisampour> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Nişabur"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/makam/> ;
+    skos:prefLabel "Νισαμπούρ"@el,
+        "Nişabur"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/makam/> .
+
+<https://w3id.org/emcm/vocab/makam/ousak> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Uşşak"@el ;
+    skos:closeMatch <https://w3id.org/emcm/vocab/echoi/ichos-protos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/makam/> ;
+    skos:prefLabel "Ουσάκ (μακάμ)"@el,
+        "Uşşak"@en ;
+    skos:relatedMatch <https://w3id.org/emcm/vocab/echoi/plagios-protou> ;
+    skos:scopeNote "Το μακάμ ουσάκ δεν ταυτίζεται με τον ομώνυμο δρόμο της λαϊκής πράξης, του οποίου το συγγενικό μακάμ είναι το κιουρντί."@el,
+        "The makam uşşak is not the same as the dromos of the same name in popular practice, whose related makam is kürdi."@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/makam/> .
+
+<https://w3id.org/emcm/vocab/makam/ouzal> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Uzzal"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/makam/> ;
+    skos:prefLabel "Ουζάλ"@el,
+        "Uzzal"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/makam/> .
+
+<https://w3id.org/emcm/vocab/makam/rast> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Rast"@el ;
+    skos:closeMatch <https://w3id.org/emcm/vocab/echoi/plagios-tetartou> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/makam/> ;
+    skos:prefLabel "Ραστ"@el,
+        "Rast"@en ;
+    skos:relatedMatch <https://w3id.org/emcm/vocab/echoi/ichos-tetartos> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/makam/> .
+
+<https://w3id.org/emcm/vocab/makam/sampa> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Saba"@el ;
+    skos:closeMatch <https://w3id.org/emcm/vocab/echoi/plagios-protou> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/makam/> ;
+    skos:prefLabel "Σαμπά"@el,
+        "Saba"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/makam/> .
+
+<https://w3id.org/emcm/vocab/makam/sampa-kiournti> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Saba Kürdi"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/makam/> ;
+    skos:prefLabel "Σαμπά-Κιουρντί"@el,
+        "Saba Kürdi"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/makam/> .
+
+<https://w3id.org/emcm/vocab/makam/segkiach> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Segâh"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/makam/> ;
+    skos:prefLabel "Σεγκιάχ"@el,
+        "Segâh"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/makam/> .
+
+<https://w3id.org/emcm/vocab/makam/souzinak> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Suzinak"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/makam/> ;
+    skos:prefLabel "Σουζινάκ"@el,
+        "Suzinak"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/makam/> .
+
+<https://w3id.org/emcm/vocab/makam/tsargkiach> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Ajam"@el,
+        "Çârgâh"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/makam/> ;
+    skos:prefLabel "Τσαργκιάχ"@el,
+        "Çârgâh"@en ;
+    skos:relatedMatch <https://w3id.org/emcm/vocab/echoi/ichos-tritos>,
+        <https://w3id.org/emcm/vocab/echoi/varys> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/makam/> .
+
+<https://w3id.org/emcm/vocab/makam/> a skos:ConceptScheme ;
+    dcterms:description "Τα αραβοτουρκικά μακάμ ως παράλληλο σύστημα αναφοράς των δρόμων της ελληνικής λαϊκής πράξης. Η μεταφορά στο δυτικό σύστημα είναι κατά προσέγγιση (διαφορετικοί χορδισμοί, διαστήματα κομμάτων). Οι συνδέσεις με τους ήχους δηλώνονται μόνο ως closeMatch/relatedMatch, ποτέ exactMatch."@el,
+        "The Arab-Turkish makamlar as a parallel reference system for the dromoi of Greek popular practice. Transfer to the Western system is approximate (different tunings, comma intervals); links to the echoi are stated only as closeMatch or relatedMatch, never exactMatch."@en ;
+    dcterms:issued "2026-11-02"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-08"^^xsd:date ;
+    dcterms:title "Αραβοτουρκικά μακάμ"@el,
+        "Arab-Turkish makamlar"@en ;
+    owl:versionInfo "0.2.0-draft (2026-12-08)" ;
+    skos:hasTopConcept <https://w3id.org/emcm/vocab/makam/atzem-asiran>,
+        <https://w3id.org/emcm/vocab/makam/atzemli-rast>,
+        <https://w3id.org/emcm/vocab/makam/begiati>,
+        <https://w3id.org/emcm/vocab/makam/bouselik>,
+        <https://w3id.org/emcm/vocab/makam/chitzaz>,
+        <https://w3id.org/emcm/vocab/makam/chitzazkar>,
+        <https://w3id.org/emcm/vocab/makam/choumagioun>,
+        <https://w3id.org/emcm/vocab/makam/chouseini>,
+        <https://w3id.org/emcm/vocab/makam/irak>,
+        <https://w3id.org/emcm/vocab/makam/karsigiar>,
+        <https://w3id.org/emcm/vocab/makam/kiournti>,
+        <https://w3id.org/emcm/vocab/makam/machour>,
+        <https://w3id.org/emcm/vocab/makam/neva>,
+        <https://w3id.org/emcm/vocab/makam/neveser>,
+        <https://w3id.org/emcm/vocab/makam/nichavent>,
+        <https://w3id.org/emcm/vocab/makam/nikriz>,
+        <https://w3id.org/emcm/vocab/makam/nisampour>,
+        <https://w3id.org/emcm/vocab/makam/ousak>,
+        <https://w3id.org/emcm/vocab/makam/ouzal>,
+        <https://w3id.org/emcm/vocab/makam/rast>,
+        <https://w3id.org/emcm/vocab/makam/sampa>,
+        <https://w3id.org/emcm/vocab/makam/sampa-kiournti>,
+        <https://w3id.org/emcm/vocab/makam/segkiach>,
+        <https://w3id.org/emcm/vocab/makam/souzinak>,
+        <https://w3id.org/emcm/vocab/makam/tsargkiach> .
+

@@ -1,0 +1,19 @@
+PREFIX emcm: <https://w3id.org/emcm/>
+PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX lrm: <http://iflastandards.info/ns/lrm/lrmoo/>
+PREFIX oa: <http://www.w3.org/ns/oa#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+# CQ9. Which modal/metric analyses (EM23) exist for a performance,
+#      by whom and with which method?
+SELECT ?perf ?characteristic ?value ?analyst ?method ?mode WHERE {
+  ?obs a emcm:EM23_Musical_Observation ;
+       crm:P140_assigned_attribute_to ?perf ;
+       crm:P177_assigned_property_of_type ?characteristic ;
+       crm:P141_assigned ?value .
+  ?perf a emcm:EM1_Music_Performance .
+  OPTIONAL { ?obs crm:P14_carried_out_by ?analyst }
+  OPTIONAL { ?obs crm:P33_used_specific_technique ?method }
+  OPTIONAL { ?obs crm:P2_has_type ?mode }
+}

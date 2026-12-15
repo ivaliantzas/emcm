@@ -1,0 +1,109 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix emcm: <https://w3id.org/emcm/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/emcm/vocab/characteristic-types/dance> a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "Ο χορός με τον οποίο ταυτίζεται ή συνδέεται η επιτέλεση."@el,
+        "The dance with which the performance is identified or associated."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/characteristic-types/> ;
+    skos:prefLabel "Χορός"@el,
+        "Dance"@en ;
+    skos:scopeNote "Τιμή από το σχήμα dances/."@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/characteristic-types/> .
+
+<https://w3id.org/emcm/vocab/characteristic-types/metre> a crm:E55_Type,
+        skos:Concept ;
+    rdfs:seeAlso emcm:EMP6_has_metre ;
+    skos:definition "Το μέτρο ή το ρυθμικό σχήμα (π.χ. 7/8 σε 3+2+2)."@el,
+        "The metre or rhythmic pattern (e.g. 7/8 as 3+2+2)."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/characteristic-types/> ;
+    skos:prefLabel "Μέτρο / ρυθμικό σχήμα"@el,
+        "Metre / rhythmic pattern"@en ;
+    skos:scopeNote "Τιμή από το σχήμα rhythms-meters/."@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/characteristic-types/> .
+
+<https://w3id.org/emcm/vocab/characteristic-types/mode> a crm:E55_Type,
+        skos:Concept ;
+    rdfs:seeAlso emcm:EMP5_has_mode ;
+    skos:definition "Ο τρόπος, ο δρόμος, ο ήχος ή το μακάμ της επιτέλεσης ή του έργου."@el,
+        "The mode, dromos, echos or makam of the performance or the work."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/characteristic-types/> ;
+    skos:prefLabel "Τροπικός χαρακτηρισμός"@el,
+        "Modal characterisation"@en ;
+    skos:scopeNote "Τιμή από τα σχήματα modes/ (κεντρικό), dromoi/, echoi/, makam/ (ενιαία λίστα modal-picklist)."@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/characteristic-types/> .
+
+<https://w3id.org/emcm/vocab/characteristic-types/performance-type> a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "Ο τρόπος εκτέλεσης (κλιμακωτό, αμανές, ελεύθερου ρυθμού κ.λπ.)."@el,
+        "The manner of performance (cumulative, amanes, free rhythm, etc.)."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/characteristic-types/> ;
+    skos:prefLabel "Τρόπος εκτέλεσης"@el,
+        "Performance type"@en ;
+    skos:scopeNote "Τιμή από το σχήμα performance-types/."@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/characteristic-types/> .
+
+<https://w3id.org/emcm/vocab/characteristic-types/tempo> a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "Η ρυθμική αγωγή της επιτέλεσης. Χαρακτηριστικό μόνο της επιτέλεσης."@el,
+        "The tempo of the performance; a characteristic of the performance only."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/characteristic-types/> ;
+    skos:prefLabel "Τέμπο"@el,
+        "Tempo"@en ;
+    skos:scopeNote "Τιμή ως E54 Dimension με P90 (αριθμός) και P91 (μονάδα, π.χ. BPM)."@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/characteristic-types/> .
+
+<https://w3id.org/emcm/vocab/characteristic-types/theme> a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "Η θεματική που αποδίδεται σε τμήμα συνέντευξης (EM21)."@el,
+        "The theme attributed to an interview segment (EM21)."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/characteristic-types/> ;
+    skos:prefLabel "Θεματική"@el,
+        "Theme"@en ;
+    skos:scopeNote "Τιμή από το σχήμα themes/."@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/characteristic-types/> .
+
+<https://w3id.org/emcm/vocab/characteristic-types/tonal-base> a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "Ο θεμέλιος φθόγγος της επιτέλεσης. Μεταβάλλεται από επιτέλεση σε επιτέλεση (εύρος φωνής, δακτυλοθεσία) και δεν αποδίδεται στο έργο."@el,
+        "The tonal base of the performance; it varies from performance to performance (vocal range, fingering) and is not attributed to the work."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/characteristic-types/> ;
+    skos:prefLabel "Τονική βάση"@el,
+        "Tonal base"@en ;
+    skos:scopeNote "Τιμή από το σχήμα tonal-bases/."@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/characteristic-types/> .
+
+<https://w3id.org/emcm/vocab/characteristic-types/tune-type> a crm:E55_Type,
+        skos:Concept ;
+    rdfs:seeAlso emcm:EMP7_has_tune_type ;
+    skos:definition "Το είδος του οργανικού σκοπού."@el,
+        "The type of the instrumental tune."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/characteristic-types/> ;
+    skos:prefLabel "Είδος σκοπού"@el,
+        "Tune type"@en ;
+    skos:scopeNote "Τιμή από το σχήμα tune-types/."@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/characteristic-types/> .
+
+<https://w3id.org/emcm/vocab/characteristic-types/> a skos:ConceptScheme ;
+    dcterms:description "Το είδος του χαρακτηριστικού που αποδίδεται σε μια μουσικολογική παρατήρηση (EM23) ή σε μια απόδοση θεματικής (EM21), για χρήση με P177 assigned property of type. Όπου υπάρχει αντίστοιχη ιδιότητα συντόμευσης του EMCM, η έννοια παραπέμπει σε αυτήν (rdfs:seeAlso). Η σημείωση εμβέλειας ορίζει από ποιο σχήμα λαμβάνεται η τιμή (P141)."@el,
+        "The kind of characteristic assigned in a musical observation (EM23) or a theme attribution (EM21), for use with P177 assigned property of type. Where an EMCM shortcut property exists, the concept points to it (rdfs:seeAlso); the scope note names the scheme the value (P141) is taken from."@en ;
+    dcterms:issued "2026-11-21"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-08"^^xsd:date ;
+    dcterms:title "Είδη χαρακτηριστικού"@el,
+        "Characteristic types"@en ;
+    owl:versionInfo "1.1.0-draft (2026-12-08)" ;
+    skos:hasTopConcept <https://w3id.org/emcm/vocab/characteristic-types/dance>,
+        <https://w3id.org/emcm/vocab/characteristic-types/metre>,
+        <https://w3id.org/emcm/vocab/characteristic-types/mode>,
+        <https://w3id.org/emcm/vocab/characteristic-types/performance-type>,
+        <https://w3id.org/emcm/vocab/characteristic-types/tempo>,
+        <https://w3id.org/emcm/vocab/characteristic-types/theme>,
+        <https://w3id.org/emcm/vocab/characteristic-types/tonal-base>,
+        <https://w3id.org/emcm/vocab/characteristic-types/tune-type> .
+

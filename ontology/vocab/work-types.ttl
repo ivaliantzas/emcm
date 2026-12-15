@@ -1,0 +1,98 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/emcm/vocab/work-types/collection/proelefsi> a skos:Collection ;
+    skos:member <https://w3id.org/emcm/vocab/work-types/eponymo-laiko-ergo>,
+        <https://w3id.org/emcm/vocab/work-types/logio-ergo>,
+        <https://w3id.org/emcm/vocab/work-types/proforikos-typos> ;
+    skos:prefLabel "Προέλευση έργου"@el,
+        "Origin of the work"@en .
+
+<https://w3id.org/emcm/vocab/work-types/organikos-skopos-chorevomenos> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Χορευτικός σκοπός"@el ;
+    skos:broader <https://w3id.org/emcm/vocab/work-types/organikos-skopos> ;
+    skos:definition "Οργανικός σκοπός του οποίου η καθιερωμένη χρήση στο ρεπερτόριο είναι ο χορός, σε αντιδιαστολή προς τον σκοπό ακροάσεως – ταξίμι, τακίμι, σκοπός της τάβλας ή της πομπής."@el,
+        "An instrumental tune whose established use in the repertoire is dance, as opposed to a tune for listening (taksim, takimi, table or processional tune)."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/work-types/> ;
+    skos:prefLabel "Οργανικός σκοπός που χορεύεται"@el,
+        "Danced instrumental tune"@en ;
+    skos:related <https://w3id.org/emcm/vocab/performance-types/chorevtikou-rythmou> ;
+    skos:scopeNote "Χαρακτηρίζει το έργο, όχι τη μεμονωμένη επιτέλεση. Βλ. τη σημείωση της έννοιας «τραγούδι που χορεύεται»."@el .
+
+<https://w3id.org/emcm/vocab/work-types/tragoudi-chorevomeno> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Τραγούδι του χορού"@el ;
+    skos:broader <https://w3id.org/emcm/vocab/work-types/tragoudi> ;
+    skos:definition "Τραγούδι του οποίου η καθιερωμένη χρήση στο ρεπερτόριο είναι ο χορός – το τραγούδι του χορού, σε αντιδιαστολή προς το τραγούδι της τάβλας, του δρόμου ή της εργασίας."@el,
+        "A song whose established use in the repertoire is dance: the song of the dance, as opposed to the song of the table, the road or work."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/work-types/> ;
+    skos:prefLabel "Τραγούδι που χορεύεται"@el,
+        "Danced song"@en ;
+    skos:related <https://w3id.org/emcm/vocab/performance-types/chorevtikou-rythmou> ;
+    skos:scopeNote "Χαρακτηρίζει το έργο, όχι τη μεμονωμένη επιτέλεση. Η δήλωση ότι μια συγκεκριμένη επιτέλεση ήταν χορευτική γίνεται χωριστά, με crm:P2_has_type προς <https://w3id.org/emcm/vocab/performance-types/chorevtikou-rythmou>. Τα δύο δεν αποκλείουν το ένα το άλλο: ένα τραγούδι του χορού μπορεί να επιτελεστεί καθιστικό."@el .
+
+<https://w3id.org/emcm/vocab/work-types/eponymo-laiko-ergo> a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "Νεότερο λαϊκό ή δημοτικότροπο έργο με γνωστό συνθέτη ή στιχουργό (F27 Δημιουργία Έργου)."@el,
+        "A recent popular or folk-style work with a known composer or lyricist (F27 Work Creation)."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/work-types/> ;
+    skos:prefLabel "Έργο επώνυμου λαϊκού δημιουργού"@el,
+        "Work by a named popular author"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/work-types/> .
+
+<https://w3id.org/emcm/vocab/work-types/logio-ergo> a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "Έργο λόγιας μουσικής με γνωστό συνθέτη (F27 Δημιουργία Έργου)."@el,
+        "A work of art music with a known composer (F27 Work Creation)."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/work-types/> ;
+    skos:prefLabel "Έργο λόγιας μουσικής"@el,
+        "Art-music work"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/work-types/> .
+
+<https://w3id.org/emcm/vocab/work-types/organikos-skopos> a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "Μουσικό έργο χωρίς στίχο, που επιτελείται αποκλειστικά με όργανα."@el,
+        "A musical work without lyrics, performed by instruments only."@en ;
+    skos:exactMatch <https://w3id.org/emcm/vocab/tune-types/organikos-skopos> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/work-types/> ;
+    skos:prefLabel "Οργανικός σκοπός"@el,
+        "Instrumental tune"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/work-types/> .
+
+<https://w3id.org/emcm/vocab/work-types/proforikos-typos> a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "Έργο του προφορικού ρεπερτορίου που ταυτοποιείται εκ των υστέρων από τις επιτελέσεις του, χωρίς γνωστό δημιουργό και σταθερό κείμενο αναφοράς."@el,
+        "A work of the oral repertoire identified after the fact from its performances, without a known creator or a fixed reference text."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/work-types/> ;
+    skos:prefLabel "Τύπος προφορικής παράδοσης"@el,
+        "Oral-tradition type"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/work-types/> .
+
+<https://w3id.org/emcm/vocab/work-types/tragoudi> a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "Μουσικό έργο με στίχο, που επιτελείται φωνητικά, με ή χωρίς οργανική συνοδεία."@el,
+        "A musical work with lyrics, performed vocally, with or without instrumental accompaniment."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/work-types/> ;
+    skos:prefLabel "Τραγούδι"@el,
+        "Song"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/work-types/> .
+
+<https://w3id.org/emcm/vocab/work-types/> a skos:ConceptScheme ;
+    dcterms:description "Η θεμελιώδης διάκριση φωνητικού και οργανικού έργου, για χρήση με crm:P2_has_type πάνω σε emcm:EM3_Music_Work. Ο άξονας αυτός είναι ανεξάρτητος από την ταξινόμηση κατά την εκτέλεση (χορευτικού ή ελεύθερου ρυθμού), από το γένος του χορού και από το κοινωνικοπολιτισμικό είδος."@el,
+        "The basic distinction between vocal and instrumental work, for use with P2 has type on EM3 Music Work. This axis is independent of the classification by performance, of the dance genre and of the sociocultural genre."@en ;
+    dcterms:issued "2026-09-12"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-08"^^xsd:date ;
+    dcterms:title "Είδος μουσικού έργου"@el,
+        "Music work type"@en ;
+    owl:versionInfo "1.3.0-draft (2026-12-08)" ;
+    skos:hasTopConcept <https://w3id.org/emcm/vocab/work-types/eponymo-laiko-ergo>,
+        <https://w3id.org/emcm/vocab/work-types/logio-ergo>,
+        <https://w3id.org/emcm/vocab/work-types/organikos-skopos>,
+        <https://w3id.org/emcm/vocab/work-types/proforikos-typos>,
+        <https://w3id.org/emcm/vocab/work-types/tragoudi> .
+

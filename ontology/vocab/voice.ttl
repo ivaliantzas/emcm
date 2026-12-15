@@ -1,0 +1,36 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/emcm/vocab/voice/foni> a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "Η ανθρώπινη φωνή ως μέσο μουσικής επιτέλεσης (τραγούδι, ισοκράτημα, φωνητικοί αυτοσχεδιασμοί)."@el,
+        "The human voice as a medium of musical performance (singing, drone singing, vocal improvisation)."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/voice/> ;
+    skos:prefLabel "Φωνή"@el,
+        "Voice"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/voice/> .
+
+<https://w3id.org/emcm/vocab/voice/sfyrigma> a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "Μελωδική παραγωγή ήχου με σφύριγμα, χωρίς όργανο."@el,
+        "Melodic sound produced by whistling, without an instrument."@en ;
+    skos:inScheme <https://w3id.org/emcm/vocab/voice/> ;
+    skos:prefLabel "Σφύριγμα"@el,
+        "Whistling"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/voice/> .
+
+<https://w3id.org/emcm/vocab/voice/> a skos:ConceptScheme ;
+    dcterms:description "Μέσα επιτέλεσης που δεν είναι όργανα-αντικείμενα, για χρήση με την EMCM EMP9 δίπλα στις έννοιες του θησαυρού HFI. Σε τεκμηριωμένη επιτέλεση η φωνή και το σφύριγμα δηλώνονται μέσω του ρόλου του συμμετέχοντος (σχήμα ρόλων), όχι με P125."@el,
+        "Media of performance that are not instrument objects, for use with EMCM EMP9 alongside the HFI thesaurus. In a documented performance, voice and whistling are stated through the participant role (roles scheme), not with P125."@en ;
+    dcterms:issued "2026-11-21"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-08"^^xsd:date ;
+    dcterms:title "Φωνητικά μέσα επιτέλεσης"@el,
+        "Vocal media of performance"@en ;
+    owl:versionInfo "1.1.0-draft (2026-12-08)" ;
+    skos:hasTopConcept <https://w3id.org/emcm/vocab/voice/foni>,
+        <https://w3id.org/emcm/vocab/voice/sfyrigma> .
+

@@ -1,0 +1,16 @@
+PREFIX emcm: <https://w3id.org/emcm/>
+PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX lrm: <http://iflastandards.info/ns/lrm/lrmoo/>
+PREFIX oa: <http://www.w3.org/ns/oa#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+# CQ8. Which kinship relations of a type link persons, and on what evidence?
+SELECT ?relation ?type ?p1 ?p2 ?segment WHERE {
+  ?relation a emcm:EM28_Kinship_Relation ;
+            emcm:EMP12_has_relation_type ?type ;
+            emcm:EMP11_has_relation_participant ?p1 , ?p2 .
+  FILTER(STR(?p1) < STR(?p2))
+  OPTIONAL { ?claim crm:P140_assigned_attribute_to ?relation ;
+                    crm:P17_was_motivated_by ?segment }
+}

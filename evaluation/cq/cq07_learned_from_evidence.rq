@@ -1,0 +1,16 @@
+PREFIX emcm: <https://w3id.org/emcm/>
+PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX lrm: <http://iflastandards.info/ns/lrm/lrmoo/>
+PREFIX oa: <http://www.w3.org/ns/oa#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+# CQ7. Who learned from whom (EMP10), and which interview segment attests it?
+SELECT ?pupil ?teacher ?claim ?segment WHERE {
+  ?pupil emcm:EMP10_learned_from ?teacher .
+  OPTIONAL { ?claim crm:P140_assigned_attribute_to ?pupil ;
+                    crm:P177_assigned_property_of_type emcm:EMP10_learned_from ;
+                    crm:P141_assigned ?teacher ;
+                    crm:P17_was_motivated_by ?segment .
+             ?segment a emcm:EM21_Interview_Segment }
+}

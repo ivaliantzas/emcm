@@ -1,0 +1,240 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/emcm/vocab/dromoi/chitzaz-fysiki-ekti> a crm:E55_Type,
+        skos:Concept ;
+    skos:broader <https://w3id.org/emcm/vocab/dromoi/chitzaz> ;
+    skos:closeMatch <https://w3id.org/emcm/vocab/makam/chitzaz> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dromoi/> ;
+    skos:prefLabel "Χιτζάζ με φυσική έκτη"@el,
+        "Hijaz with natural sixth"@en ;
+    skos:relatedMatch <https://w3id.org/emcm/vocab/echoi/plagios-defterou> .
+
+<https://w3id.org/emcm/vocab/dromoi/collection-armonikoi-elassones> a skos:Collection ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dromoi/> ;
+    skos:member <https://w3id.org/emcm/vocab/dromoi/armoniko-minore>,
+        <https://w3id.org/emcm/vocab/dromoi/niavent> ;
+    skos:prefLabel "Αρμονικοί ελάσσονες (Γ)"@el,
+        "Harmonic minor (C)"@en .
+
+<https://w3id.org/emcm/vocab/dromoi/collection-chromatikoi-elassones> a skos:Collection ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dromoi/> ;
+    skos:member <https://w3id.org/emcm/vocab/dromoi/karsigiar>,
+        <https://w3id.org/emcm/vocab/dromoi/poimeniki>,
+        <https://w3id.org/emcm/vocab/dromoi/sampa> ;
+    skos:prefLabel "Χρωματικοί ελάσσονες (Ε)"@el,
+        "Chromatic minor (E)"@en .
+
+<https://w3id.org/emcm/vocab/dromoi/collection-chromatikoi-meizones> a skos:Collection ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dromoi/> ;
+    skos:member <https://w3id.org/emcm/vocab/dromoi/chitzaz>,
+        <https://w3id.org/emcm/vocab/dromoi/chitzazkar> ;
+    skos:prefLabel "Χρωματικοί μείζονες (Β)"@el,
+        "Chromatic major (B)"@en .
+
+<https://w3id.org/emcm/vocab/dromoi/collection-diatonikoi-elassones> a skos:Collection ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dromoi/> ;
+    skos:member <https://w3id.org/emcm/vocab/dromoi/diatoniko-minore>,
+        <https://w3id.org/emcm/vocab/dromoi/kiourdi>,
+        <https://w3id.org/emcm/vocab/dromoi/ousak> ;
+    skos:prefLabel "Διατονικοί ελάσσονες (Δ)"@el,
+        "Diatonic minor (D)"@en .
+
+<https://w3id.org/emcm/vocab/dromoi/collection-meizones> a skos:Collection ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dromoi/> ;
+    skos:member <https://w3id.org/emcm/vocab/dromoi/matzore>,
+        <https://w3id.org/emcm/vocab/dromoi/rast>,
+        <https://w3id.org/emcm/vocab/dromoi/souzinak> ;
+    skos:prefLabel "Μείζονες (Α)"@el,
+        "Major (A)"@en .
+
+<https://w3id.org/emcm/vocab/dromoi/peiraiotikos> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Πειραιώτικη"@el ;
+    skos:broader <https://w3id.org/emcm/vocab/dromoi/chitzazkar> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dromoi/> ;
+    skos:prefLabel "Πειραιώτικος"@el,
+        "Peiraiotikos"@en .
+
+<https://w3id.org/emcm/vocab/dromoi/melodiko-minore> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Μελωδική ελάσσων"@el ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dromoi/> ;
+    skos:prefLabel "Μελωδικό μινόρε"@el,
+        "Melodic minor"@en ;
+    skos:related <https://w3id.org/emcm/vocab/dromoi/armoniko-minore>,
+        <https://w3id.org/emcm/vocab/dromoi/diatoniko-minore> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dromoi/> .
+
+<https://w3id.org/emcm/vocab/dromoi/karsigiar> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Δωρική Ελάσσων ελαττωμένης 5ης (Ε3)"@el ;
+    skos:closeMatch <https://w3id.org/emcm/vocab/makam/karsigiar> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dromoi/> ;
+    skos:prefLabel "Καρσιγιάρ"@el,
+        "Karsigiar"@en ;
+    skos:relatedMatch <https://w3id.org/emcm/vocab/echoi/defteroprotos> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dromoi/> .
+
+<https://w3id.org/emcm/vocab/dromoi/kiourdi> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Δωρική Ελάσσων (Δ3)"@el,
+        "Κιουρντί"@el ;
+    skos:closeMatch <https://w3id.org/emcm/vocab/makam/chouseini>,
+        <https://w3id.org/emcm/vocab/makam/neva> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dromoi/> ;
+    skos:prefLabel "Κιουρδί"@el,
+        "Kiourdi"@en ;
+    skos:relatedMatch <https://w3id.org/emcm/vocab/echoi/ichos-protos> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dromoi/> .
+
+<https://w3id.org/emcm/vocab/dromoi/matzore> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Μείζων"@el,
+        "Μείζων κλίμακα (Α1)"@el,
+        "Μείζων τρόπος"@el ;
+    skos:closeMatch <https://w3id.org/emcm/vocab/makam/machour> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dromoi/> ;
+    skos:prefLabel "Ματζόρε"@el,
+        "Matzore (major)"@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dromoi/> .
+
+<https://w3id.org/emcm/vocab/dromoi/niavent> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Αρμονική Ελάσσων αυξημένης 4ης (Γ2)"@el,
+        "Νεβεσέρ"@el ;
+    skos:closeMatch <https://w3id.org/emcm/vocab/makam/neveser> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dromoi/> ;
+    skos:prefLabel "Νιαβέντ"@el,
+        "Niavent"@en ;
+    skos:relatedMatch <https://w3id.org/emcm/vocab/echoi/plagios-defterou> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dromoi/> .
+
+<https://w3id.org/emcm/vocab/dromoi/ousak> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Φρυγική Ελάσσων (Δ2)"@el ;
+    skos:closeMatch <https://w3id.org/emcm/vocab/makam/kiournti> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dromoi/> ;
+    skos:prefLabel "Ουσάκ"@el,
+        "Ousak"@en ;
+    skos:relatedMatch <https://w3id.org/emcm/vocab/echoi/plagios-protou-skliros> ;
+    skos:scopeNote "Ο δρόμος ουσάκ δεν ταυτίζεται με το ομώνυμο μακάμ. Το συγγενικό του μακάμ είναι το κιουρντί."@el,
+        "The dromos ousak is not the same as the makam of the same name. Its related makam is kürdi."@en ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dromoi/> .
+
+<https://w3id.org/emcm/vocab/dromoi/poimeniki> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Δωρική Ελάσσων αυξημένης 4ης (Ε2)"@el,
+        "Ρουμανική"@el ;
+    skos:closeMatch <https://w3id.org/emcm/vocab/makam/nikriz> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dromoi/> ;
+    skos:prefLabel "Ποιμενική"@el,
+        "Poimeniki"@en ;
+    skos:relatedMatch <https://w3id.org/emcm/vocab/echoi/plagios-tetartou-chromatikos> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dromoi/> .
+
+<https://w3id.org/emcm/vocab/dromoi/rast> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Ιωνική/Μιξολυδική ή Υπερμείζων (Α2)"@el ;
+    skos:closeMatch <https://w3id.org/emcm/vocab/makam/rast> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dromoi/> ;
+    skos:prefLabel "Ραστ"@el,
+        "Rast"@en ;
+    skos:relatedMatch <https://w3id.org/emcm/vocab/echoi/plagios-tetartou> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dromoi/> .
+
+<https://w3id.org/emcm/vocab/dromoi/sampa> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Αιολική Ελάσσων ελαττωμένης 4ης (Ε1)"@el,
+        "Σαμπάχ"@el ;
+    skos:closeMatch <https://w3id.org/emcm/vocab/makam/sampa> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dromoi/> ;
+    skos:prefLabel "Σαμπά"@el,
+        "Sampa (Saba)"@en ;
+    skos:relatedMatch <https://w3id.org/emcm/vocab/echoi/plagios-protou-difonos-fthorikos> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dromoi/> .
+
+<https://w3id.org/emcm/vocab/dromoi/souzinak> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Αρμονική Μείζων (Α3)"@el,
+        "Σεγκιάχ"@el,
+        "Ταμπαχανιώτικος"@el ;
+    skos:closeMatch <https://w3id.org/emcm/vocab/makam/souzinak> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dromoi/> ;
+    skos:prefLabel "Σουζινάκ"@el,
+        "Souzinak"@en ;
+    skos:relatedMatch <https://w3id.org/emcm/vocab/echoi/plagios-tetartou> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dromoi/> .
+
+<https://w3id.org/emcm/vocab/dromoi/armoniko-minore> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Αρμονική Ελάσσων (Γ1)"@el,
+        "Μινόρε"@el ;
+    skos:closeMatch <https://w3id.org/emcm/vocab/makam/nichavent> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dromoi/> ;
+    skos:prefLabel "Αρμονικό μινόρε"@el,
+        "Harmonic minor (minore)"@en ;
+    skos:relatedMatch <https://w3id.org/emcm/vocab/echoi/tetartos-skliros> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dromoi/> .
+
+<https://w3id.org/emcm/vocab/dromoi/chitzaz> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Φρυγική Μείζων (Β1)"@el ;
+    skos:closeMatch <https://w3id.org/emcm/vocab/makam/choumagioun> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dromoi/> ;
+    skos:prefLabel "Χιτζάζ"@el,
+        "Hitzaz"@en ;
+    skos:relatedMatch <https://w3id.org/emcm/vocab/echoi/plagios-defterou> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dromoi/> .
+
+<https://w3id.org/emcm/vocab/dromoi/chitzazkar> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Διπλή Αρμονική Μείζων (Β2)"@el,
+        "Χιτζασκιάρ"@el ;
+    skos:closeMatch <https://w3id.org/emcm/vocab/makam/chitzazkar> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dromoi/> ;
+    skos:prefLabel "Χιτζαζκάρ"@el,
+        "Hitzazkar"@en ;
+    skos:relatedMatch <https://w3id.org/emcm/vocab/echoi/ichos-defteros> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dromoi/> .
+
+<https://w3id.org/emcm/vocab/dromoi/diatoniko-minore> a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "Αιολική Ελάσσων (Δ1)"@el ;
+    skos:closeMatch <https://w3id.org/emcm/vocab/makam/begiati>,
+        <https://w3id.org/emcm/vocab/makam/chouseini> ;
+    skos:inScheme <https://w3id.org/emcm/vocab/dromoi/> ;
+    skos:prefLabel "Διατονικό μινόρε"@el,
+        "Diatonic minor"@en ;
+    skos:relatedMatch <https://w3id.org/emcm/vocab/echoi/ichos-protos>,
+        <https://w3id.org/emcm/vocab/echoi/plagios-protou> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/dromoi/> .
+
+<https://w3id.org/emcm/vocab/dromoi/> a skos:ConceptScheme ;
+    dcterms:description "Οι δρόμοι της ελληνικής λαϊκής και παραδοσιακής μουσικής πράξης, με τα εμπειρικά ονόματα που χρησιμοποιούν οι μουσικοί."@el,
+        "The dromoi of Greek popular and traditional music practice, under the empirical names used by musicians."@en ;
+    dcterms:issued "2026-11-02"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-08"^^xsd:date ;
+    dcterms:title "Δρόμοι"@el,
+        "Dromoi (Greek popular modes)"@en ;
+    owl:versionInfo "0.2.0-draft (2026-12-08)" ;
+    skos:hasTopConcept <https://w3id.org/emcm/vocab/dromoi/armoniko-minore>,
+        <https://w3id.org/emcm/vocab/dromoi/chitzaz>,
+        <https://w3id.org/emcm/vocab/dromoi/chitzazkar>,
+        <https://w3id.org/emcm/vocab/dromoi/diatoniko-minore>,
+        <https://w3id.org/emcm/vocab/dromoi/karsigiar>,
+        <https://w3id.org/emcm/vocab/dromoi/kiourdi>,
+        <https://w3id.org/emcm/vocab/dromoi/matzore>,
+        <https://w3id.org/emcm/vocab/dromoi/melodiko-minore>,
+        <https://w3id.org/emcm/vocab/dromoi/niavent>,
+        <https://w3id.org/emcm/vocab/dromoi/ousak>,
+        <https://w3id.org/emcm/vocab/dromoi/poimeniki>,
+        <https://w3id.org/emcm/vocab/dromoi/rast>,
+        <https://w3id.org/emcm/vocab/dromoi/sampa>,
+        <https://w3id.org/emcm/vocab/dromoi/souzinak> ;
+    skos:scopeNote "Κεντρικό σχήμα των δρόμων με τα εμπειρικά ονόματα των μουσικών. Οι «δυτικές ονομασίες» των κλιμάκων δηλώνονται ως εναλλακτικές ετικέτες. Οι οικογένειες κλιμάκων αποδίδονται ως skos:Collection. Οι συνδέσεις προς μακάμ (συγγενικό μακάμ) δηλώνονται ως closeMatch και προς ήχους (συγγενικός ήχος) ως relatedMatch – ποτέ exactMatch, αφού τα ομώνυμα δεν ταυτίζονται. Η δομή κάθε δρόμου (τετράχορδα, βάση) περιγράφεται σε σημειώσεις. Η τυπική αναπαράστασή της αποτελεί μελλοντική εργασία."@el .
+

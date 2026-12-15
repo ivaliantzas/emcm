@@ -1,0 +1,365 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix et: <https://w3id.org/emcm/vocab/ensemble-types/> .
+@prefix hfi: <https://w3id.org/hfi/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+et:region-astika-kentra a skos:Collection ;
+    skos:member et:dytika-astika-synola,
+        et:filarmoniki ;
+    skos:prefLabel "Αστικά κέντρα"@el,
+        "Urban centres"@en .
+
+et:region-athina a skos:Collection ;
+    skos:member et:dytika-astika-synola,
+        et:estoudiantina,
+        et:mantolinata,
+        et:stratiotiki-banta ;
+    skos:prefLabel "Αθήνα"@el,
+        "Athens"@en .
+
+et:region-dodekanisa a skos:Collection ;
+    skos:member et:lyra-tsampouna ;
+    skos:prefLabel "Δωδεκάνησα"@el,
+        "Dodecanese"@en .
+
+et:region-ipeirotiki-ellada a skos:Collection ;
+    skos:member et:kompania,
+        et:zygia-zournas-daouli ;
+    skos:prefLabel "Ηπειρωτική Ελλάδα"@el,
+        "Mainland Greece"@en .
+
+et:region-kriti a skos:Collection ;
+    skos:member et:lyra-tsampouna,
+        et:zygia-lyra-laouto ;
+    skos:prefLabel "Κρήτη"@el,
+        "Crete"@en .
+
+et:region-makedonia a skos:Collection ;
+    skos:member et:lyra-dachares ;
+    skos:prefLabel "Μακεδονία"@el,
+        "Macedonia"@en .
+
+et:region-mykonos a skos:Collection ;
+    skos:member et:tsampouna-toumpaki ;
+    skos:prefLabel "Μύκονος"@el,
+        "Mykonos"@en .
+
+et:region-naxos a skos:Collection ;
+    skos:member et:souravli-toumpi,
+        et:tsampouna-toumpaki ;
+    skos:prefLabel "Νάξος"@el,
+        "Naxos"@en .
+
+et:region-nisia-aigaioy a skos:Collection ;
+    skos:member et:nisiotiki-zygia ;
+    skos:prefLabel "Νησιά Αιγαίου"@el,
+        "Aegean islands"@en .
+
+et:region-panelladika a skos:Collection ;
+    skos:member et:nisiotiki-zygia ;
+    skos:prefLabel "Πανελλαδικά"@el,
+        "Throughout Greece"@en .
+
+et:region-serifos a skos:Collection ;
+    skos:member et:souravli-toumpi ;
+    skos:prefLabel "Σέριφος"@el,
+        "Serifos"@en .
+
+et:region-thraki a skos:Collection ;
+    skos:member et:zygia-gkaida-daouli ;
+    skos:prefLabel "Θράκη"@el,
+        "Thrace"@en .
+
+et:region-voreia-ellada a skos:Collection ;
+    skos:member et:filarmoniki ;
+    skos:prefLabel "Βόρεια Ελλάδα"@el,
+        "Northern Greece"@en .
+
+et:chorodia a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "chorus"@en ;
+    skos:broader et:fonitika-synola ;
+    skos:definition "Οργανωμένο φωνητικό σύνολο, μονόφωνο ή πολυφωνικό."@el,
+        "An organised vocal ensemble, monophonic or polyphonic."@en ;
+    skos:inScheme et: ;
+    skos:prefLabel "Χορωδία"@el,
+        "Choir"@en ;
+    skos:scopeNote "Π.χ. η τρίφωνη ανδρική χορωδία της επτανησιακής καντάδας."@el .
+
+et:estoudiantina a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "estudiantina"@en ;
+    skos:broader et:dytika-astika-synola ;
+    skos:definition "Σύνολο νυκτών εγχόρδων κατά το ισπανικό πρότυπο της estudiantina."@el,
+        "An ensemble of plucked strings after the Spanish model of the estudiantina."@en ;
+    skos:inScheme et: ;
+    skos:prefLabel "Εστουδιαντίνα"@el,
+        "Estudiantina"@en ;
+    skos:related hfi:kithara,
+        hfi:mandolino,
+        hfi:violi ;
+    skos:scopeNote "Περιοχές: Αθήνα"@el .
+
+et:fonitika-synola a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "Σύνολα τραγουδιστών, με ή χωρίς οργανική συνοδεία."@el,
+        "Ensembles of singers, with or without instrumental accompaniment."@en ;
+    skos:inScheme et: ;
+    skos:narrower et:chorodia ;
+    skos:prefLabel "Φωνητικά σύνολα"@el,
+        "Vocal ensembles"@en ;
+    skos:topConceptOf et: .
+
+et:kompania a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "κουμπανία"@el,
+        "τακίμι (Ήπειρος)"@el,
+        "ταϊφάς (Πάπιγκο)"@el,
+        "compania"@en,
+        "kompania ensemble"@en ;
+    skos:broader et:laika-organika-schimata ;
+    skos:definition "Λαϊκό οργανικό συγκρότημα με κύριο μελωδικό όργανο το κλαρίνο, στην κλασική του σύνθεση κλαρίνο, βιολί, λαούτο και σαντούρι, συχνά με τραγουδιστή ή τραγουδίστρια που παίζει ντέφι."@el,
+        "A folk instrumental ensemble led melodically by the clarinet, in its classic form clarinet, violin, laouto and santouri, often with a singer who plays the def."@en ;
+    skos:inScheme et: ;
+    skos:prefLabel "Κομπανία"@el,
+        "Kompania"@en ;
+    skos:related hfi:defi,
+        hfi:klarino,
+        hfi:laouto,
+        hfi:santouri,
+        hfi:tsimbalo,
+        hfi:violi ;
+    skos:scopeNote "Αρχικά (πρώτη δεκαετία του 20ού αι.) κλαρίνο, βιολί, λαούτο. Το σαντούρι προστέθηκε γύρω στο 1920 (σαντούρι ή τσίμπαλο). Σχήμα κατάλληλο κυρίως για κλειστό χώρο."@el,
+        "Περιοχές: Ηπειρωτική Ελλάδα"@el .
+
+et:lyra-dachares a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "λύρα και μεγάλο ντέφι"@el ;
+    skos:broader et:zygia ;
+    skos:definition "Σχήμα αχλαδόσχημης λύρας και μεγάλου ντεφιού (νταχαρές)."@el,
+        "A formation of pear-shaped lyra and large frame drum (dachares)."@en ;
+    skos:inScheme et: ;
+    skos:prefLabel "Λύρα–νταχαρές"@el,
+        "Lyra–dachares pair"@en ;
+    skos:related hfi:daires,
+        hfi:makedoniki-lyra ;
+    skos:scopeNote "Περιοχές: Μακεδονία"@el .
+
+et:mantolinata a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "mandolin orchestra"@en ;
+    skos:broader et:dytika-astika-synola ;
+    skos:definition "Σύνολο μαντολίνων, μαντόλων και κιθάρων."@el,
+        "An ensemble of mandolins, mandolas and guitars."@en ;
+    skos:inScheme et: ;
+    skos:prefLabel "Μαντολινάτα"@el,
+        "Mandolinata"@en ;
+    skos:related hfi:kithara,
+        hfi:mandola,
+        hfi:mandolino ;
+    skos:scopeNote "Περιοχές: Αθήνα"@el .
+
+et:stratiotiki-banta a crm:E55_Type,
+        skos:Concept ;
+    skos:broader et:filarmoniki ;
+    skos:definition "Πνευστό σύνολο στρατιωτικού σώματος."@el,
+        "The wind band of a military corps."@en ;
+    skos:inScheme et: ;
+    skos:prefLabel "Στρατιωτική μπάντα"@el,
+        "Military band"@en ;
+    skos:related hfi:toumpa,
+        hfi:trompeta,
+        hfi:tromponi ;
+    skos:scopeNote "Περιοχές: Αθήνα"@el .
+
+et:zygia-gkaida-daouli a crm:E55_Type,
+        skos:Concept ;
+    skos:broader et:zygia ;
+    skos:definition "Ζυγιά γκάιντας και νταουλιού."@el,
+        "A pair of gaida and daouli."@en ;
+    skos:inScheme et: ;
+    skos:prefLabel "Ζυγιά γκάιντα–νταούλι"@el,
+        "Gaida–daouli zygia"@en ;
+    skos:related hfi:daouli,
+        hfi:gaida ;
+    skos:scopeNote "Περιοχές: Θράκη"@el .
+
+et:zygia-lyra-laouto a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "λύρα και λαούτο"@el,
+        "lyra and laouto pair"@en ;
+    skos:broader et:zygia ;
+    skos:definition "Ζυγιά αχλαδόσχημης λύρας και λαούτου."@el,
+        "A pair of pear-shaped lyra and laouto."@en ;
+    skos:inScheme et: ;
+    skos:prefLabel "Ζυγιά λύρα–λαούτο"@el,
+        "Lyra–laouto zygia"@en ;
+    skos:related hfi:kritiki-lyra,
+        hfi:laouto,
+        hfi:lyra ;
+    skos:scopeNote "Περιοχές: Κρήτη"@el .
+
+et:zygia-zournas-daouli a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "ζευγάρι νταούλια"@el,
+        "ζυγιά νταούλι–ζουρνάς"@el,
+        "τα νταούλια"@el,
+        "τα τούμπανα"@el,
+        "zurna and drum pair"@en ;
+    skos:broader et:zygia ;
+    skos:definition "Ζυγιά με ένα νταούλι και έναν ή δύο ζουρνάδες. Το κατεξοχήν σχήμα ανοιχτού χώρου (πανηγύρι, γλέντι στην πλατεία)."@el,
+        "A pair of one daouli and one or two zournades; the open-air formation par excellence (feast, village-square celebration)."@en ;
+    skos:inScheme et: ;
+    skos:prefLabel "Ζυγιά ζουρνάς–νταούλι"@el,
+        "Zournas–daouli zygia"@en ;
+    skos:related hfi:daouli,
+        hfi:zournas ;
+    skos:scopeNote "Έως τον Μεσοπόλεμο ο κύριος φορέας της δημοτικής μουσικής της υπαίθρου. Εκτοπίζεται σταδιακά από την κομπανία."@el,
+        "Περιοχές: Ηπειρωτική Ελλάδα"@el .
+
+et:laika-organika-schimata a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "λαϊκά συγκροτήματα"@el,
+        "οργανικά συγκροτήματα"@el ;
+    skos:definition "Καθιερωμένοι συνδυασμοί λαϊκών οργάνων που λειτουργούν ως σταθερά οργανικά συγκροτήματα, χαρακτηριστικά της μουσικής ζωής ορισμένων περιοχών."@el,
+        "Established combinations of folk instruments that work as stable instrumental ensembles, characteristic of the musical life of certain regions."@en ;
+    skos:inScheme et: ;
+    skos:narrower et:kompania,
+        et:zygia ;
+    skos:prefLabel "Λαϊκά οργανικά σχήματα"@el,
+        "Folk instrumental formations"@en ;
+    skos:scopeNote "Δεν καλύπτει τους περιστατικούς συνδυασμούς οργάνων, που δηλώνονται στην επιτέλεση με P125."@el ;
+    skos:topConceptOf et: .
+
+et:lyra-tsampouna a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "λυροτσάμπουνα"@el ;
+    skos:broader et:zygia ;
+    skos:definition "Σχήμα λύρας και τσαμπούνας."@el,
+        "A formation of lyra and tsampouna."@en ;
+    skos:inScheme et: ;
+    skos:prefLabel "Λύρα–τσαμπούνα"@el,
+        "Lyra–tsampouna pair"@en ;
+    skos:related hfi:dodekanisiaki-lyra,
+        hfi:lyra,
+        hfi:tsampouna ;
+    skos:scopeNote "Περιοχές: Δωδεκάνησα, Κρήτη"@el .
+
+et:nisiotiki-zygia a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "ζυγιά βιολί–λαούτο"@el,
+        "violin and laouto pair"@en ;
+    skos:broader et:zygia ;
+    skos:definition "Ζυγιά βιολιού και λαούτου."@el,
+        "A pair of violin and laouto."@en ;
+    skos:inScheme et: ;
+    skos:prefLabel "Νησιώτικη ζυγιά"@el,
+        "Island zygia (violin–laouto)"@en ;
+    skos:related hfi:laouto,
+        hfi:violi ;
+    skos:scopeNote "Περιοχές: Νησιά Αιγαίου, Πανελλαδικά"@el,
+        "Συχνά με τουμπί ή σαντούρι ως τρίτο όργανο (βιολί–λαούτο–τουμπί, βιολί–σαντούρι–λαούτο)."@el .
+
+et:souravli-toumpi a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "ντουμπακοσούβλιαρα"@el,
+        "σουβλιάρι και ντουμπάκι"@el ;
+    skos:broader et:zygia ;
+    skos:definition "Ζυγιά σουραυλιού και τουμπιού."@el,
+        "A pair of souravli and toumpi."@en ;
+    skos:inScheme et: ;
+    skos:prefLabel "Σουραύλι–τουμπί"@el,
+        "Souravli–toumpi pair"@en ;
+    skos:related hfi:souravli,
+        hfi:toumpaki ;
+    skos:scopeNote "Απαραίτητη στα γλέντια και στους γάμους της Σερίφου."@el,
+        "Περιοχές: Σέριφος, Νάξος"@el .
+
+et:tsampouna-toumpaki a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "ντουμπάκια"@el,
+        "τζαμπουνοντούμπακα"@el ;
+    skos:broader et:zygia ;
+    skos:definition "Ζυγιά τσαμπούνας και τουμπακιού."@el,
+        "A pair of tsampouna and toumpaki."@en ;
+    skos:inScheme et: ;
+    skos:prefLabel "Τσαμπούνα–τουμπάκι"@el,
+        "Tsampouna–toumpaki pair"@en ;
+    skos:related hfi:toumpaki,
+        hfi:tsampouna ;
+    skos:scopeNote "Περιοχές: Νάξος, Μύκονος"@el,
+        "Στη Μύκονο το τουμπάκι «εἶναι τὸ μπάσο» της τσαμπούνας."@el .
+
+et:filarmoniki a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "μουσική μπάντα"@el,
+        "μπάντα"@el,
+        "brass band"@en,
+        "wind band"@en ;
+    skos:broader et:dytika-astika-synola ;
+    skos:definition "Πνευστό σύνολο δυτικού τύπου, συνήθως οργανωμένο από δήμο, σύλλογο ή εταιρεία."@el,
+        "A Western-type wind band, usually organised by a municipality, an association or a society."@en ;
+    skos:inScheme et: ;
+    skos:narrower et:stratiotiki-banta ;
+    skos:prefLabel "Φιλαρμονική"@el,
+        "Philharmonic band"@en ;
+    skos:related hfi:klarino,
+        hfi:toumpa,
+        hfi:trompeta,
+        hfi:tromponi ;
+    skos:scopeNote "Παλιές φιλαρμονικές της βόρειας Ελλάδας πέρασαν στον χώρο της λαϊκής μουσικής (χάλκινα)."@el,
+        "Περιοχές: Αστικά κέντρα, Βόρεια Ελλάδα"@el .
+
+et:dytika-astika-synola a crm:E55_Type,
+        skos:Concept ;
+    skos:definition "Σύνολα δυτικής οργάνωσης και οργανολογίας στις ελληνικές πόλεις από τον 19ο αιώνα."@el,
+        "Ensembles of Western organisation and instrumentation in Greek towns from the nineteenth century onwards."@en ;
+    skos:inScheme et: ;
+    skos:narrower et:estoudiantina,
+        et:filarmoniki,
+        et:mantolinata ;
+    skos:prefLabel "Αστικά σύνολα δυτικού τύπου"@el,
+        "Western-type urban ensembles"@en ;
+    skos:scopeNote "Περιοχές: Αθήνα, Αστικά κέντρα"@el ;
+    skos:topConceptOf et: .
+
+et:zygia a crm:E55_Type,
+        skos:Concept ;
+    skos:altLabel "ζυγή"@el,
+        "ζύγια"@el,
+        "ζύια"@el,
+        "zigia"@en,
+        "zyghia"@en ;
+    skos:broader et:laika-organika-schimata ;
+    skos:definition "Οργανικό σχήμα δύο οργάνων, ή τουλάχιστον δύο κύριων οργάνων, ενός μελωδικού και ενός συνοδευτικού ή ρυθμικού."@el,
+        "An instrumental formation of two instruments, or at least two principal instruments, one melodic and one accompanying or rhythmic."@en ;
+    skos:inScheme et: ;
+    skos:narrower et:lyra-dachares,
+        et:lyra-tsampouna,
+        et:nisiotiki-zygia,
+        et:souravli-toumpi,
+        et:tsampouna-toumpaki,
+        et:zygia-gkaida-daouli,
+        et:zygia-lyra-laouto,
+        et:zygia-zournas-daouli ;
+    skos:prefLabel "Ζυγιά"@el,
+        "Zygia"@en ;
+    skos:scopeNote "Χρησιμοποιείται όταν η σύνθεση δεν είναι γνωστή. Αλλιώς προτιμάται η ειδικότερη έννοια."@el .
+
+et: a skos:ConceptScheme ;
+    dcterms:creator "Ιωάννης Βαλιάντζας" ;
+    dcterms:description "Τύποι μουσικών συνόλων για την EM4 Music Group (⊂ E74 Group) μέσω P2 has type. Τα σύνολα είναι ομάδες ανθρώπων, όχι όργανα. Τα συνήθη όργανα κάθε τύπου δηλώνονται με skos:related προς έννοιες του θησαυρού HFI. Καλύπτει καθιερωμένα σχήματα. Οι περιστατικοί συνδυασμοί οργάνων δηλώνονται στην επιτέλεση με P125 used object of type. Δεν καλύπτει χορευτικά συγκροτήματα."@el,
+        "Types of music ensembles for EM4 Music Group (⊂ E74 Group) via P2 has type. Ensembles are groups of people, not instruments; the usual instruments of each type are linked with skos:related to concepts of the HFI thesaurus. Covers established formations; ad hoc instrument combinations are stated on the performance with P125 used object of type. Dance groups are out of scope."@en ;
+    dcterms:issued "2026-10-29"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-08"^^xsd:date ;
+    dcterms:title "Τύποι μουσικών συνόλων"@el,
+        "Music ensemble types"@en ;
+    owl:versionInfo "0.2.0-draft (2026-12-08)" ;
+    skos:hasTopConcept et:dytika-astika-synola,
+        et:fonitika-synola,
+        et:laika-organika-schimata .
+

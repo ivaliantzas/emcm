@@ -1,0 +1,512 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/emcm/vocab/tune-types/amanes> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Αμανές"@el ;
+    skos:related <https://w3id.org/emcm/vocab/genres/amanes>,
+        <https://w3id.org/emcm/vocab/performance-types/amanes> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/avtoschediasmos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Αυτοσχεδιασμός"@el ;
+    skos:related <https://w3id.org/emcm/vocab/performance-types/avtoschediasmos> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/baintouska> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Μπαϊντούσκα"@el ;
+    skos:related <https://w3id.org/emcm/vocab/dances/baintouska> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/bermperi-m-ta-xyrafia-sou> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Μπερμπέρη μ' τα ξυράφια σου"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/chasapikos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Χασάπικος"@el ;
+    skos:related <https://w3id.org/emcm/vocab/dances/chasapikos> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/dachtiris> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Ντάχτιρης"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/daekotos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Νταεκωτός"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/daoultzidikos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Νταουλτζίδικος"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/dipatos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Δίπατος"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/dromiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Δρομικό"@el ;
+    skos:related <https://w3id.org/emcm/vocab/performance-types/dromiko> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/eleno-moma> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Ελένο μόμα"@el ;
+    skos:related <https://w3id.org/emcm/vocab/dances/eleno-moma> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/errythmo-mi-chorevomeno> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Έρρυθμο μη χορευόμενο"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/evropaikos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Ευρωπαϊκός"@el ;
+    skos:related <https://w3id.org/emcm/vocab/dances/evropaikos> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/gaitani> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Γαϊτάνι"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/gikna> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Γίκνα"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/kalamatianos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Καλαματιανός"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/kalanta> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Κάλαντα"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/karsilamas> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Καρσιλαμάς"@el ;
+    skos:related <https://w3id.org/emcm/vocab/dances/karsilamas> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/katsiotiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Κατσιώτικο"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/koftos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Κοφτός"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/konialis> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Κόνιαλης"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/kotsari> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Κότσαρι"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/koukitsa> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Κουκίτσα"@el ;
+    skos:related <https://w3id.org/emcm/vocab/dances/koukitsa> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/koutsos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Κουτσός"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/koutsos-thrakis> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Κουτσός Θράκης"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/lachana> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Λάχανα"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/logio> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Λόγιο"@el ;
+    skos:related <https://w3id.org/emcm/vocab/genres/logio>,
+        <https://w3id.org/emcm/vocab/song-content/logio> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/mantilatos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Μαντιλάτος"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/marantoi> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Μαραντόι"@el ;
+    skos:related <https://w3id.org/emcm/vocab/dances/marantoi> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/moiroloi> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Μοιρολόι"@el ;
+    skos:related <https://w3id.org/emcm/vocab/performance-types/moiroloi>,
+        <https://w3id.org/emcm/vocab/song-content/moiroloi> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/moiroloi-tis-panagias> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Μοιρολόι της Παναγιάς"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/moiroloi-tou-gamou> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Μοιρολόι του γάμου"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/nanourisma> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Νανούρισμα"@el ;
+    skos:related <https://w3id.org/emcm/vocab/occasions/nanourisma>,
+        <https://w3id.org/emcm/vocab/performance-types/nanourisma>,
+        <https://w3id.org/emcm/vocab/song-content/nanourisma> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/o-giannis-mas-arrostise> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Ο Γιάννης μας αρρώστησε"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/omal> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Ομάλ"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/organikos-skopos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Οργανικός σκοπός"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/papisios> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Παπίσιος"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/pentozalis> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Πεντοζάλης"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/perperouna> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Περπερούνα"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/podaraki> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Ποδαράκι"@el ;
+    skos:related <https://w3id.org/emcm/vocab/dances/podaraki> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/serenitsa> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Σερενίτσα"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/sfarlis> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Σφαρλής"@el ;
+    skos:related <https://w3id.org/emcm/vocab/dances/sfarlis> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/sousta> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Σούστα"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/sta-tria> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Στα τρία"@el ;
+    skos:related <https://w3id.org/emcm/vocab/dances/sta-tria> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/streis> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Στρεις"@el ;
+    skos:related <https://w3id.org/emcm/vocab/dances/streis> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/sygkathistos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Συγκαθιστός"@el ;
+    skos:related <https://w3id.org/emcm/vocab/dances/sygkathistos> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/syrtos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Συρτός"@el ;
+    skos:related <https://w3id.org/emcm/vocab/dances/syrtos> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/syrtos-kalamatianos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Συρτός καλαματιανός"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/syrtos-sygkathistos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Συρτός συγκαθιστός"@el ;
+    skos:related <https://w3id.org/emcm/vocab/dances/syrtos-sygkathistos> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/tachtarisma> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Ταχτάρισμα"@el ;
+    skos:related <https://w3id.org/emcm/vocab/occasions/tachtarisma>,
+        <https://w3id.org/emcm/vocab/performance-types/tachtarisma>,
+        <https://w3id.org/emcm/vocab/song-content/tachtarisma> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/tapeinos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Ταπεινός"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/tik> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Τικ"@el ;
+    skos:related <https://w3id.org/emcm/vocab/dances/tik> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/tis-palaistras> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Της παλαίστρας"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/tou-bei> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Του Μπέη"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/tou-mama-ta-palikaria> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Του Μαμά τα παλικάρια"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/trapezikos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Τραπεζικός"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/trourou> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Τροΰρου"@el ;
+    skos:related <https://w3id.org/emcm/vocab/dances/trourou> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/tsamikos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Τσάμικος"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/tsestos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Τσέστος"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/tsifteteli> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Τσιφτετέλι"@el ;
+    skos:related <https://w3id.org/emcm/vocab/dances/tsifteteli> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/tsourapia> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Τσουράπια"@el ;
+    skos:related <https://w3id.org/emcm/vocab/dances/tsourapia> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/vals> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Βαλς"@el ;
+    skos:related <https://w3id.org/emcm/vocab/dances/vals> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/xesyrtos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Ξεσυρτός"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/zeimpekiko> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Ζεϊμπέκικο"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/zervos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Ζερβός"@el ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/zonaradikos> a crm:E55_Type,
+        skos:Concept ;
+    skos:inScheme <https://w3id.org/emcm/vocab/tune-types/> ;
+    skos:prefLabel "Ζωναράδικος"@el ;
+    skos:related <https://w3id.org/emcm/vocab/dances/zonaradikos> ;
+    skos:topConceptOf <https://w3id.org/emcm/vocab/tune-types/> .
+
+<https://w3id.org/emcm/vocab/tune-types/> a skos:ConceptScheme ;
+    dcterms:description "Είδος οργανικού σκοπού. Περιλαμβάνει γένη χορών, λειτουργικά είδη και ονομαστούς σκοπούς."@el,
+        "Instrumental tune type; it includes dance genres, functional types and named tunes."@en ;
+    dcterms:issued "2026-09-01"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-08"^^xsd:date ;
+    dcterms:title "Είδος οργανικού σκοπού"@el,
+        "Instrumental tune type"@en ;
+    owl:versionInfo "1.1.0-draft (2026-12-08)" ;
+    skos:hasTopConcept <https://w3id.org/emcm/vocab/tune-types/amanes>,
+        <https://w3id.org/emcm/vocab/tune-types/avtoschediasmos>,
+        <https://w3id.org/emcm/vocab/tune-types/baintouska>,
+        <https://w3id.org/emcm/vocab/tune-types/bermperi-m-ta-xyrafia-sou>,
+        <https://w3id.org/emcm/vocab/tune-types/chasapikos>,
+        <https://w3id.org/emcm/vocab/tune-types/dachtiris>,
+        <https://w3id.org/emcm/vocab/tune-types/daekotos>,
+        <https://w3id.org/emcm/vocab/tune-types/daoultzidikos>,
+        <https://w3id.org/emcm/vocab/tune-types/dipatos>,
+        <https://w3id.org/emcm/vocab/tune-types/dromiko>,
+        <https://w3id.org/emcm/vocab/tune-types/eleno-moma>,
+        <https://w3id.org/emcm/vocab/tune-types/errythmo-mi-chorevomeno>,
+        <https://w3id.org/emcm/vocab/tune-types/evropaikos>,
+        <https://w3id.org/emcm/vocab/tune-types/gaitani>,
+        <https://w3id.org/emcm/vocab/tune-types/gikna>,
+        <https://w3id.org/emcm/vocab/tune-types/kalamatianos>,
+        <https://w3id.org/emcm/vocab/tune-types/kalanta>,
+        <https://w3id.org/emcm/vocab/tune-types/karsilamas>,
+        <https://w3id.org/emcm/vocab/tune-types/katsiotiko>,
+        <https://w3id.org/emcm/vocab/tune-types/koftos>,
+        <https://w3id.org/emcm/vocab/tune-types/konialis>,
+        <https://w3id.org/emcm/vocab/tune-types/kotsari>,
+        <https://w3id.org/emcm/vocab/tune-types/koukitsa>,
+        <https://w3id.org/emcm/vocab/tune-types/koutsos>,
+        <https://w3id.org/emcm/vocab/tune-types/koutsos-thrakis>,
+        <https://w3id.org/emcm/vocab/tune-types/lachana>,
+        <https://w3id.org/emcm/vocab/tune-types/logio>,
+        <https://w3id.org/emcm/vocab/tune-types/mantilatos>,
+        <https://w3id.org/emcm/vocab/tune-types/marantoi>,
+        <https://w3id.org/emcm/vocab/tune-types/moiroloi>,
+        <https://w3id.org/emcm/vocab/tune-types/moiroloi-tis-panagias>,
+        <https://w3id.org/emcm/vocab/tune-types/moiroloi-tou-gamou>,
+        <https://w3id.org/emcm/vocab/tune-types/nanourisma>,
+        <https://w3id.org/emcm/vocab/tune-types/o-giannis-mas-arrostise>,
+        <https://w3id.org/emcm/vocab/tune-types/omal>,
+        <https://w3id.org/emcm/vocab/tune-types/organikos-skopos>,
+        <https://w3id.org/emcm/vocab/tune-types/papisios>,
+        <https://w3id.org/emcm/vocab/tune-types/pentozalis>,
+        <https://w3id.org/emcm/vocab/tune-types/perperouna>,
+        <https://w3id.org/emcm/vocab/tune-types/podaraki>,
+        <https://w3id.org/emcm/vocab/tune-types/serenitsa>,
+        <https://w3id.org/emcm/vocab/tune-types/sfarlis>,
+        <https://w3id.org/emcm/vocab/tune-types/sousta>,
+        <https://w3id.org/emcm/vocab/tune-types/sta-tria>,
+        <https://w3id.org/emcm/vocab/tune-types/streis>,
+        <https://w3id.org/emcm/vocab/tune-types/sygkathistos>,
+        <https://w3id.org/emcm/vocab/tune-types/syrtos>,
+        <https://w3id.org/emcm/vocab/tune-types/syrtos-kalamatianos>,
+        <https://w3id.org/emcm/vocab/tune-types/syrtos-sygkathistos>,
+        <https://w3id.org/emcm/vocab/tune-types/tachtarisma>,
+        <https://w3id.org/emcm/vocab/tune-types/tapeinos>,
+        <https://w3id.org/emcm/vocab/tune-types/tik>,
+        <https://w3id.org/emcm/vocab/tune-types/tis-palaistras>,
+        <https://w3id.org/emcm/vocab/tune-types/tou-bei>,
+        <https://w3id.org/emcm/vocab/tune-types/tou-mama-ta-palikaria>,
+        <https://w3id.org/emcm/vocab/tune-types/trapezikos>,
+        <https://w3id.org/emcm/vocab/tune-types/trourou>,
+        <https://w3id.org/emcm/vocab/tune-types/tsamikos>,
+        <https://w3id.org/emcm/vocab/tune-types/tsestos>,
+        <https://w3id.org/emcm/vocab/tune-types/tsifteteli>,
+        <https://w3id.org/emcm/vocab/tune-types/tsourapia>,
+        <https://w3id.org/emcm/vocab/tune-types/vals>,
+        <https://w3id.org/emcm/vocab/tune-types/xesyrtos>,
+        <https://w3id.org/emcm/vocab/tune-types/zeimpekiko>,
+        <https://w3id.org/emcm/vocab/tune-types/zervos>,
+        <https://w3id.org/emcm/vocab/tune-types/zonaradikos> .
+
