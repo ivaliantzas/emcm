@@ -12,6 +12,11 @@ authors:
     orcid: "https://orcid.org/0000-0002-0854-9191"
     affiliation: "Department of Music Studies, National and Kapodistrian University of Athens"
 version: 1.0.0
+doi: 10.5281/zenodo.25245239
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25245240
+    description: "Version 1.0.0"
 date-released: 2026-12-15
 url: "https://w3id.org/emcm/"
 license: CC-BY-4.0

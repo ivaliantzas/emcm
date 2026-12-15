@@ -23,8 +23,8 @@
     dcterms:description "An ontology for ethnomusicological collections: music performances documented in fieldwork or broadcast archives, their recordings and transcriptions, ethnographic interviews and their thematic segmentation, musical instruments and their making, biographical and kinship information about musicians and informants, analytical observations, and rights/consent. It extends CIDOC CRM 7.1.3 and LRMoo 1.1.1."@en ,
         "Οντολογία για εθνομουσικολογικές συλλογές: μουσικές επιτελέσεις που τεκμηριώνονται σε έρευνα πεδίου ή σε ραδιοτηλεοπτικά αρχεία, οι καταγραφές και οι μεταγραφές τους, εθνογραφικές συνεντεύξεις και η θεματική τους κατάτμηση, μουσικά όργανα και η κατασκευή τους, βιογραφικά στοιχεία και σχέσεις συγγένειας μουσικών και πληροφορητών, αναλυτικές παρατηρήσεις, δικαιώματα και συναίνεση. Επεκτείνει το CIDOC CRM 7.1.3 και το LRMoo 1.1.1."@el ;
     dcterms:creator <https://orcid.org/0000-0002-0854-9191> ;
-    dcterms:bibliographicCitation "Valiantzas, I. (2026). EMCM – EthnoMusic Conceptual Model (version 1.0.0). https://w3id.org/emcm/" ;
-    dcterms:modified "2026-12-14"^^xsd:date ;
+    dcterms:bibliographicCitation "Valiantzas, I. (2026). EMCM – EthnoMusic Conceptual Model (version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25245240" ;
+    dcterms:modified "2026-12-15"^^xsd:date ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     vann:preferredNamespacePrefix "emcm" ;
     vann:preferredNamespaceUri "https://w3id.org/emcm/" ;

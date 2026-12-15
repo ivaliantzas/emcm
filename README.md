@@ -5,6 +5,7 @@ EMCM is an OWL 2 ontology for ethnomusicological collections, built on CIDOC CRM
 - Namespace: https://w3id.org/emcm/ (content negotiation for Turtle, RDF/XML, JSON-LD and HTML)
 - Documentation: https://data.tropos.org.gr/emcm/
 - Current release: 1.0.0 (30 classes, 14 properties with 13 named inverses, 25 SKOS concept schemes with 1,276 concepts)
+- DOI: https://doi.org/10.5281/zenodo.25245239 (all versions), https://doi.org/10.5281/zenodo.25245240 (version 1.0.0)
 - Instrument thesaurus: Hellenic Folk Instruments (HFI), https://w3id.org/hfi/
 - Licence: CC BY 4.0 (ontology and vocabularies), MIT (code); see LICENSE
 
@@ -27,4 +28,4 @@ The commands that run the competency questions, the SHACL shapes, the OOPS! scan
 
 ## Citation
 
-Valiantzas, I. (2026). EMCM – EthnoMusic Conceptual Model (version 1.0.0). https://w3id.org/emcm/
+Valiantzas, I. (2026). EMCM – EthnoMusic Conceptual Model (version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25245240
